@@ -1,5 +1,5 @@
 const assert = require('node:assert/strict');
-const browser = require('./crosstalk-vinyl-browser-candidate.js');
+const browser = require('../vinyl-browser-v0.1.3-rc4.js');
 
 function item(id, overrides = {}) {
   return {
