@@ -1,5 +1,5 @@
 const assert = require('node:assert/strict');
-const hub = require('./crosstalk-turntables-hub-overlay-rc2-candidate.js');
+const hub = require('../turntables-hub-v0.1.1-rc2.js');
 
 class Element {
   constructor(tag) {
