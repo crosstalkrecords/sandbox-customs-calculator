@@ -1,0 +1,91 @@
+/* Homepage seasonal trim. Hand-placed CSS pixels only; no artwork or links.
+ * This decorates the verified hero wrapper and Essentials heading. It does
+ * not cover a product, alter the banner image, or intercept a tap/click.
+ */
+#article.homepage .xt-hero {
+  position: relative;
+  isolation: isolate;
+}
+
+#article.homepage .xt-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(90deg,
+      #17332f 0 7px, #cf5146 7px 14px,
+      #17332f 14px 20px, #e7c879 20px 27px,
+      #17332f 27px 34px, #7ca58d 34px 41px) top left / 100% 9px no-repeat,
+    repeating-linear-gradient(90deg,
+      #17332f 0 7px, #7ca58d 7px 14px,
+      #17332f 14px 20px, #cf5146 20px 27px,
+      #17332f 27px 34px, #e7c879 34px 41px) bottom left / 100% 9px no-repeat;
+}
+
+/* One small eight-point star at the edge, away from the central logo. */
+#article.homepage .xt-hero::after {
+  content: "";
+  position: absolute;
+  top: 27px;
+  right: 27px;
+  z-index: 2;
+  width: 4px;
+  height: 4px;
+  background: #fff3cb;
+  box-shadow:
+    0 -10px #fff3cb, 0 -6px #e7c879,
+    0 6px #e7c879, 0 10px #fff3cb,
+    -10px 0 #fff3cb, -6px 0 #e7c879,
+    6px 0 #e7c879, 10px 0 #fff3cb,
+    -6px -6px #cf5146, 6px -6px #cf5146,
+    -6px 6px #cf5146, 6px 6px #cf5146;
+  pointer-events: none;
+}
+
+#article.homepage .xt-essentials-head {
+  position: relative;
+}
+
+#article.homepage .xt-essentials-head::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 0;
+  right: 0;
+  height: 6px;
+  pointer-events: none;
+  background: repeating-linear-gradient(90deg,
+    #17332f 0 8px, #cf5146 8px 13px,
+    #17332f 13px 21px, #e7c879 21px 26px,
+    #17332f 26px 34px, #7ca58d 34px 39px);
+}
+
+#article.homepage .xt-essentials-head h2 {
+  position: relative;
+  padding-left: 25px;
+}
+
+#article.homepage .xt-essentials-head h2::before {
+  content: "";
+  position: absolute;
+  top: calc(50% - 2px);
+  left: 9px;
+  width: 3px;
+  height: 3px;
+  background: #e7c879;
+  box-shadow: 0 -6px #cf5146, 0 6px #cf5146,
+    -6px 0 #fff8e9, 6px 0 #fff8e9;
+  pointer-events: none;
+}
+
+@media (max-width: 590px) {
+  #article.homepage .xt-hero::before {
+    background-size: 100% 7px, 100% 7px;
+  }
+  #article.homepage .xt-hero::after {
+    top: 22px;
+    right: 22px;
+  }
+}
