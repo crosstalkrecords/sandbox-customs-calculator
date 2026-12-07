@@ -1,0 +1,224 @@
+/* Crosstalk browse presentation candidate — inactive theme only.
+ * Apply after the current theme CSS. The scoped selectors out-rank the
+ * separately injected RC12/RC6/Search RC1 rules without touching Customs,
+ * product pages, basket, checkout or the homepage Essentials carousel.
+ * This is presentation only: it does not invent filters or sort options.
+ */
+
+body [data-xt-vinyl-browser],
+body #xt-essentials-page-root .xt-essentials.xt-essentials-page,
+body #searchResults.xt-native-search-presenter {
+  --xt-browse-ink: #29213d;
+  --xt-browse-muted: #57515d;
+  --xt-browse-line: #d8d3dd;
+  --xt-browse-paper: #fff;
+  --xt-browse-cover: #eeeae5;
+  color: var(--xt-browse-ink);
+  font-family: Arial, sans-serif;
+}
+
+body [data-xt-vinyl-browser] .xt-shell,
+body #xt-essentials-page-root .xt-essentials.xt-essentials-page,
+body #searchResults.xt-native-search-presenter {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 54px;
+  padding: 28px 16px 54px;
+}
+
+body [data-xt-vinyl-browser] .xt-heading,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-head,
+body #searchResults.xt-native-search-presenter > .header {
+  border-top: 1px solid var(--xt-browse-line);
+  padding-top: 22px;
+  margin: 0 0 22px;
+}
+
+body [data-xt-vinyl-browser] .xt-heading h2,
+body #xt-essentials-page-root .xt-essentials-page h2,
+body #searchResults.xt-native-search-presenter > .header h1 {
+  color: var(--xt-browse-ink);
+  font: 600 clamp(31px, 4vw, 46px)/1.1 Georgia, serif;
+  letter-spacing: -.025em;
+}
+
+/* Keep controls visually related without hiding any platform control. */
+body [data-xt-vinyl-browser] .xt-tools,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-controls {
+  min-height: 48px;
+  align-items: center;
+  column-gap: 12px;
+  row-gap: 10px;
+  margin-bottom: 12px;
+}
+
+body [data-xt-vinyl-browser] .xt-filter-toggle,
+body [data-xt-vinyl-browser] .xt-tools select,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-sort,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-view button,
+body #searchResults.xt-native-search-presenter .xt-native-search-view button {
+  min-height: 44px;
+  border-radius: 8px;
+  font: 600 14px/1.2 Arial, sans-serif;
+}
+
+body [data-xt-vinyl-browser] .xt-tools select,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-sort {
+  border: 1px solid #aaa3b1;
+  background: var(--xt-browse-paper);
+  color: var(--xt-browse-ink);
+  padding: 8px 12px;
+}
+
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-sort-label {
+  margin: 0 0 5px;
+  font: 600 13px/1.2 Arial, sans-serif;
+}
+
+body [data-xt-vinyl-browser] .xt-view-controls,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-view,
+body #searchResults.xt-native-search-presenter .xt-native-search-view {
+  display: flex;
+  gap: 2px;
+  border: 1px solid var(--xt-browse-line);
+  border-radius: 8px;
+  padding: 2px;
+  background: var(--xt-browse-paper);
+}
+
+body #searchResults.xt-native-search-presenter .xt-native-search-view {
+  width: max-content;
+  margin: 10px 0 18px auto;
+}
+
+body [data-xt-vinyl-browser] .xt-view-controls button,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-view button,
+body #searchResults.xt-native-search-presenter .xt-native-search-view button {
+  min-width: 50px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--xt-browse-ink);
+  padding: 7px 11px;
+}
+
+body [data-xt-vinyl-browser] .xt-view-controls button[aria-pressed="true"],
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-view button[aria-pressed="true"],
+body #searchResults.xt-native-search-presenter .xt-native-search-view button[aria-pressed="true"] {
+  background: var(--xt-browse-ink);
+  color: #fff;
+}
+
+body [data-xt-vinyl-browser] :is(button, a, input, select):focus-visible,
+body #xt-essentials-page-root .xt-essentials-page :is(button, a, select):focus-visible,
+body #searchResults.xt-native-search-presenter :is(button, a, input):focus-visible {
+  outline: 3px solid #754baf;
+  outline-offset: 3px;
+}
+
+/* The three full-page grids share density and list-row dimensions. */
+body [data-xt-vinyl-browser] .xt-grid,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-list,
+body #searchResults.xt-native-search-presenter .xt-native-search-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 26px 14px;
+}
+
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-list {
+  grid-auto-flow: row !important;
+  grid-auto-columns: auto !important;
+  overflow: visible !important;
+  scroll-snap-type: none !important;
+}
+
+body [data-xt-vinyl-browser] .xt-cover,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-art,
+body #searchResults.xt-native-search-presenter .xt-native-search-card > a.artwork {
+  aspect-ratio: 1;
+  border-radius: 9px;
+  background: var(--xt-browse-cover);
+  overflow: hidden;
+}
+
+body #searchResults.xt-native-search-presenter .xt-native-search-card > a.artwork img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+body [data-xt-vinyl-browser] .xt-price,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-price,
+body #searchResults.xt-native-search-presenter .xt-native-search-card .price {
+  font: 700 16px/1.25 Arial, sans-serif;
+}
+
+body [data-xt-vinyl-browser] .xt-artist,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-artist,
+body #searchResults.xt-native-search-presenter .xt-native-search-card .artists {
+  font: 700 14px/1.35 Arial, sans-serif;
+}
+
+body [data-xt-vinyl-browser] .xt-title,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-title,
+body #searchResults.xt-native-search-presenter .xt-native-search-card .title {
+  color: var(--xt-browse-muted);
+  font: 400 14px/1.35 Arial, sans-serif;
+}
+
+body [data-xt-vinyl-browser] .xt-grid.xt-list,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-list-view,
+body #searchResults.xt-native-search-presenter .xt-native-search-cards.is-list {
+  grid-template-columns: 1fr !important;
+  gap: 0 !important;
+}
+
+body [data-xt-vinyl-browser] .xt-grid.xt-list .xt-cover,
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-list-view .xt-essentials-art,
+body #searchResults.xt-native-search-presenter .xt-native-search-cards.is-list > .xt-native-search-card > a.artwork {
+  width: 96px !important;
+  height: 96px !important;
+  max-width: 96px !important;
+}
+
+body #xt-essentials-page-root .xt-essentials-page .xt-essentials-list-view .xt-essentials-link {
+  grid-template-columns: 96px minmax(0, 1fr) auto;
+}
+
+body #searchResults.xt-native-search-presenter .xt-native-search-cards.is-list > .xt-native-search-card {
+  grid-template-columns: 96px minmax(0, 1fr);
+}
+
+@media (max-width: 590px) {
+  body [data-xt-vinyl-browser] .xt-shell,
+  body #xt-essentials-page-root .xt-essentials.xt-essentials-page,
+  body #searchResults.xt-native-search-presenter {
+    padding: 22px 16px 44px;
+  }
+  body [data-xt-vinyl-browser] .xt-grid,
+  body #xt-essentials-page-root .xt-essentials-page .xt-essentials-list,
+  body #searchResults.xt-native-search-presenter .xt-native-search-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 24px 12px !important;
+  }
+  body [data-xt-vinyl-browser] .xt-grid.xt-list,
+  body #xt-essentials-page-root .xt-essentials-page .xt-essentials-list-view,
+  body #searchResults.xt-native-search-presenter .xt-native-search-cards.is-list {
+    grid-template-columns: 1fr !important;
+    gap: 0 !important;
+  }
+  body #xt-essentials-page-root .xt-essentials-page .xt-essentials-list-view .xt-essentials-link {
+    grid-template-columns: 96px minmax(0, 1fr);
+  }
+  body [data-xt-vinyl-browser] .xt-tools,
+  body #xt-essentials-page-root .xt-essentials-page .xt-essentials-controls {
+    flex-wrap: wrap;
+  }
+  body #xt-essentials-page-root .xt-essentials-page .xt-essentials-view,
+  body [data-xt-vinyl-browser] .xt-view-controls {
+    margin-left: auto;
+  }
+}
