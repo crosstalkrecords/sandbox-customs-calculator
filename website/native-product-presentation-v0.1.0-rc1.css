@@ -1,0 +1,283 @@
+/* Crosstalk product presentation — review candidate v0.1.0-rc1.
+   CSS-only candidate. Every selector is scoped to the native #item product shell.
+   The basket control, price, stock and checkout remain Common Ground-owned. */
+
+#item {
+  --xt-ink: #29213d;
+  --xt-muted: #57515d;
+  --xt-line: #d8d3dd;
+  --xt-cover: #eeeae5;
+  --xt-focus: #754baf;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px !important;
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 60px) 16px 72px !important;
+  color: var(--xt-ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#item *,
+#item *::before,
+#item *::after {
+  box-sizing: border-box;
+}
+
+#item .item-layout-shell,
+#item .item-layout,
+#item .content,
+#item .left,
+#item .middle,
+#item .right {
+  min-width: 0;
+}
+
+#item
+  [data-testid="item-three-columns-left"] > .content.threeColumns {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr) !important;
+  gap: 18px clamp(28px, 4vw, 56px) !important;
+  align-items: start;
+  margin-bottom: 0 !important;
+}
+
+/* Reflow the existing native nodes into a gallery and a coherent buying column.
+   The CG event handlers and product variants stay attached to their own nodes. */
+#item [data-testid="item-three-columns-left"] > .content.threeColumns > .left {
+  grid-column: 1;
+  grid-row: 1 / span 4;
+}
+
+#item [data-testid="item-three-columns-left"] > .content.threeColumns > .middle {
+  display: contents;
+}
+
+#item [data-testid="item-three-columns-left"] > .content.threeColumns > .middle > .title {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+#item [data-testid="item-three-columns-left"] > .content.threeColumns > .right {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+#item [data-testid="item-three-columns-left"] > .content.threeColumns > .middle > .specs {
+  grid-column: 2;
+  grid-row: 3;
+}
+
+#item [data-testid="item-three-columns-left"] > .content.threeColumns > .middle > .description {
+  grid-column: 2;
+  grid-row: 4;
+}
+
+#item .title h1 {
+  margin: 0 0 8px !important;
+  color: var(--xt-muted);
+  font: 700 12px/1.35 Arial, Helvetica, sans-serif !important;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+#item .title h2 {
+  margin: 0 0 18px !important;
+  color: var(--xt-ink);
+  font: 600 clamp(31px, 4vw, 46px)/1.1 Georgia, "Times New Roman", serif !important;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+#item .images {
+  min-width: 0;
+  margin: 0 !important;
+}
+
+#item .images > img.main {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  max-height: 600px;
+  margin: 0 !important;
+  border-radius: 8px;
+  background: var(--xt-cover);
+  object-fit: contain;
+}
+
+#item .images .thumbnails {
+  margin-top: 12px;
+}
+
+#item .images .thumbnails a {
+  display: inline-flex;
+  padding: 4px;
+  border: 1px solid var(--xt-line);
+  border-radius: 6px;
+}
+
+#item .images .thumbnails a:focus-visible,
+#item .shareButton:focus-visible,
+#item .buyButton:focus-visible {
+  outline: 3px solid var(--xt-focus);
+  outline-offset: 3px;
+}
+
+#item .specs {
+  margin: 0 0 20px;
+  color: var(--xt-muted);
+  font: 13px/1.5 Arial, Helvetica, sans-serif;
+}
+
+#item .specs p { margin: 0; }
+
+#item .description {
+  color: var(--xt-ink);
+  font: 16px/1.65 Arial, Helvetica, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+#item .description > :first-child { margin-top: 0; }
+#item .description img,
+#item .description iframe { max-width: 100%; }
+#item .description a { text-underline-offset: 3px; }
+
+#item .buttons {
+  margin: 0 !important;
+  display: grid;
+  gap: 12px;
+}
+
+#item .buyButton.itemButton {
+  display: flex !important;
+  width: 100%;
+  min-height: 92px;
+  margin: 0 !important;
+  padding: 16px !important;
+  border: 1px solid var(--xt-line) !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: var(--xt-ink) !important;
+  text-align: left;
+  box-shadow: none !important;
+}
+
+#item .buyButton.itemButton .top {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#item .buyButton .prices .price {
+  color: var(--xt-ink) !important;
+  font: 700 23px/1.2 Arial, Helvetica, sans-serif !important;
+}
+
+#item .buyButton.available .top > span:last-child {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: var(--xt-ink);
+  color: #fff;
+  font: 700 14px/1.2 Arial, Helvetica, sans-serif;
+}
+
+#item .buyButton:not(.available) .top > span:last-child {
+  color: var(--xt-muted);
+  font-weight: 700;
+}
+
+#item .buyButton .bottom {
+  width: 100%;
+  margin-top: 10px;
+  color: var(--xt-muted);
+  font: 12px/1.4 Arial, Helvetica, sans-serif;
+}
+
+#item .buyButton .taxNotice p { margin: 0; }
+
+#item .shareButton.itemButton {
+  display: inline-flex !important;
+  width: auto !important;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 !important;
+  padding: 8px 16px;
+  border: 1px solid var(--xt-line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--xt-ink);
+  font-size: 14px;
+}
+
+#item .shareButton p { margin: 0; }
+
+/* Native suggestions are uncurated: the current voucher page includes unrelated
+   cables and a previous product view included A$0 items. Hide until curated. */
+#item .suggestions { display: none !important; }
+
+/* A single thumbnail only repeats the main artwork; keep multiple-image galleries intact. */
+#item .images .thumbnails:has(> a:only-child) { display: none !important; }
+
+@media (max-width: 1100px) {
+  #item
+    [data-testid="item-three-columns-left"] > .content.threeColumns {
+    gap: 16px 28px !important;
+  }
+}
+
+@media (max-width: 760px) {
+  #item {
+    padding: 24px 16px 56px !important;
+  }
+
+  #item
+    [data-testid="item-three-columns-left"] > .content.threeColumns {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+  }
+
+  #item
+    [data-testid="item-three-columns-left"] > .content.threeColumns > .right {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  #item
+    [data-testid="item-three-columns-left"] > .content.threeColumns > .left {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  #item
+    [data-testid="item-three-columns-left"] > .content.threeColumns > .middle {
+    display: block;
+  }
+
+  #item
+    [data-testid="item-three-columns-left"] > .content.threeColumns > .middle > * {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  #item .item-layout.mobile > .content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin: 0 !important;
+  }
+
+  #item .item-layout.mobile .title h2 {
+    margin-bottom: 0 !important;
+  }
+
+  #item .item-layout.mobile .buttons {
+    margin: 0 0 8px !important;
+  }
+}
