@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const shop = require('./shop-all-browser-v0.1.3-rc4.js');
+const shop = require('../shop-all-browser-v0.1.3-rc4.js');
 
 test('first-page cards carry real offer prices before the complete scan', () => {
   const item = {id:'1782705256',uri:'https://www.crosstalkrecords.com/product/1782705256/voucher',
