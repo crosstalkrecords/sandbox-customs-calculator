@@ -394,6 +394,7 @@
     ${ROOT_SELECTOR} [data-xt-status]{display:block;margin:0 0 16px;color:#57515d;font-size:13px}
     ${ROOT_SELECTOR} .xt-tools select{min-height:44px;border:1px solid #bdb7c4;border-radius:8px;padding:7px}
     ${ROOT_SELECTOR} .xt-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 14px}
+    ${ROOT_SELECTOR} .xt-grid.xt-updating{opacity:.32;filter:grayscale(.4);pointer-events:none;user-select:none}
     ${ROOT_SELECTOR} .xt-card{min-width:0}
     ${ROOT_SELECTOR} .xt-card a{display:block;color:inherit;text-decoration:none}
     ${ROOT_SELECTOR} .xt-card a:hover .xt-title{text-decoration:underline}
@@ -576,6 +577,7 @@
     hideNativeCollection(true);
     panel.hidden = true; openButton.hidden = true; edgeGrip.hidden = true; clear.hidden = true;
     $('.xt-layout').classList.add('xt-no-facets');
+    let staleGrid = false;
     let state = { facets: {}, search: '', sort: 'recent', nextPage: 1, hasMore: true, fullRows: null,
       facetConfig: {}, facetGeneration: 0, facetActive: null,
       seen: new Set(), count: 0, generation: 0, busy: false, active: null,
@@ -987,6 +989,10 @@
         if (generation !== state.generation) return;
         state.seen = batchSeen;
         state.nextPage = batch.nextPage; state.hasMore = batch.hasMore;
+        if (staleGrid) {
+          grid.replaceChildren(); staleGrid = false;
+          grid.classList.remove('xt-updating'); grid.removeAttribute('aria-busy');
+        }
         if (batch.rows.length) {
           grid.insertAdjacentHTML('beforeend', batch.rows.map(cardHTML).join(''));
           state.count += batch.rows.length;
@@ -1032,7 +1038,11 @@
       state.generation++;
       state.active?.abort();
       state.busy = false; state.nextPage = 1; state.hasMore = true; state.fullRows = null;
-      state.seen = new Set(); state.count = 0; state.targetShown = targetShown; grid.replaceChildren();
+      state.seen = new Set(); state.count = 0; state.targetShown = targetShown;
+      staleGrid = Boolean(grid.children.length);
+      if (staleGrid) {
+        grid.classList.add('xt-updating');grid.setAttribute('aria-busy','true');
+      } else grid.replaceChildren();
       grid.hidden = false; hideNativeCollection(true);
       fallback.hidden = true;
       renderChips();
