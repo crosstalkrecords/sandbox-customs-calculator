@@ -452,7 +452,7 @@
       ${ROOT_SELECTOR} .xt-tools select{min-width:0;width:100%;font-size:13px}
       ${ROOT_SELECTOR} .xt-order{font-size:12px}
       ${ROOT_SELECTOR} .xt-view-controls{margin-left:0}
-      ${ROOT_SELECTOR} .xt-view-controls button{min-width:38px;padding:6px}
+      ${ROOT_SELECTOR} .xt-view-controls button{min-width:38px!important;padding:6px!important}
     }
     @media(prefers-reduced-motion:reduce){${ROOT_SELECTOR} .xt-facets{transition:none}}
   `;
