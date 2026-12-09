@@ -344,8 +344,13 @@
       ${ROOT} .xt-scrim.open{display:block;position:fixed;inset:0;z-index:1000001;background:#211d1b99}
       ${ROOT} .xt-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
     @media(max-width:590px){${ROOT} .xt-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
-      ${ROOT} .xt-search{align-items:stretch}${ROOT} .xt-tools{gap:8px}
-      ${ROOT} .xt-tools select{min-width:145px}${ROOT} .xt-letters button{min-width:29px}}
+      ${ROOT} .xt-lead{margin:18px 0 14px}${ROOT} .xt-search{align-items:stretch;margin-bottom:12px}
+      ${ROOT} .xt-tools{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:7px;margin-bottom:8px}
+      ${ROOT} .xt-filter-button{padding:8px 10px}${ROOT} .xt-tools label{min-width:0;font-size:0}
+      ${ROOT} .xt-tools select{min-width:0;width:100%;font-size:13px}
+      ${ROOT} .xt-view{margin-left:0}${ROOT} .xt-view button{min-width:38px;padding:6px}
+      ${ROOT} .xt-letters{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;white-space:nowrap;margin:0 0 11px;padding:0 0 4px;scrollbar-width:thin}
+      ${ROOT} .xt-letters button{flex:0 0 31px;min-width:31px;scroll-snap-align:start}}
     @media(prefers-reduced-motion:reduce){${ROOT} .xt-facets{transition:none}${ROOT} .xt-indexing .xt-status:before{animation:none}}
   `;
   function mount(root, { query=transport, storage=window.localStorage, session=window.sessionStorage }={}) {
