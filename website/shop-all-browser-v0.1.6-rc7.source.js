@@ -20,8 +20,8 @@
   const SCAN_CONCURRENCY = 8;
   const CACHE_MS = 10 * 60 * 1000;
   const CACHE_MAX_AGE_MS = 24 * 60 * 60 * 1000;
-  const CACHE_KEY = 'xt-shop-all-v2';
-  const CACHE_SCHEMA = 2;
+  const CACHE_KEY = 'xt-shop-all-v3';
+  const CACHE_SCHEMA = 3;
   const SEED_MAX_AGE_MS = 30 * 24 * 60 * 60 * 1000;
   /* PUBLIC_SEED_PLACEHOLDER */
   const HOSTS = new Set(['www.crosstalkrecords.com', 'crosstalkrecords.com',
@@ -189,11 +189,12 @@
         Number.isFinite(o.price) && o.price >= 0 && typeof o.used === 'boolean'));
   }
   function readCache(storage, session, now=Date.now()) {
-    for(const [source,key] of [[storage,CACHE_KEY],[session,'xt-shop-all-v1']]) {
+    for(const [source,key] of [[storage,CACHE_KEY],[storage,'xt-shop-all-v2'],[session,'xt-shop-all-v1']]) {
       try {
         const cached=JSON.parse(source?.getItem(key)||'null');
         if(cached?.at<=now+60000 && now-cached.at>=0 && now-cached.at<CACHE_MAX_AGE_MS &&
-          (key===CACHE_KEY ? cached.schema===CACHE_SCHEMA : cached.version==='0.1.4-rc5') &&
+          (key===CACHE_KEY ? cached.schema===CACHE_SCHEMA :
+            key==='xt-shop-all-v2' ? cached.schema===2 : cached.version==='0.1.4-rc5') &&
           validRows(cached.rows)) return {at:cached.at,rows:cached.rows};
       } catch {}
     }
