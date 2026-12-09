@@ -1,7 +1,8 @@
 /* Crosstalk public in-stock catalogue snapshot. Runs as a Railway cron job. */
 import { S3Client } from 'bun';
 
-const API = 'https://www.crosstalkrecords.com/graphql';
+// Common Ground documents the shop subdomain as its server-side Client API endpoint.
+const API = 'https://crosstalk-records.common-ground.io/graphql';
 const LIMIT = 100, MAX_PAGES = 30, CONCURRENCY = 6;
 const QUERY = `query CrosstalkShopAll($filters: InventoryFiltersInput!, $pagination: PaginationInput!) {
   inventoryItems(filters:$filters,pagination:$pagination) {
