@@ -274,3 +274,9 @@ html:has(#header.mobile #mobileMenu.open),
 body:has(#header.mobile #mobileMenu.open) {
   overflow: hidden !important;
 }
+
+/* Reserve space above the controls for the existing floating Eliza switch. */
+body:has(.xt-eliza-toggle) #header.mobile .header-shell-mobile .profileAndBasket {
+  box-sizing: border-box;
+  padding-top: 36px !important;
+}

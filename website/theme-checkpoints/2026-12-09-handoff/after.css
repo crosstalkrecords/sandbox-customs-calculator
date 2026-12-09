@@ -1880,6 +1880,7 @@ main>#collection:has(a[href^="/collection/22/japanese-pressings"]):not([data-xt-
 main>#collection:has(a[href^="/collection/22/japanese-pressings"]):not([data-xt-japanese-native-hidden])>*{visibility:hidden;animation:xt-native-reveal 0s 5s forwards}
 main>#collection:has(a[href^="/collection/22/japanese-pressings"]):not([data-xt-japanese-native-hidden])::before{content:'JAPANESE PRESSINGS · CHECKING RECORDS';position:absolute;top:16px;left:20px;color:#625c64;font:700 13px/1.4 Arial,sans-serif;letter-spacing:.06em;animation:xt-native-note-hide 0s 5s forwards}
 
+
 /* Crosstalk mobile navigation repair — 9 December 2026.
    Follow Common Ground's actual mobile state, including tablet widths.
    Native burger, dropdown and closed-menu visibility remain in control. */
@@ -2155,4 +2156,10 @@ main>#collection:has(a[href^="/collection/22/japanese-pressings"]):not([data-xt-
 html:has(#header.mobile #mobileMenu.open),
 body:has(#header.mobile #mobileMenu.open) {
   overflow: hidden !important;
+}
+
+/* Reserve space above the controls for the existing floating Eliza switch. */
+body:has(.xt-eliza-toggle) #header.mobile .header-shell-mobile .profileAndBasket {
+  box-sizing: border-box;
+  padding-top: 36px !important;
 }
