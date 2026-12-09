@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const shop = require('./shop-all-browser-v0.1.6-rc7.js');
+const shop = require('../shop-all-browser-v0.1.6-rc7.js');
 
 test('published stock seed is complete, sanitised and supports global sorts', () => {
   const rows = shop.PUBLIC_SEED.rows;
