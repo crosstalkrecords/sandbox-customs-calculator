@@ -1,0 +1,20 @@
+/* Shop All presentation: preserve complete artwork and align mobile alphabet labels. */
+[data-xt-all-browser] .xt-card .xt-cover img {
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 590px) {
+  [data-xt-all-browser] .xt-letters button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0;
+  }
+
+  [data-xt-all-browser] .xt-letters button:first-child {
+    min-width: 36px;
+    flex-basis: 36px;
+  }
+}
