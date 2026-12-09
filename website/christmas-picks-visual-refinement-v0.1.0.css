@@ -1,0 +1,22 @@
+/* Keep the existing hand-drawn hat, perched on the cover instead of floating
+   above it. The SVG's brim sits around 72% of its height; the translation
+   leaves that brim overlapping the sleeve edge by a few pixels. */
+#article.homepage .xt-essentials-card.xt-essentials-hat .xt-essentials-art::after,
+#xt-essentials-page-root .xt-essentials-card.xt-essentials-hat .xt-essentials-art::after {
+  width: clamp(30px, 22%, 42px) !important;
+  top: 4px !important;
+  right: 0 !important;
+  transform: translate(22%, -60%) rotate(12deg) !important;
+  transform-origin: 50% 75% !important;
+  filter: drop-shadow(0 1px 0 #0002) !important;
+}
+
+/* The 64–76px list thumbnails get the same ornament at a smaller scale. */
+#article.homepage .xt-essentials-list-view .xt-essentials-card.xt-essentials-hat .xt-essentials-art::after,
+#xt-essentials-page-root .xt-essentials-list-view .xt-essentials-card.xt-essentials-hat .xt-essentials-art::after {
+  width: 22px !important;
+  top: 3px !important;
+}
+
+/* Align the shelf title with the covers rather than the global article-heading indent. */
+#article.homepage .xt-essentials-head #xt-essentials-title { padding-left: 0 !important; }
