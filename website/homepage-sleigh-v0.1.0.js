@@ -27,13 +27,13 @@
   </svg>`;
   const css = `
     ${HOME}{position:relative;overflow:hidden}
-    ${HOME} .${CLASS}{position:absolute;z-index:2;left:100%;top:4%;width:44%;max-width:470px;min-width:250px;
+    ${HOME} .${CLASS}{position:absolute;z-index:2;left:100%;top:2%;width:22%;max-width:235px;min-width:160px;
       pointer-events:none;filter:drop-shadow(0 1px 2px #10102299);opacity:.82;
       animation:xt-sleigh-cross 23s linear infinite}
     ${HOME} .${CLASS} svg{display:block;width:100%;height:auto}
     @keyframes xt-sleigh-cross{from{left:100%;transform:translateX(0)}to{left:0;transform:translateX(-100%)}}
-    @media(max-width:590px){${HOME} .${CLASS}{top:4%;width:62%;min-width:205px;opacity:.76}}
-    @media(prefers-reduced-motion:reduce){${HOME} .${CLASS}{animation:none;left:auto;right:2%;top:3%;width:34%;min-width:145px;opacity:.55}}
+    @media(max-width:590px){${HOME} .${CLASS}{top:2%;width:42%;min-width:120px;opacity:.76}}
+    @media(prefers-reduced-motion:reduce){${HOME} .${CLASS}{animation:none;left:auto;right:2%;top:2%;width:22%;min-width:120px;opacity:.55}}
   `;
   function mount() {
     if (location.pathname.replace(/\/+$/,'') !== '') return;
