@@ -1,0 +1,141 @@
+{
+  "dateSydney": "2026-12-10",
+  "activeTheme": "6b1686abd5e26ce58b8477fe",
+  "shipping": {
+    "freeAboveAUD": 150,
+    "strictlyAbove": true,
+    "automatic": true,
+    "countries": "Australia, New Zealand, remaining configured worldwide destinations",
+    "turntableMixedBasket": {
+      "subtotal": 1069,
+      "destinationsWithFreeQuote": [
+        "Australia",
+        "New Zealand",
+        "United Kingdom"
+      ],
+      "australiaReachedPayment": true,
+      "turntableConfiguredWeightGrams": 12000,
+      "totalBasketWeight": "greater than 12000g; product weight estimates, not a packed measurement"
+    },
+    "exact150Basket": {
+      "items": [
+        "The War On Drugs \u2014 Lost In The Dream",
+        "Deep Purple \u2014 Machine Head"
+      ],
+      "weightGrams": 690,
+      "australiaShipping": 15,
+      "newZealandShipping": 29,
+      "unitedKingdomShipping": 55
+    },
+    "nzAddedBands": [
+      {
+        "from": 600,
+        "to": 1000,
+        "price": 29
+      },
+      {
+        "from": 1001,
+        "to": 1500,
+        "price": 36.4
+      },
+      {
+        "from": 1501,
+        "to": 2000,
+        "price": 43.8
+      },
+      {
+        "from": 2001,
+        "to": 2500,
+        "price": 48.85
+      },
+      {
+        "from": 2501,
+        "to": 3000,
+        "price": 53.9
+      },
+      {
+        "from": 3001,
+        "to": 3500,
+        "price": 59
+      },
+      {
+        "from": 3501,
+        "to": 4000,
+        "price": 64.05
+      },
+      {
+        "from": 4001,
+        "to": 4500,
+        "price": 69.1
+      },
+      {
+        "from": 4501,
+        "to": 5000,
+        "price": 74.15
+      }
+    ],
+    "remainingPaidWeightCapsGrams": {
+      "Australia": 4999,
+      "NewZealand": 5000,
+      "otherDestinations": 1500
+    },
+    "manualUnpaidOrderModeEnabled": false
+  },
+  "products": [
+    {
+      "id": "6579971905",
+      "model": "AT-LP60X",
+      "price": 319,
+      "stock": 1
+    },
+    {
+      "id": "1678247042",
+      "model": "AT-LPW40WN",
+      "price": 699,
+      "stock": 2
+    },
+    {
+      "id": "1678248048",
+      "model": "AT-LP120XBT-USB",
+      "price": 829,
+      "stock": 1
+    }
+  ],
+  "gift": {
+    "nativeGeneratorVisuallyEnabled": true,
+    "expiry": "none",
+    "testedAmount": 25,
+    "postage": 0,
+    "reachedPayment": true,
+    "charged": false,
+    "emailAndRedemptionTested": false
+  },
+  "catalogue": {
+    "module": "0.1.7-rc10",
+    "liveCount": 1448,
+    "turntableSearchResults": 3,
+    "priceSort": [
+      319,
+      699,
+      829
+    ],
+    "listView": true,
+    "productNavigation": true,
+    "normalRefreshNoticeHidden": true
+  },
+  "mobile": {
+    "width": 360,
+    "noHorizontalOverflow": true,
+    "homepageVerified": true,
+    "orphanCompareTurntablesCount": 0,
+    "giftPreviewTypingVerified": true,
+    "turntableOrderLinkHeight": 48.39,
+    "hatsVisuallyVerified": true
+  },
+  "cartRestored": {
+    "items": 2,
+    "subtotal": 240,
+    "allTestItemsRemoved": true
+  },
+  "noOrderPlaced": true
+}

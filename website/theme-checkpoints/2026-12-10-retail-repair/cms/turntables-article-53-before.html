@@ -1,0 +1,224 @@
+<!-- Turntables Article embed, 7 December 2026. Information only; no stock, prices or purchase controls. -->
+<style>
+  #xt-turntables {
+    --xt-ink: #292239;
+    --xt-red: #cd302d;
+    --xt-line: #dedbe2;
+    width: min(100%, 1133px);
+    margin: 60px auto 88px;
+    color: var(--xt-ink);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  #xt-turntables, #xt-turntables * { box-sizing: border-box; }
+  #xt-turntables .xt-tt-hero {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 445px;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #292239;
+    color: #fff;
+    isolation: isolate;
+  }
+  #xt-turntables .xt-tt-hero-img,
+  #xt-turntables .xt-tt-hero::after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  #xt-turntables .xt-tt-hero-img {
+    object-fit: cover;
+    object-position: center;
+    z-index: -2;
+  }
+  #xt-turntables .xt-tt-hero::after {
+    content: "";
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(23, 16, 34, .78), rgba(23, 16, 34, .32) 65%, rgba(23, 16, 34, .08));
+  }
+  #xt-turntables .xt-tt-hero-copy { max-width: 680px; padding: clamp(30px, 5vw, 65px); }
+  #xt-turntables .xt-tt-kicker {
+    margin: 0 0 18px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    line-height: 1.5;
+    text-transform: uppercase;
+  }
+  #xt-turntables h1 {
+    margin: 0 0 18px;
+    color: inherit;
+    font: normal clamp(54px, 7.5vw, 86px)/1 Georgia, "Times New Roman", serif;
+    letter-spacing: -.035em;
+  }
+  #xt-turntables .xt-tt-hero-copy p:last-child { margin: 0; font-size: 18px; line-height: 1.5; }
+  #xt-turntables .xt-tt-intro {
+    margin: 29px 0 27px;
+    padding: 26px 0 0;
+    border-top: 1px solid #c8c2cd;
+  }
+  #xt-turntables .xt-tt-intro::before {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    margin: -29px 0 24px;
+    background: var(--xt-red);
+  }
+  #xt-turntables h2 {
+    margin: 0;
+    font: normal clamp(32px, 4vw, 44px)/1.1 Georgia, "Times New Roman", serif;
+  }
+  #xt-turntables .xt-tt-intro p { margin: 10px 0 0; color: #5c5961; line-height: 1.55; }
+  #xt-turntables .xt-tt-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  #xt-turntables .xt-tt-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--xt-line);
+    border-radius: 15px;
+    background: #fff;
+  }
+  #xt-turntables .xt-tt-card-image {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 1.12;
+    padding: 16px;
+    background: #f5f3f1;
+  }
+  #xt-turntables .xt-tt-card-image img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  #xt-turntables .xt-tt-card-body { padding: 21px 22px 25px; }
+  #xt-turntables .xt-tt-type {
+    margin: 0 0 10px;
+    color: #625c69;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+  }
+  #xt-turntables h3 {
+    margin: 0 0 8px;
+    color: var(--xt-ink);
+    font: normal clamp(24px, 2.4vw, 29px)/1.12 Georgia, "Times New Roman", serif;
+  }
+  #xt-turntables .xt-tt-finish { margin: 0 0 19px; color: #5e5964; font-size: 14px; }
+  #xt-turntables .xt-tt-facts { margin: 0 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--xt-line); }
+  #xt-turntables .xt-tt-facts li { padding: 9px 0; border-bottom: 1px solid var(--xt-line); font-size: 14px; line-height: 1.35; }
+  #xt-turntables a { color: var(--xt-ink); text-underline-offset: 4px; }
+  #xt-turntables a:hover { color: #6a487c; }
+  #xt-turntables a:focus-visible { outline: 3px solid var(--xt-red); outline-offset: 4px; }
+  #xt-turntables .xt-tt-source { font-size: 14px; font-weight: 700; }
+  #xt-turntables .xt-tt-contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 30px;
+    padding: 29px 32px;
+    border-radius: 15px;
+    background: var(--xt-ink);
+    color: #fff;
+  }
+  #xt-turntables .xt-tt-contact p { margin: 0; line-height: 1.5; }
+  #xt-turntables .xt-tt-contact strong { display: block; margin-bottom: 3px; font-size: 19px; }
+  #xt-turntables .xt-tt-contact a {
+    flex: none;
+    display: inline-block;
+    padding: 13px 19px;
+    border-radius: 999px;
+    background: #fff;
+    color: var(--xt-ink);
+    font-weight: 700;
+    text-decoration: none;
+  }
+  #xt-turntables .xt-tt-contact a:hover { color: #fff; background: #6a487c; }
+  @media (max-width: 850px) {
+    #xt-turntables .xt-tt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 620px) {
+    #xt-turntables { width: auto; margin: 0 16px 58px; }
+    #xt-turntables .xt-tt-hero { min-height: 350px; width: 100%; margin-left: 0; border-radius: 18px; }
+    #xt-turntables .xt-tt-hero-img { object-position: 55% center; }
+    #xt-turntables .xt-tt-hero::after { background: linear-gradient(0deg, rgba(23, 16, 34, .86), rgba(23, 16, 34, .18) 80%); }
+    #xt-turntables .xt-tt-hero-copy { padding: 29px 25px; }
+    #xt-turntables .xt-tt-hero-copy p:last-child { font-size: 16px; }
+    #xt-turntables .xt-tt-grid { grid-template-columns: 1fr; }
+    #xt-turntables .xt-tt-card-image { aspect-ratio: 1.4; }
+    #xt-turntables .xt-tt-contact { display: block; padding: 25px; }
+    #xt-turntables .xt-tt-contact a { margin-top: 18px; }
+  }
+</style>
+<div id="xt-turntables">
+  <header class="xt-tt-hero">
+    <img class="xt-tt-hero-img"
+      src="https://static.common-ground.io/shops/141/media/Turntables-Banner--h04t1dfaS-banner-free-ratio.jpeg"
+      alt="Audio-Technica turntable with a record against a brick wall"
+      width="1920" height="499" decoding="async">
+    <div class="xt-tt-hero-copy">
+      <p class="xt-tt-kicker">Crosstalk Records / Hi-fi</p>
+      <h1>Turntables</h1>
+      
+    </div>
+  </header>
+  <section aria-labelledby="xt-tt-models-title">
+    <div class="xt-tt-intro">
+      <h2 id="xt-tt-models-title">Three models</h2>
+      <p>Automatic, manual belt drive and manual direct drive. Ask us about availability and a suitable setup.</p>
+    </div>
+    <div class="xt-tt-grid">
+      <article class="xt-tt-card" data-model="AT-LP60X-BK">
+        <div class="xt-tt-card-image"><img loading="lazy" decoding="async"
+          src="https://www.audio-technica.com/media/converted/resized/640d2c4ddd1dd8ffdf97a31762d56bd7/1000x1000/catalog/product/a/t/at-lp60x_011x.webp"
+          alt="Black Audio-Technica AT-LP60X turntable" width="1000" height="1000"></div>
+        <div class="xt-tt-card-body">
+          <p class="xt-tt-type">Fully automatic / belt drive</p>
+          <h3>AT-LP60X</h3>
+          <p class="xt-tt-finish">Black</p>
+          <ul class="xt-tt-facts">
+            <li>33⅓ and 45 RPM</li>
+            <li>Integrated cartridge with replaceable stylus</li>
+            <li>Switchable phono or line output</li>
+          </ul>
+          <a class="xt-tt-source" href="https://www.audio-technica.com/en-au/at-lp60x">Full specifications at Audio-Technica</a>
+        </div>
+      </article>
+      <article class="xt-tt-card" data-model="AT-LPW40WN">
+        <div class="xt-tt-card-image"><img loading="lazy" decoding="async"
+          src="https://www.audio-technica.com/media/converted/resized/5d64c040aa9fd6a5bbcf7b9814889977/1000x1000/catalog/product/a/t/at-lpw40wn_011x.webp"
+          alt="Audio-Technica AT-LPW40WN turntable with simulated walnut veneer" width="1000" height="1000"></div>
+        <div class="xt-tt-card-body">
+          <p class="xt-tt-type">Manual / belt drive</p>
+          <h3>AT-LPW40WN</h3>
+          <p class="xt-tt-finish">Simulated walnut veneer</p>
+          <ul class="xt-tt-facts">
+            <li>33⅓ and 45 RPM</li>
+            <li>Carbon-fibre tonearm with AT-VM95E cartridge</li>
+            <li>Switchable phono or line output</li>
+          </ul>
+          <a class="xt-tt-source" href="https://www.audio-technica.com/en-au/at-lpw40wn">Full specifications at Audio-Technica</a>
+        </div>
+      </article>
+      <article class="xt-tt-card" data-model="AT-LP120XBT-USB-BK">
+        <div class="xt-tt-card-image"><img loading="lazy" decoding="async"
+          src="https://www.audio-technica.com/media/converted/resized/03275ff551c7ad595f1b24c6689e9488/1000x1000/catalog/product/a/t/at-lp120xbt-usb_011x.webp"
+          alt="Black Audio-Technica AT-LP120XBT-USB turntable" width="1000" height="1000"></div>
+        <div class="xt-tt-card-body">
+          <p class="xt-tt-type">Manual / direct drive</p>
+          <h3>AT-LP120XBT-USB</h3>
+          <p class="xt-tt-finish">Black</p>
+          <ul class="xt-tt-facts">
+            <li>33⅓, 45 and 78 RPM</li>
+            <li>AT-VM95E cartridge</li>
+            <li>Wired, Bluetooth or USB output</li>
+          </ul>
+          <a class="xt-tt-source" href="https://www.audio-technica.com/en-au/at-lp120xbt-usb">Full specifications at Audio-Technica</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <aside class="xt-tt-contact" aria-label="Turntable enquiries">
+    <p><strong>Talk to us</strong>Ask us about the turntable and speakers you have in mind.</p>
+    <a href="/contact-us">Contact us</a>
+  </aside>
+</div>

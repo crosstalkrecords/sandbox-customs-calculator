@@ -1,0 +1,163 @@
+{
+  "currency": "AUD",
+  "free_shipping": {
+    "subtotal_operator": ">",
+    "subtotal": 150,
+    "automatic": true,
+    "code_required": false,
+    "all_three_policies": true
+  },
+  "australia": {
+    "free_above_aud": 150,
+    "paid_weight_bands_grams": [
+      {
+        "from": 1,
+        "to": 1499,
+        "price": 15
+      },
+      {
+        "from": 1500,
+        "to": 4999,
+        "price": 25
+      }
+    ]
+  },
+  "new_zealand": {
+    "free_above_aud": 150,
+    "method": "International standard shipping",
+    "paid_weight_bands_grams": [
+      {
+        "from": 1,
+        "to": 599,
+        "price": 25
+      },
+      {
+        "from": 600,
+        "to": 1000,
+        "price": 29
+      },
+      {
+        "from": 1001,
+        "to": 1500,
+        "price": 36.4
+      },
+      {
+        "from": 1501,
+        "to": 2000,
+        "price": 43.8
+      },
+      {
+        "from": 2001,
+        "to": 2500,
+        "price": 48.85
+      },
+      {
+        "from": 2501,
+        "to": 3000,
+        "price": 53.9
+      },
+      {
+        "from": 3001,
+        "to": 3500,
+        "price": 59
+      },
+      {
+        "from": 3501,
+        "to": 4000,
+        "price": 64.05
+      },
+      {
+        "from": 4001,
+        "to": 4500,
+        "price": 69.1
+      },
+      {
+        "from": 4501,
+        "to": 5000,
+        "price": 74.15
+      }
+    ],
+    "changed_bands": [
+      {
+        "from": 600,
+        "to": 1000,
+        "price": 29
+      },
+      {
+        "from": 1001,
+        "to": 1500,
+        "price": 36.4
+      },
+      {
+        "from": 1501,
+        "to": 2000,
+        "price": 43.8
+      },
+      {
+        "from": 2001,
+        "to": 2500,
+        "price": 48.85
+      },
+      {
+        "from": 2501,
+        "to": 3000,
+        "price": 53.9
+      },
+      {
+        "from": 3001,
+        "to": 3500,
+        "price": 59
+      },
+      {
+        "from": 3501,
+        "to": 4000,
+        "price": 64.05
+      },
+      {
+        "from": 4001,
+        "to": 4500,
+        "price": 69.1
+      },
+      {
+        "from": 4501,
+        "to": 5000,
+        "price": 74.15
+      }
+    ],
+    "changed_band_basis": {
+      "authority": "Australia Post",
+      "source_url": "https://auspost.com.au/content/dam/auspost_corp/media/documents/australia-post-rates-determination.pdf?fm=search-organic",
+      "effective_date": "2026-09-01",
+      "table": 37,
+      "pdf_page": 43,
+      "service": "International Standard to New Zealand",
+      "verification": "Root retrieved and checked primary tariff against added bands"
+    }
+  },
+  "remaining_configured_worldwide_destinations": {
+    "free_above_aud": 150,
+    "paid_weight_bands_grams": [
+      {
+        "from": 1,
+        "to": 599,
+        "price": 45
+      },
+      {
+        "from": 600,
+        "to": 1500,
+        "price": 55
+      }
+    ]
+  },
+  "remaining_limit": "For product subtotals of A$150 or less, no paid rate is configured above 4999g in Australia, 5000g in New Zealand, or 1500g elsewhere. The user-facing Shipping policy directs larger/individual delivery quotes to the shop before ordering.",
+  "manual_unpaid_order_mode_enabled": false,
+  "quote_verification": {
+    "subtotal": 150,
+    "directly_verified_product_weight_grams": 690,
+    "australia": 15,
+    "new_zealand": 29,
+    "united_kingdom": 55,
+    "free_shipping_at_equality": false
+  },
+  "provenance": "Parent root native admin and checkout observations. No addresses, full AX snapshots or checkout session URLs stored."
+}

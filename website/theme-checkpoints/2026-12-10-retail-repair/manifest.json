@@ -1,0 +1,217 @@
+{
+  "date_local": "2026-12-10",
+  "timezone": "Australia/Sydney",
+  "publication_status": "Live UI changes verified; durable source checkpoint",
+  "repository": {
+    "owner": "crosstalkrecords",
+    "name": "sandbox-customs-calculator",
+    "branch": "review/webstore-handoff-20261209",
+    "base_commit": "d996bd3dbf46169cb8020d47ffdc5754bc9d3f80"
+  },
+  "theme": {
+    "active_id": "6b1686abd5e26ce58b8477fe",
+    "staging_id": "6b1885903ea1a6ce04726d46",
+    "readback": "Parent copied active editor sources after save and reload",
+    "before_matches_prior_checkpoint": true,
+    "after_css_matches_candidate": true,
+    "after_js_difference_from_candidate": "Native formatting only: expanded two-entry array and removed final newline",
+    "javascript_syntax_passed": true,
+    "saved_js_voucher_tests": "3 of 3 passed"
+  },
+  "shipping": {
+    "mode": "automatic",
+    "threshold_aud": 150,
+    "threshold_operator": ">",
+    "destinations": "Australia, New Zealand and remaining configured worldwide destinations",
+    "code_required": false,
+    "three_policies_saved": true,
+    "turntable_mixed_basket": {
+      "subtotal": 1069,
+      "destinationsWithFreeQuote": [
+        "Australia",
+        "New Zealand",
+        "United Kingdom"
+      ],
+      "australiaReachedPayment": true,
+      "turntableConfiguredWeightGrams": 12000,
+      "totalBasketWeight": "greater than 12000g; product weight estimates, not a packed measurement"
+    },
+    "exact_150_boundary": {
+      "items": [
+        "The War On Drugs \u2014 Lost In The Dream",
+        "Deep Purple \u2014 Machine Head"
+      ],
+      "weightGrams": 690,
+      "australiaShipping": 15,
+      "newZealandShipping": 29,
+      "unitedKingdomShipping": 55
+    },
+    "new_zealand_missing_rate_repaired": true,
+    "paid_weight_caps_grams": {
+      "Australia": 4999,
+      "NewZealand": 5000,
+      "otherDestinations": 1500
+    },
+    "manual_unpaid_order_mode_enabled": false,
+    "structured_policy_file": "shipping-policies.json"
+  },
+  "cms": {
+    "homepage_article_7": "Removed orphan Compare turntables native button; normal navigation retained",
+    "turntables_article_53": "Added model prices and direct native product links",
+    "public_shipping_route": "Native Preferences > Legal shipping policy is the source; updated and publicly verified",
+    "legacy_shipping_article_17": "Updated iframe embed to readable shipping content, but this is not the public shipping route"
+  },
+  "products": [
+    {
+      "model": "AT-LP60X Black",
+      "native_id": "6579971905",
+      "price_aud": 319,
+      "published_quantity": 1,
+      "public_path": "/product/6579971905/audio-technica-at-lp60x-automatic-turntable-black",
+      "native_public_price_and_add_to_basket_verified": true
+    },
+    {
+      "model": "AT-LPW40WN Walnut",
+      "native_id": "1678247042",
+      "price_aud": 699,
+      "published_quantity": 2,
+      "public_path": "/product/1678247042/Audio-Technica-LP40WN",
+      "native_public_price_and_add_to_basket_verified": true
+    },
+    {
+      "model": "AT-LP120XBT-USB Black",
+      "native_id": "1678248048",
+      "price_aud": 829,
+      "published_quantity": 1,
+      "public_path": "/product/1678248048/Audio-Technica-LP120XBT-USB",
+      "native_public_price_and_add_to_basket_verified": true,
+      "actual_add_to_basket_verified": true
+    }
+  ],
+  "verification_provenance": {
+    "code": "This checkpoint agent inspected exact local source diffs and hashes",
+    "browser": "Parent root browser observations, reported in handover"
+  },
+  "unverified": [
+    "Actual payment settlement",
+    "Order-confirmation email delivery",
+    "Gift voucher code issuance",
+    "Gift voucher redemption"
+  ],
+  "payment_or_order_placed": false,
+  "privacy": "No test customer details, checkout session URLs, credentials or tokens in checkpoint",
+  "files": [
+    {
+      "path": "after.css",
+      "bytes": 81892,
+      "sha256": "3606b37efac79887617dfa20a14898e33b9f9615a692351e3ebd5c0f97fb812a"
+    },
+    {
+      "path": "after.js",
+      "bytes": 27398,
+      "sha256": "38400366166f52064a23de9e1df6f690c66c0392c388547275929bcf3bb5fba2"
+    },
+    {
+      "path": "before.css",
+      "bytes": 80013,
+      "sha256": "f0182f4a83d0404f2a02338b0cb9f5da7367c33e75a9edd161a4df834b035ba4"
+    },
+    {
+      "path": "before.js",
+      "bytes": 26639,
+      "sha256": "0532fa0276896b048ef1740d5fd9865b8997ffd623d93194fb456042af28c982"
+    },
+    {
+      "path": "cms/homepage-article-7-removed-button.html",
+      "bytes": 2101,
+      "sha256": "49655ef833fa6331847502ab1a515fa749131387b0d945e23b600302019220ee"
+    },
+    {
+      "path": "cms/legacy-shipping-article-17-after.html",
+      "bytes": 1425,
+      "sha256": "d51a4a82e73d7e5e29baf5480ffeca7376fce628f3cef5bfcf63d55593a6444f"
+    },
+    {
+      "path": "cms/legacy-shipping-article-17-before.html",
+      "bytes": 209,
+      "sha256": "70ce1f3c9793ed385570e8183ed94d3190d66ea8c2aa069bc3e5eb83e5b3c208"
+    },
+    {
+      "path": "cms/native-shipping-policy-after.html",
+      "bytes": 979,
+      "sha256": "98b4804e1caca39b9629017cfea006732ec1a76d861e3a207b6d0ca3d16b4737"
+    },
+    {
+      "path": "cms/native-shipping-policy-before.html",
+      "bytes": 995,
+      "sha256": "79238bd86c5aee964b565adf0f1b8f76af2112b3c8fe366f2558d2040f28ce82"
+    },
+    {
+      "path": "cms/turntables-article-53-after.html",
+      "bytes": 10094,
+      "sha256": "c46c9c46f4d103ab52733b064c9564029dac49010d90bf60c0b6f60cb0a2bd3e"
+    },
+    {
+      "path": "cms/turntables-article-53-before.html",
+      "bytes": 9107,
+      "sha256": "47c638e93c7f91c43ce9ae318fbe04a503bab3981129540456bfdcd573e94528"
+    },
+    {
+      "path": "shipping-policies.json",
+      "bytes": 3489,
+      "sha256": "2a7a4b7d57d11e7362ed4328333febc263a152d2a40a664674c7c9f619eabfe0"
+    },
+    {
+      "path": "tests/voucher-form-refinement.test.cjs",
+      "bytes": 5659,
+      "sha256": "fa479999aad54074b36e84c4ff14493eec0537274b94a9e276aca0173b3a44d6"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 3001,
+      "sha256": "b50a3b2891eb1dd5903c70a148bce45363cb5eb88c5495c008ab10ba36ed87c8"
+    }
+  ],
+  "gift": {
+    "native_generator_visually_enabled": true,
+    "expiry": "none",
+    "configuration_changed": false,
+    "amount_aud_25_alone_reached_payment": true,
+    "shipping_aud": 0,
+    "charged": false,
+    "email_and_redemption_tested": false
+  },
+  "catalogue": {
+    "module": "0.1.7-rc10",
+    "liveCount": 1448,
+    "turntableSearchResults": 3,
+    "priceSort": [
+      319,
+      699,
+      829
+    ],
+    "listView": true,
+    "productNavigation": true,
+    "normalRefreshNoticeHidden": true
+  },
+  "mobile": {
+    "width": 360,
+    "noHorizontalOverflow": true,
+    "homepageVerified": true,
+    "orphanCompareTurntablesCount": 0,
+    "giftPreviewTypingVerified": true,
+    "turntableOrderLinkHeight": 48.39,
+    "hatsVisuallyVerified": true
+  },
+  "cart_restored": {
+    "items": 2,
+    "subtotal": 240,
+    "allTestItemsRemoved": true
+  },
+  "known_limitations": [
+    "Actual payment, settlement, order-confirmation email and gift-code issuance/redemption not tested",
+    "Paid shipping weight caps remain for subtotals of A$150 or less: Australia 4999g, New Zealand 5000g, other destinations 1500g",
+    "Product weights are configured estimates, not measured packed weights",
+    "Gift designer personalisation is a printable preview rather than data passed into the native order/email"
+  ]
+}
