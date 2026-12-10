@@ -1,0 +1,2345 @@
+/* =========================================================
+   🔒 LOCKED BASE (KNOWN GOOD)
+   DO NOT “CLEAN UP”
+   This section is here because CG has quirks.
+   If you want to improve something, add a patch BELOW.
+   ========================================================= */
+
+/************************************************************
+ CROSSTALK SAFE STARTER CSS
+ ------------------------------------------------------------
+ PURPOSE:
+ A clean, organized baseline you can safely build on.
+ Everything is grouped into labeled sections.
+
+ HOW TO USE:
+ - Use Cmd/Ctrl + F to jump to sections
+ - Only edit inside the section you care about
+ - Add new styles under the appropriate heading
+************************************************************/
+
+/* =========================================================
+   📍 0) GLOBAL BASE — DO NOT PANIC ZONE
+   Controls fonts, body spacing, general defaults
+   ========================================================= */
+
+body {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Stable scrollbar (prevents layout shift) */
+html {
+  overflow-y: scroll;
+  scrollbar-gutter: stable;
+}
+
+/* =========================================================
+   🧭 1) HEADER / NAV BAR (TOP MENU)
+   This controls the main site navigation
+   Search term: nav.menu.header
+   ========================================================= */
+
+nav.menu.header {
+  position: relative;
+  z-index: 1000;
+}
+
+/* NAV TEXT STYLE */
+.menu.header .content > a.link,
+.menu.header .navItem {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Dropdown arrow alignment */
+.menu.header .navItem .cg-icon-down {
+  margin-left: 0.3em;
+  font-size: 0.8em;
+}
+
+/* DROPDOWN MENU PANEL */
+.menu.header .subMenu {
+  z-index: 9999; /* ensures it appears above content */
+}
+
+/* Dropdown links */
+.menu.header .subMenu a.link {
+  font-size: 12px;
+  text-transform: none;
+}
+
+/* =========================================================
+   🖼️ 2) HERO IMAGE BLOCK (TOP BANNER IMAGE)
+   Controls the big space header image
+   Search term: xt-hero
+   ========================================================= */
+
+.xt-hero {
+  width: 100%;
+  margin: 18px auto;
+  max-width: 1100px;
+}
+
+.xt-hero-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 18px; /* remove if you want square */
+}
+
+/* =========================================================
+   🖤 3) LEADER BLACK BOX (INTRO TEXT STRIP)
+   The black text block under the hero image
+   Search term: xt-leader
+   ========================================================= */
+
+.xt-leader.black-box {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 12px 14px;
+  margin: 0 auto 18px;
+  max-width: 1100px;
+  border-radius: 12px;
+}
+
+.xt-leader .bold-text {
+  font-weight: 700;
+}
+
+/* =========================================================
+   🧱 4) MAIN CONTENT AREA
+   Controls width + spacing of page content
+   Search term: #content.centered
+   ========================================================= */
+
+#content.centered {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   📦 5) PRODUCT GRID (RECORD ITEMS)
+   Controls album tiles in collections
+   Search term: releaseItem
+   ========================================================= */
+
+.tile.releaseItem {
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 28px;
+}
+
+.tile.releaseItem .artwork img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================================================
+   🔧 6) CUSTOM HTML EMBEDS (SAFE ZONE)
+   Use this section for experimental blocks
+   Add new custom classes here
+   ========================================================= */
+
+/* Example placeholder */
+.xt-custom {
+  /* your future custom styles go here */
+}
+
+/* =========================================================
+   🧭 6.5) NAV FIXES (Crosstalk-specific)
+   ========================================================= */
+/* XT NAV — STOP THE NAV ROW ITSELF WRAPPING */
+.menu.header .content {
+  flex-wrap: nowrap !important;
+}
+
+/* ==============================
+   XT NAV — FORCE SINGLE-LINE LABELS
+   ============================== */
+
+.menu.header .content > a.link,
+.menu.header .content > button.navItem {
+  flex: 0 0 auto !important; /* don’t let items shrink */
+  white-space: nowrap !important; /* no breaks at spaces */
+  min-width: max-content !important; /* size to content */
+}
+
+/* If CG wraps the label in spans/divs, force them inline too */
+.menu.header .content > a.link *,
+.menu.header .content > button.navItem * {
+  display: inline !important;
+  white-space: nowrap !important;
+}
+/* =========================================================
+   🌌 6.6) NAV STYLE — SPACE PILL (SAFE)
+   ========================================================= */
+
+nav.menu.header {
+  max-width: 1100px;
+  margin: 18px auto 16px;
+  border-radius: 999px;
+
+  background: rgba(28, 28, 34, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.22);
+  overflow: visible !important; /* dropdown escape hatch */
+}
+
+nav.menu.header > .content {
+  padding: 14px 22px;
+  gap: 18px;
+  justify-content: center;
+}
+
+nav.menu.header a.link,
+nav.menu.header button.navItem {
+  color: rgba(255, 255, 255, 0.92) !important;
+  padding: 10px 12px !important;
+  border-radius: 999px;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+nav.menu.header a.link:hover,
+nav.menu.header button.navItem:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #fff !important;
+  text-shadow: 0 0 14px rgba(255, 255, 255, 0.22);
+}
+
+/* Dropdown panel polish */
+nav.menu.header .subMenu {
+  background: rgba(18, 18, 22, 0.92) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.35) !important;
+  padding: 10px !important;
+  z-index: 9999 !important;
+}
+
+nav.menu.header .subMenu a.link,
+nav.menu.header .subMenu .entry a {
+  color: rgba(255, 255, 255, 0.92) !important;
+  padding: 10px 12px !important;
+  border-radius: 12px !important;
+  display: block !important;
+}
+
+nav.menu.header .subMenu a.link:hover,
+nav.menu.header .subMenu .entry a:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* =========================================================
+   📱 7) MOBILE ADJUSTMENTS
+   Rules inside here ONLY apply to small screens
+   ========================================================= */
+
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+  }
+
+  .xt-hero {
+    margin: 12px auto;
+    padding: 0 12px;
+  }
+
+  .xt-leader.black-box {
+    margin: 12px auto 18px;
+  }
+}
+
+/* =========================================================
+   🧪 8) TEMPORARY EXPERIMENT ZONE
+   Safe place to test things before committing
+   Delete when finished
+   ========================================================= */
+
+/* Add temporary CSS here */
+
+/* =========================================================
+   XT FIX: PRODUCT GRID / TILE RESET (SAFE)
+   Makes covers square, stops overlap, restores readable text
+   Paste at VERY BOTTOM
+   ========================================================= */
+
+/* 1) Ensure each product tile behaves like a normal block */
+.tile.releaseItem {
+  display: block !important;
+  position: relative !important;
+  overflow: visible !important;
+}
+
+/* 2) Lock artwork to a true square and clip the image inside */
+.tile.releaseItem .artwork {
+  width: 100% !important;
+  aspect-ratio: 1 / 1 !important;
+  overflow: hidden !important;
+  border-radius: 10px; /* optional, delete if you want sharp */
+  background: #f2f2f2; /* helps if an image loads slow */
+}
+
+.tile.releaseItem .artwork img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
+}
+
+/* 3) Put a bit of breathing room between image and text */
+.tile.releaseItem .priceAndActions {
+  margin-top: 10px !important;
+}
+
+/* 4) Stop title/artist lines from collapsing into each other */
+.tile.releaseItem p.artists,
+.tile.releaseItem p.title {
+  margin: 0 !important;
+  line-height: 1.25 !important;
+  overflow: hidden !important;
+}
+
+/* 5) Keep them to 2 lines max (readable, consistent card heights) */
+.tile.releaseItem p.artists {
+  display: -webkit-box !important;
+  -webkit-line-clamp: 1 !important;
+  -webkit-box-orient: vertical !important;
+}
+
+.tile.releaseItem p.title {
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+}
+
+/* 6) Price row: don’t let buttons shove layout around */
+.tile.releaseItem .priceAndActions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  flex-wrap: nowrap !important;
+}
+.tile.releaseItem .priceAndActions .actions {
+  margin-left: auto !important;
+}
+
+/* 7) Absolute last resort: prevent weird inherited min-heights */
+.tile.releaseItem * {
+  min-height: 0 !important;
+}
+
+/* ==============================
+   XT PRODUCTS — HARD FORCE SQUARE COVERS (BULLETPROOF)
+   ============================== */
+
+/* Make the artwork wrapper a true square using padding hack */
+.tile.releaseItem .artwork {
+  position: relative !important;
+  width: 100% !important;
+
+  /* Square box */
+  height: 0 !important;
+  padding-top: 100% !important;
+
+  overflow: hidden !important;
+  display: block !important;
+
+  /* Cancel any weird inherited sizing */
+  min-height: 0 !important;
+  max-height: none !important;
+}
+
+/* Any direct child inside artwork becomes an absolute fill layer */
+.tile.releaseItem .artwork > * {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Force actual image to fill square neatly */
+.tile.releaseItem .artwork img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important; /* crop to square */
+  object-position: center !important;
+  display: block !important;
+}
+/* ==============================
+   XT PRODUCTS — POLISH
+   ============================== */
+
+/* Add breathing room between items */
+.tile.releaseItem {
+  margin-bottom: 34px !important;
+}
+
+/* Subtle rounded artwork corners */
+.tile.releaseItem .artwork {
+  border-radius: 10px !important;
+}
+
+/* Gentle hover lift (desktop only) */
+@media (hover: hover) {
+  .tile.releaseItem {
+    transition:
+      transform 0.18s ease,
+      box-shadow 0.18s ease;
+  }
+
+  .tile.releaseItem:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+  }
+}
+/* ==============================
+   XT PRODUCTS — TEXT HIERARCHY
+   ============================== */
+
+.tile.releaseItem p.price {
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+}
+
+.tile.releaseItem p.artists {
+  font-weight: 500 !important;
+}
+
+.tile.releaseItem p.title {
+  opacity: 0.85;
+}
+/* ==============================
+   XT COLLECTION HEADINGS
+   ============================== */
+
+.block.collection .header .title h2 {
+  font-size: 1.05rem !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  font-weight: 600 !important;
+
+  margin-bottom: 18px !important;
+}
+/* =========================================================
+   XT: PREMIUM NAV + HERO (safe layer)
+   Paste in your TEMP EXPERIMENT ZONE
+   ========================================================= */
+
+/* ------------------------------
+   1) NAV PILL — layout + glass
+   ------------------------------ */
+
+.menu.header {
+  /* keeps dropdowns above content */
+  position: relative !important;
+  z-index: 9999 !important;
+
+  /* center the pill */
+  max-width: 1100px !important;
+  margin: 18px auto 18px !important;
+
+  /* pill shape */
+  border-radius: 999px !important;
+
+  /* premium “glass” */
+  background: rgba(20, 20, 24, 0.78) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.22) !important;
+
+  /* keep content inside rounded */
+  overflow: visible !important;
+}
+
+/* nav inner spacing + alignment */
+.menu.header .content {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 18px !important;
+
+  padding: 14px 22px !important;
+}
+
+/* ------------------------------
+   2) NAV ITEMS — typography + hover
+   ------------------------------ */
+
+.menu.header .content > a.link,
+.menu.header .content > button.navItem {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  padding: 10px 12px !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+
+  font-size: 12px !important;
+  font-weight: 650 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+
+  color: rgba(255, 255, 255, 0.92) !important;
+  background: transparent !important;
+  border-radius: 999px !important;
+
+  transition:
+    background-color 0.15s ease,
+    box-shadow 0.15s ease,
+    transform 0.15s ease !important;
+}
+
+/* subtle hover “button” feel */
+@media (hover: hover) {
+  .menu.header .content > a.link:hover,
+  .menu.header .content > button.navItem:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1) inset !important;
+    transform: translateY(-1px);
+  }
+}
+
+/* caret alignment */
+.menu.header .navItem .cg-icon-down {
+  margin-left: 6px !important;
+  transform: translateY(1px) !important;
+  opacity: 0.9 !important;
+}
+
+/* force single-line labels (keeps SHOP VINYL on one line) */
+.menu.header .content > a.link,
+.menu.header .content > button.navItem {
+  white-space: nowrap !important;
+  flex: 0 0 auto !important;
+  min-width: max-content !important;
+}
+.menu.header .content > a.link *,
+.menu.header .content > button.navItem * {
+  white-space: nowrap !important;
+}
+
+/* ------------------------------
+   3) DROPDOWNS — premium + visible
+   ------------------------------ */
+
+.menu.header .subMenu {
+  z-index: 100000 !important;
+  border-radius: 16px !important;
+
+  background: rgba(18, 18, 22, 0.92) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.32) !important;
+  overflow: hidden !important;
+
+  /* IMPORTANT: stop the “giant white box” effect */
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* dropdown items */
+.menu.header .subMenu a.link,
+.menu.header .subMenu .entry a {
+  color: rgba(255, 255, 255, 0.92) !important;
+  padding: 10px 14px !important;
+  border-radius: 10px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  font-size: 12px !important;
+}
+
+/* hover */
+.menu.header .subMenu a.link:hover,
+.menu.header .subMenu .entry a:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* ------------------------------
+   4) HERO IMAGE — premium panel
+   (targets your existing embed)
+   ------------------------------ */
+
+.xt-hero {
+  max-width: 1100px !important;
+  margin: 0 auto 22px !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.xt-hero-img {
+  width: 100% !important;
+  height: 420px !important; /* makes it feel “feature-y” */
+  object-fit: cover !important; /* EVEN crop left/right */
+  object-position: center !important;
+
+  border-radius: 18px !important;
+  display: block !important;
+
+  box-shadow: none !important;
+}
+
+/* smaller screens: reduce hero height */
+@media (max-width: 760px) {
+  .xt-hero-img {
+    height: 300px !important;
+    border-radius: 14px !important;
+  }
+}
+@media (max-width: 520px) {
+  .xt-hero {
+    padding: 0 12px !important;
+  }
+  .xt-hero-img {
+    height: 240px !important;
+  }
+}
+/* =========================================================
+   XT: PREMIUM LEADER BOX (matches nav/hero)
+   Paste UNDER the nav+hero block
+   ========================================================= */
+
+.xt-leader.black-box {
+  max-width: 1100px !important;
+  margin: 14px auto 26px !important;
+  padding: 16px 18px !important;
+
+  /* keep it aligned with hero padding */
+  width: calc(100% - 32px) !important;
+  box-sizing: border-box !important;
+
+  /* premium glass */
+  background: rgba(18, 18, 22, 0.78) !important;
+  color: rgba(255, 255, 255, 0.92) !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 16px !important;
+
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.2) !important;
+
+  text-align: center !important;
+}
+
+/* tighten and “intentionalise” the text */
+.xt-leader.black-box .embedded-text {
+  margin: 0.45em 0 !important;
+  line-height: 1.45 !important;
+  font-size: 14px !important;
+  color: rgba(255, 255, 255, 0.86) !important;
+}
+
+.xt-leader.black-box .bold-text {
+  font-weight: 800 !important;
+  letter-spacing: 0.02em !important;
+  color: rgba(255, 255, 255, 0.96) !important;
+}
+
+/* optional: make links feel like part of the system */
+.xt-leader.black-box a {
+  color: rgba(255, 255, 255, 0.92) !important;
+  text-decoration-thickness: 2px !important;
+  text-underline-offset: 3px !important;
+}
+
+.xt-leader.black-box a:hover {
+  color: #fff !important;
+  text-shadow: 0 0 14px rgba(255, 255, 255, 0.18) !important;
+}
+
+/* mobile spacing */
+@media (max-width: 760px) {
+  .xt-leader.black-box {
+    width: calc(100% - 24px) !important;
+    margin: 12px auto 22px !important;
+    padding: 14px 14px !important;
+    border-radius: 14px !important;
+  }
+  .xt-leader.black-box .embedded-text {
+    font-size: 13.5px !important;
+  }
+}
+/* =========================================================
+   XT NAV: A) STICKY FLOATING PILL (keeps dropdowns working)
+   + B) SUBTLE SPACE SHEEN (premium, not AI-weird)
+   Paste UNDER your premium nav block
+   ========================================================= */
+
+/* A) Make the existing Common Ground nav stay on screen */
+.menu.header {
+  position: sticky !important;
+  top: 12px !important;
+  z-index: 99999 !important;
+
+  /* critical: don't clip dropdowns */
+  overflow: visible !important;
+}
+
+/* Ensure the inner nav row doesn't clip dropdowns either */
+.menu.header .content {
+  overflow: visible !important;
+}
+
+/* If your pill styling lives on .menu.header already, this still works.
+   If your pill styling is on .menu.header .content, also safe. */
+
+/* B) Add a subtle “space glass” sheen layer over the pill */
+.menu.header {
+  position: sticky !important; /* (repeated intentionally) */
+}
+
+.menu.header::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  border-radius: 999px !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+
+  /* faint star specks + soft gradient */
+  background:
+    radial-gradient(
+      1px 1px at 14% 35%,
+      rgba(255, 255, 255, 0.35),
+      transparent 60%
+    ),
+    radial-gradient(
+      1px 1px at 28% 70%,
+      rgba(255, 255, 255, 0.22),
+      transparent 60%
+    ),
+    radial-gradient(
+      1px 1px at 44% 22%,
+      rgba(255, 255, 255, 0.28),
+      transparent 60%
+    ),
+    radial-gradient(
+      1px 1px at 63% 58%,
+      rgba(255, 255, 255, 0.18),
+      transparent 60%
+    ),
+    radial-gradient(
+      1px 1px at 78% 28%,
+      rgba(255, 255, 255, 0.24),
+      transparent 60%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(140, 120, 255, 0.18),
+      rgba(255, 255, 255, 0.04) 35%,
+      rgba(120, 190, 255, 0.14)
+    );
+  opacity: 0.75 !important;
+}
+
+/* add a gentle top “shine” streak */
+.menu.header::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 10% !important;
+  right: 10% !important;
+  top: 4px !important;
+  height: 38% !important;
+
+  border-radius: 999px !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.14),
+    rgba(255, 255, 255, 0)
+  ) !important;
+  opacity: 0.55 !important;
+}
+
+/* keep actual nav items ABOVE the sheen */
+.menu.header .content,
+.menu.header a.link,
+.menu.header button.navItem {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+/* Dropdown: make sure it appears above everything + looks intentional */
+.menu.header .subMenu {
+  z-index: 999999 !important;
+  overflow: hidden !important;
+
+  background: rgba(16, 16, 20, 0.92) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 14px !important;
+
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.32) !important;
+}
+
+/* Dropdown links */
+.menu.header .subMenu a.link,
+.menu.header .subMenu .entry a {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+.menu.header .subMenu a.link:hover,
+.menu.header .subMenu .entry a:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Mobile: keep sticky but reduce "crowding" */
+@media (max-width: 760px) {
+  .menu.header {
+    top: 10px !important;
+  }
+}
+/* =========================================================
+   XT NAV: COSMIC GRADIENT PILL (hero-matching)
+   Paste under existing nav styles
+   ========================================================= */
+
+/* Replace the pill background with a layered gradient */
+.menu.header {
+  background:
+    /* subtle colour wash */
+    linear-gradient(
+      120deg,
+      rgba(110, 80, 255, 0.28),
+      rgba(255, 120, 120, 0.18) 45%,
+      rgba(90, 170, 255, 0.26)
+    ),
+    /* dark glass base */ rgba(18, 18, 22, 0.82) !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+
+  /* deepen the glow slightly */
+  box-shadow:
+    0 18px 44px rgba(0, 0, 0, 0.3),
+    0 0 40px rgba(120, 140, 255, 0.15);
+}
+
+/* Optional: slightly richer hover glow on buttons */
+.menu.header .content > a.link:hover,
+.menu.header .content > button.navItem:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.12) inset,
+    0 0 16px rgba(140, 160, 255, 0.25);
+}
+
+/* Make dropdown panel match the pill aesthetic */
+.menu.header .subMenu {
+  background: linear-gradient(
+    120deg,
+    rgba(90, 70, 220, 0.28),
+    rgba(0, 0, 0, 0.65)
+  ) !important;
+}
+/* =========================================================
+   🧪 PATCH ZONE (SAFE EXPERIMENTS)
+   Add new changes here ONLY.
+   If it breaks anything, delete just this section.
+   ========================================================= */
+
+/* =========================================================
+   XT FIX: FORCE REMOVE CG INLINE SCROLL CONTAINER
+   ========================================================= */
+
+.block.embed div[style*="overflow: auto"] {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+/* ===============================
+   CATALOGUE CONTROLS — FIRST PASS
+   Safe target for catalogue page only
+   =============================== */
+
+#catalogue > .header {
+  margin-bottom: 22px;
+}
+
+#catalogue > .header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #222;
+  margin-bottom: 14px;
+}
+
+#catalogue > .header .left {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#catalogue > .header .left button.primary {
+  border-radius: 999px !important;
+  padding: 9px 15px !important;
+  background: #f2f2f2 !important;
+  color: #222 !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+
+#catalogue > .header .left button.primary:hover {
+  background: rgba(201, 48, 44, 0.08) !important;
+  border-color: rgba(201, 48, 44, 0.25) !important;
+}
+
+/* ===============================
+   CATALOGUE FILTER PANEL — FIRST PASS
+   =============================== */
+
+#catalogue > .content {
+  gap: 30px;
+  align-items: flex-start;
+}
+
+#catalogue > .content > .filters,
+#catalogue > .content > .left {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 18px 18px 20px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.07);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+#catalogue h2,
+#catalogue h3 {
+  color: #666 !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+}
+
+#catalogue input[type="checkbox"] {
+  accent-color: #c9302c;
+}
+
+/* ===============================
+   CATALOGUE FILTER PANEL — CORRECT TARGET
+   =============================== */
+
+#catalogue #filters {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 18px 18px 22px !important;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.07);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+#catalogue #filters .filterSection {
+  padding: 14px 0 !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+#catalogue #filters .filterSection:first-child {
+  border-top: none;
+  padding-top: 0 !important;
+}
+
+#catalogue #filters label {
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+#catalogue #filters .filterSection.column {
+  gap: 8px;
+}
+
+#catalogue #filters .filterSection::first-letter {
+  text-transform: uppercase;
+}
+/* Hide weak catalogue category filter for now */
+#catalogue #filters .filterSection.categories {
+  display: none !important;
+}
+
+/* ===============================
+   HIDE LOW-VALUE FILTER SECTIONS
+   =============================== */
+#catalogue #filters .filterSection.categories,
+#catalogue #filters .filterSection.styles,
+#catalogue #filters .filterSection.labels,
+#catalogue #filters .filterSection.formatDescriptions,
+#catalogue #filters .filterSection.countries,
+#catalogue #filters .filterSection.manufacturers,
+#catalogue #filters .filterSection.types {
+  display: none !important;
+}
+
+/* ===============================
+   CATALOGUE WIDTH / SPACING
+   =============================== */
+
+#catalogue {
+  max-width: 1280px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+#catalogue > .content {
+  column-gap: 28px !important;
+}
+
+#catalogue #filters {
+  min-width: 250px !important;
+  max-width: 270px !important;
+}
+
+#catalogue .entries.tileView {
+  gap: 34px 22px !important;
+}
+
+/* ===============================
+   WIDEN CATALOGUE PAGE WRAPPER
+   =============================== */
+
+body:has(#catalogue) #content.centered {
+  max-width: 1380px !important;
+  width: calc(100% - 80px) !important;
+}
+
+body:has(#catalogue) main {
+  max-width: 100% !important;
+}
+
+/* ===============================
+   CATALOGUE PRODUCT GRID
+   =============================== */
+
+body:has(#catalogue) #catalogue .entries.tileView {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)) !important;
+  gap: 26px 18px !important;
+  width: 100% !important;
+}
+
+body:has(#catalogue) .tile.releaseItem {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+body:has(#catalogue.showFilters) #catalogue .content {
+  grid-template-columns: 280px 1fr !important;
+  gap: 32px !important;
+}
+/* Catalogue: fewer columns when filter sidebar is open */
+body:has(#catalogue) #catalogue > .content.showFilters .entries {
+  grid-template-columns: repeat(5, 1fr) !important;
+  gap: 28px 22px !important;
+}
+body:has(#catalogue) #catalogue {
+  padding-top: 6px !important;
+}
+
+/* Catalogue: make filter button feel like the main action */
+#catalogue > .header .left button.primary:first-child {
+  background: #c9302c !important;
+  color: #fff !important;
+  border-color: #c9302c !important;
+  font-weight: 800 !important;
+}
+
+#catalogue > .header .left button.primary:first-child:hover {
+  background: #a52320 !important;
+}
+
+/* Hide only the utility checkbox group: second hand / pre-orders / sold out */
+#catalogue
+  #filters
+  > .filterSection.column:not(.genres):not(.formats):not(.years):not(
+    .artists
+  ):not(.categories):not(.styles):not(.labels):not(.formatDescriptions):not(
+    .countries
+  ):not(.manufacturers):not(.types) {
+  display: none !important;
+}
+/* ===============================
+   CATALOGUE FILTER PANEL — REWORK
+   =============================== */
+
+#catalogue .content.showFilters {
+  grid-template-columns: 260px 1fr !important;
+  gap: 42px !important;
+  align-items: start !important;
+}
+
+#catalogue #filters {
+  background: #fff !important;
+  border-radius: 28px !important;
+  padding: 28px 24px 30px !important;
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.04),
+    0 30px 80px rgba(0, 0, 0, 0.06) !important;
+}
+
+#catalogue #filters .clearFilters {
+  margin-bottom: 10px !important;
+  padding-bottom: 18px !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+}
+
+#catalogue #filters .clearFilters,
+#catalogue #filters .clearFilters * {
+  font-size: 11px !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  color: #888 !important;
+}
+
+#catalogue #filters .filterSection {
+  padding: 20px 0 !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.07) !important;
+}
+
+#catalogue #filters .filterSection:first-of-type {
+  border-top: none !important;
+}
+
+#catalogue #filters .header {
+  margin-bottom: 14px !important;
+  align-items: center !important;
+}
+
+#catalogue #filters .name {
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+  color: #444 !important;
+}
+
+#catalogue #filters .more,
+#catalogue #filters .header button {
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  color: #222 !important;
+  opacity: 0.7;
+}
+
+#catalogue #filters .filterEntries {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+}
+
+#catalogue #filters label.checkbox {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 10px !important;
+  font-size: 14px !important;
+  line-height: 1.35 !important;
+  color: #222 !important;
+  transition: opacity 0.15s ease !important;
+}
+
+#catalogue #filters label.checkbox:hover {
+  opacity: 0.65 !important;
+}
+
+#catalogue #filters input[type="checkbox"] {
+  width: 15px !important;
+  height: 15px !important;
+  margin-top: 2px !important;
+  accent-color: #cf352e !important;
+  flex: 0 0 auto !important;
+}
+
+/* Hide Artists filter section */
+#catalogue #filters .filterSection.artists {
+  display: none !important;
+}
+
+/* ===============================
+   PRODUCT TITLE CONTAINMENT
+   Stops extreme Unicode / long titles breaking grids
+   =============================== */
+
+.tile.releaseItem .title,
+.tile.releaseItem .artists,
+.tile.releaseItem p.title,
+.tile.releaseItem p.artists {
+  max-width: 100% !important;
+  overflow: hidden !important;
+  display: -webkit-box !important;
+  -webkit-line-clamp: 2 !important;
+  -webkit-box-orient: vertical !important;
+  word-break: break-word !important;
+  overflow-wrap: anywhere !important;
+  line-height: 1.25 !important;
+}
+
+.tile.releaseItem {
+  min-width: 0 !important;
+}
+
+.tile.releaseItem * {
+  min-width: 0 !important;
+}
+
+#searchResults .entries > .tile.releaseItem.soldOut {
+  display: none !important;
+}
+
+/* XT COOKIE CONSENT: clear popup and usable controls */
+#cookies {
+  z-index: 1100 !important;
+  max-height: none;
+  overflow: visible;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+#cookies > .content {
+  box-sizing: border-box;
+  width: min(900px, calc(100vw - 24px)) !important;
+  max-width: calc(100vw - 24px);
+  border: 1px solid #282238;
+  border-radius: 10px;
+  background: #fff !important;
+  color: #171717;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, .24);
+  padding: 18px 20px !important;
+  gap: 16px;
+  align-items: center;
+}
+
+#cookies .content p {
+  max-width: 60%;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+#cookies .buttonsflex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+#cookies .buttonsflex button {
+  min-height: 48px;
+  max-width: 100%;
+  padding: 10px 14px !important;
+  border: 1px solid #282238 !important;
+  border-radius: 6px;
+  background: #fff !important;
+  color: #211b32 !important;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+  white-space: normal;
+  cursor: pointer;
+}
+
+#cookies .buttonsflex button:last-child {
+  background: #292044 !important;
+  color: #fff !important;
+}
+
+#cookies button:focus-visible,
+#cookiesModal button:focus-visible,
+#cookiesModal input:focus-visible {
+  outline: 3px solid #6551a7 !important;
+  outline-offset: 2px;
+}
+
+#cookiesModal {
+  box-sizing: border-box;
+  width: min(640px, calc(100vw - 24px));
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  padding: clamp(18px, 2.5vw, 28px) !important;
+  border: 1px solid #222 !important;
+  background: #fff !important;
+  color: #171717 !important;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, .24) !important;
+}
+
+#cookiesModal h3 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+#cookiesModal button {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 10px 16px !important;
+  font-size: 14px;
+  line-height: 1.25;
+  white-space: normal;
+  cursor: pointer;
+}
+
+#cookiesModal input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+}
+
+@media (max-width: 640px) {
+  #cookies {
+    width: 100%;
+    max-width: none;
+    bottom: 12px !important;
+    padding: 0 12px !important;
+    box-sizing: border-box;
+  }
+
+  #cookies > .content {
+    display: block;
+    width: 100% !important;
+    max-width: none;
+    max-height: calc(100dvh - 24px);
+    overflow-y: auto;
+    padding: 16px !important;
+  }
+
+  #cookies .content p {
+    max-width: none !important;
+    margin: 0 0 8px !important;
+    font-size: 14px;
+  }
+
+  #cookies .buttonsflex {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  #cookies .buttonsflex button {
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 8px !important;
+    font-size: 13px;
+  }
+
+  #cookies [data-testid="cookies-manage-preferences-button"] {
+    min-height: 44px;
+    padding: 4px 0 !important;
+  }
+
+  #cookiesModal {
+    width: calc(100vw - 24px);
+    padding: 18px !important;
+  }
+
+  #cookiesModal button {
+    min-height: 48px;
+  }
+
+  #cookiesModal form > div.flex {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-content: stretch;
+    gap: 8px;
+  }
+
+  #cookiesModal form > div.flex button {
+    width: 100%;
+    margin: 0 !important;
+  }
+}
+
+
+/* Shipping page study — scoped to the native Common Ground route. */
+#shippingPolicies {
+  max-width: none;
+  padding: 0 0 96px;
+  color: #252238;
+}
+#shippingPolicies > .header {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(330px, 37vw, 520px);
+  max-width: 1440px;
+  margin: 0 auto 70px;
+  padding: clamp(30px, 6vw, 88px);
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 8px;
+  background: #26213e;
+}
+#shippingPolicies > .header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: url('https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Vinyl_collection_at_a_record_store_%28Unsplash%29.jpg/1280px-Vinyl_collection_at_a_record_store_%28Unsplash%29.jpg') center 52% / cover no-repeat;
+  filter: blur(2px) saturate(.7);
+  transform: scale(1.025);
+}
+#shippingPolicies > .header::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(22,18,39,.9) 0%, rgba(34,26,57,.65) 48%, rgba(34,26,57,.16) 100%);
+}
+#shippingPolicies > .header h1 {
+  margin: 0;
+  max-width: 780px;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 8vw, 116px);
+  font-weight: 600;
+  letter-spacing: -.065em;
+  line-height: .95;
+  text-shadow: 0 2px 22px rgba(0,0,0,.25);
+}
+#shippingPolicies > .header h1::before {
+  content: 'CROSSTALK RECORDS  /  DELIVERY & PICKUP';
+  display: block;
+  margin-bottom: 26px;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .17em;
+  line-height: 1.4;
+}
+#shippingPolicies > .content {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 clamp(24px, 5vw, 72px);
+}
+#shippingPolicies > .content > div {
+  max-width: 880px;
+}
+#shippingPolicies .content h1,
+#shippingPolicies .content h2 {
+  margin: 54px 0 20px;
+  padding-top: 28px;
+  border-top: 1px solid #bfbacb;
+  color: #272039;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4.2vw, 49px);
+  font-weight: 500;
+  letter-spacing: -.04em;
+  line-height: 1.1;
+}
+#shippingPolicies .content h1:first-child { margin-top: 0; }
+#shippingPolicies .content h1 u { text-decoration: none; }
+#shippingPolicies .content p {
+  max-width: 690px;
+  margin: 0 0 14px;
+  color: #383449;
+  font-size: 17px;
+  line-height: 1.65;
+}
+#shippingPolicies .content p:empty,
+#shippingPolicies .content p:has(> br:only-child) { display: none; }
+#shippingPolicies .content strong { font-weight: 700; }
+#shippingPolicies .content h3 {
+  margin: 14px 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+@media (max-width: 700px) {
+  #shippingPolicies { padding-bottom: 64px; }
+  #shippingPolicies > .header {
+    min-height: 350px;
+    margin-bottom: 40px;
+    padding: 32px 24px;
+    border-radius: 0;
+  }
+  #shippingPolicies > .header::before { background-position: 58% center; }
+  #shippingPolicies > .header::after { background: linear-gradient(0deg, rgba(22,18,39,.9), rgba(22,18,39,.2)); }
+  #shippingPolicies > .header h1::before { margin-bottom: 18px; font-size: 10px; }
+  #shippingPolicies .content h1,
+  #shippingPolicies .content h2 { margin-top: 42px; padding-top: 22px; }
+  #shippingPolicies .content p { font-size: 16px; }
+}
+
+
+/* Japanese Pressings hero study — scoped live alignment. */
+#article.japanese-pressings .xt-jp-page .xt-jp-hero {
+  height: clamp(360px, 37vw, 520px);
+  border-radius: 8px;
+  box-shadow: none;
+  margin-bottom: 60px;
+}
+#article.japanese-pressings .xt-jp-page .xt-jp-hero img {
+  object-position: center 50%;
+  filter: saturate(.82) blur(1px);
+}
+#article.japanese-pressings .xt-jp-page .xt-jp-hero::after {
+  background: linear-gradient(90deg, rgba(22,18,39,.88), rgba(34,26,57,.52) 55%, rgba(34,26,57,.18));
+}
+#article.japanese-pressings .xt-jp-page .xt-jp-hero__content {
+  align-items: flex-start;
+  justify-content: flex-end;
+  text-align: left;
+  padding: clamp(30px, 6vw, 88px);
+}
+#article.japanese-pressings .xt-jp-page .xt-jp-hero__title {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .17em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  margin-bottom: 26px;
+}
+#article.japanese-pressings .xt-jp-page .xt-jp-hero__accent {
+  margin: 0;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff;
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 8vw, 116px);
+  font-weight: 600;
+  font-style: normal;
+  letter-spacing: -.065em;
+  line-height: .95;
+}
+#article.japanese-pressings .xt-jp-page .xt-jp-hero__sub {
+  margin-top: 24px;
+  letter-spacing: .17em;
+}
+@media (max-width: 700px) {
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero { height: 350px; border-radius: 0; margin-bottom: 40px; }
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero__content { padding: 32px 24px; }
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero__title { font-size: 10px; margin-bottom: 18px; }
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero__accent { font-size: clamp(42px, 11vw, 64px); }
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero__sub { margin-top: 18px; font-size: 10px; }
+}
+
+@media (max-width: 700px) {
+  #article.japanese-pressings .xt-jp-page { padding-left: 0; padding-right: 0; }
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero::after { background: linear-gradient(0deg, rgba(22,18,39,.95), rgba(22,18,39,.12)); }
+}
+
+@media (max-width: 700px) { #article.japanese-pressings .xt-jp-page .xt-jp-hero { margin-left: -15px; margin-right: -15px; } }
+
+
+
+/* Crosstalk sitewide ticker v1 */
+#xt-store-ticker {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  height: 38px;
+  width: 100%;
+  background: #27213d;
+  color: #fff;
+  font: 700 11px/1.3 Arial, sans-serif;
+  letter-spacing: .15em;
+  white-space: nowrap;
+}
+#xt-store-ticker .xt-ticker-track {
+  display: flex;
+  flex: 0 0 auto;
+  width: max-content;
+  animation: xt-ticker-roll 42s linear infinite;
+}
+#xt-store-ticker .xt-ticker-copy {
+  display: block;
+  flex: 0 0 auto;
+  padding-right: 64px;
+}
+#xt-store-ticker:hover .xt-ticker-track,
+#xt-store-ticker:focus-within .xt-ticker-track { animation-play-state: paused; }
+#xt-store-ticker .xt-ticker-sr {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+@keyframes xt-ticker-roll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  #xt-store-ticker { overflow-x: auto; }
+  #xt-store-ticker .xt-ticker-track { animation: none; }
+  #xt-store-ticker .xt-ticker-copy + .xt-ticker-copy { display: none; }
+}
+
+/* Image-led page header system — playground study. */
+@media (min-width: 701px) {
+  #content.centered:has(#shippingPolicies) { max-width: 1032px; width: 100%; }
+  #article.about .block.embed:first-child > div:first-child { max-width: 1032px !important; }
+  #article.japanese-pressings .xt-jp-page { max-width: 1032px; }
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero { max-width: 1000px; }
+}
+#shippingPolicies > .header,
+#article.japanese-pressings .xt-jp-page .xt-jp-hero,
+#article.about .block.embed:first-child > div:first-child > div:first-of-type,
+#article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type {
+  height: clamp(360px, 37vw, 520px) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+#article.about .block.embed:first-child > div:first-child > div:first-of-type > img,
+#article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > img {
+  height: 100% !important;
+  filter: saturate(.82) blur(1px);
+}
+#article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(1),
+#article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(1) {
+  background: linear-gradient(90deg,rgba(22,18,39,.88),rgba(34,26,57,.52) 55%,rgba(34,26,57,.18)) !important;
+}
+#article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2),
+#article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) {
+  position: absolute !important;
+  inset: 0 !important;
+  width: auto !important;
+  transform: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-end !important;
+  text-align: left !important;
+  padding: clamp(30px,6vw,88px) !important;
+  box-sizing: border-box !important;
+}
+#article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:first-child,
+#article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:nth-child(2) {
+  font: 600 clamp(55px,8vw,116px)/.95 Georgia,serif !important;
+  letter-spacing: -.065em !important;
+  color: #fff !important;
+  text-shadow: none !important;
+  margin: 0 !important;
+}
+#article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:last-child,
+#article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:last-child {
+  margin-top: 24px !important;
+  font: 700 12px/1.4 Arial,sans-serif !important;
+  letter-spacing: .17em !important;
+  text-transform: uppercase;
+  color: #fff !important;
+}
+#article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:first-child {
+  font: 700 12px/1.4 Arial,sans-serif !important;
+  letter-spacing: .17em !important;
+  text-transform: uppercase;
+  color: #fff !important;
+  margin: 0 0 26px !important;
+}
+@media (max-width: 700px) {
+  #article.about .block.embed:first-child > div:first-child { padding: 0 0 30px !important; }
+  #article.crosstalk-customs .block.embed:first-child > div:first-child { padding-left: 0 !important; padding-right: 0 !important; }
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type {
+    height: 350px !important; border-radius: 0 !important;
+  }
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2),
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) {
+    padding: 32px 24px !important;
+  }
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:first-child,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:nth-child(2) {
+    font-size: clamp(42px,11vw,64px) !important;
+  }
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:last-child,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:last-child {
+    font-size: 10px !important; margin-top: 18px !important;
+  }
+}
+
+/* Keep four article headers on one shared image canvas. */
+#shippingPolicies { max-width: 1000px; margin-inline: auto; }
+@media (min-width: 701px) {
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type { width: min(1000px, calc(100% + 62px)); position: relative; left: 50%; transform: translateX(-50%); }
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type,
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero { width: min(1000px, calc(100% + 70px)); position: relative; left: 50%; transform: translateX(-50%); }
+}
+
+@media (max-width: 700px) {
+  #shippingPolicies > .header,
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type,
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero { height: 350px !important; }
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type { width: calc(100% + 30px); position: relative; left: 50%; transform: translateX(-50%); }
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type,
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero { margin-top: -15px !important; }
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type { margin-top: -10px !important; }
+}
+
+
+/* Same offset beneath the navigation on image-led pages. */
+#article.crosstalk-customs .block.embed:first-child > div:first-child { background: transparent !important; }
+@media (min-width: 701px) {
+  #article.about .block.embed:first-child > div:first-child { padding-top: 0 !important; margin-top: -15px !important; }
+  #article.crosstalk-customs .block.embed:first-child > div:first-child { margin-top: -35px !important; }
+  #article.japanese-pressings .xt-jp-page .xt-jp-hero { margin-top: -15px !important; }
+}
+
+
+/* Crosstalk search results — native route, inactive-theme study. */
+#searchResults { box-sizing:border-box; max-width:1200px; margin:-55px auto 0; padding:24px 16px 56px; }
+#searchResults > .header h1 { margin:0 0 22px; color:#211c28; font:600 clamp(31px,4vw,48px)/1.1 Georgia,serif; letter-spacing:-.025em; }
+#searchResults form .filters label.checkbox { display:inline-flex; align-items:center; gap:9px; min-height:44px; padding:8px 12px; border:1px solid #d8d3dd; border-radius:8px; color:#29213d; }
+#searchResults form .filters label.checkbox:focus-within { outline:2px solid #754baf; outline-offset:2px; }
+#searchResults .content .entries { gap:26px 14px; }
+#searchResults [data-testid="item-tile"] { min-width:0; }
+@media (max-width:700px) { #searchResults { margin-top:-20px; padding:20px 16px 40px; } #searchResults .content .entries { gap:22px 12px; } }
+
+/* Crosstalk seasonal ticker — pixel squares only, no external artwork. */
+#xt-store-ticker {
+  --xt-pine: #17332f; --xt-cream: #fff8e9;
+  color: var(--xt-cream); background-color: var(--xt-pine);
+  background-image:
+    repeating-linear-gradient(90deg,transparent 0 3px,#cf5146 3px 8px,transparent 8px 13px,#e7c879 13px 18px,transparent 18px 23px,#7ca58d 23px 28px,transparent 28px 33px),
+    repeating-linear-gradient(90deg,transparent 0 3px,#7ca58d 3px 8px,transparent 8px 13px,#e7c879 13px 18px,transparent 18px 23px,#cf5146 23px 28px,transparent 28px 33px);
+  background-position:left top,left bottom; background-size:33px 3px,33px 3px; background-repeat:repeat-x;
+  border-top:1px solid #102722; border-bottom:1px solid #102722;
+}
+#xt-store-ticker a,#xt-store-ticker .xt-ticker-copy {color:inherit}
+@media (prefers-reduced-motion:reduce){#xt-store-ticker .xt-ticker-track{animation:none!important;transform:none!important}}
+
+/* Keep the complete Crosstalk banner visible on narrow screens. */
+@media (max-width:520px){.xt-hero-img{height:240px!important;object-fit:cover!important;object-position:70% center!important}}
+
+/* Crosstalk header: fit all six links on compact desktop widths. */
+@media (min-width: 761px) and (max-width: 1180px) {
+  .header-shell-desktop > .content .logo img { width: 145px !important; max-width: 145px !important; }
+  .header-shell-desktop > .content .logo { margin-right: 8px !important; }
+  .header-shell-desktop nav.menu.header { margin-left: 8px !important; margin-right: 8px !important; }
+  .header-shell-desktop nav.menu.header > .content { gap: 4px !important; padding: 10px 12px !important; }
+  .header-shell-desktop nav.menu.header > .content > a.link,
+  .header-shell-desktop nav.menu.header > .content > .dropdown .navItem { font-size: 10px !important; letter-spacing: .04em !important; padding: 8px 6px !important; }
+  .header-shell-desktop > .content .profileAndBasket { margin-left: 8px !important; }
+}
+
+/* Give native search the same generous grid as the vinyl browser. */
+#content.centered:has(#searchResults) { width:100% !important; max-width:1200px !important; }
+#searchResults { box-sizing:border-box; width:100% !important; max-width:none !important; margin:0 auto 30px !important; padding:28px 16px 60px !important; }
+#searchResults .entries { display:grid !important; grid-template-columns:repeat(4,minmax(0,1fr)) !important; gap:28px 16px !important; }
+#searchResults .entries > [data-testid="item-tile"] { margin:0 !important; min-width:0; }
+#searchResults .entries .artwork { display:block !important; aspect-ratio:1; overflow:hidden; border-radius:12px; background:#f0eeeb; }
+#searchResults .entries .artwork img { display:block !important; width:100% !important; height:100% !important; object-fit:cover !important; }
+#searchResults .entries .priceAndActions { margin:10px 0 4px !important; }
+#searchResults .entries .price { color:#29213e; font-weight:700; font-size:15px; }
+#searchResults .entries .artists { font-weight:700; font-size:14px; line-height:1.3; }
+#searchResults .entries .title { font-size:14px; line-height:1.4; }
+#searchResults .entries .title a { color:inherit; text-decoration:none; }
+#searchResults .entries a:focus-visible { outline:3px solid #6750a5; outline-offset:3px; }
+@media (max-width:900px) { #searchResults .entries { grid-template-columns:repeat(3,minmax(0,1fr)) !important; } }
+@media (max-width:700px) { #searchResults { margin:-20px auto 30px !important; padding:20px 12px 40px !important; } #searchResults .entries { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:22px 12px !important; } }
+
+/* Voucher product: one amount control over the native gift-card listings. */
+.xt-voucher-native-hidden{display:none!important}.xt-voucher-picker{display:grid;gap:10px;max-width:480px;margin:10px 0 22px;color:#201b1b;font-family:Arial,Helvetica,sans-serif}.xt-voucher-picker label{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}.xt-voucher-picker select{display:block;width:100%;min-height:48px;margin:7px 0 0;padding:10px 12px;border:1px solid #888078;border-radius:2px;background:#fff;color:#211b1b;font-size:16px}.xt-voucher-picker select:focus-visible{outline:2px solid #211b1b;outline-offset:2px}.xt-voucher-picker button{min-height:52px;border:0;border-radius:2px;background:#211b1b;color:#fff;font-size:15px;font-weight:700;cursor:pointer}.xt-voucher-picker button:hover,.xt-voucher-picker button:focus-visible{background:#55414a;outline:2px solid #211b1b;outline-offset:2px}.xt-voucher-picker p{margin:0;color:#615951;font-size:13px;line-height:1.45}
+/* Seasonal colour stays in the ticker; keep the homepage image and section rules plain. */
+#article.homepage .xt-hero::before,#article.homepage .xt-hero::after,#article.homepage .xt-essentials-head::before,#article.homepage #xt-essentials-title::before{content:none!important;display:none!important}
+@media (min-width:761px) and (max-width:1180px){.header-shell-desktop nav.menu.header > .content{gap:2px!important;padding:10px 9px!important}.header-shell-desktop nav.menu.header > .content > a.link,.header-shell-desktop nav.menu.header > .content > .dropdown .navItem{padding:8px 5px!important}}
+
+.menu.header .dropdown .navItem{white-space:nowrap!important}
+
+#xt-store-ticker{filter:saturate(.75)!important}
+.xt-voucher-picker button{text-align:center!important;padding:0 16px!important}
+
+/* One header frame and an initial navigation gate on every route. */
+@media (min-width:1181px){.header-shell-desktop > .content .logo{flex:0 0 184px!important;max-width:184px!important}.header-shell-desktop > .content .logo img{width:184px!important;max-width:184px!important;height:auto!important}.header-shell-desktop nav.menu.header{flex:1 1 0!important;min-width:0!important}.header-shell-desktop > .content .profileAndBasket{flex:0 0 104px!important}}
+/* Match the top image frame across the vinyl, Merch and Turntables guides. */
+#content.centered:has(#xt-merch){width:100%!important;max-width:1200px!important}
+.xt-category__hero,#xt-merch .hero,#xt-turntables .xt-tt-hero{border-radius:18px!important}
+@media(min-width:761px){#xt-merch{margin-top:18px!important}#xt-merch .hero{max-width:1068px;margin-inline:auto}#xt-turntables{width:min(100%,1068px)!important;margin-top:18px!important}#xt-turntables .xt-tt-hero{min-height:420px!important}}
+
+/* Japanese Pressings uses the same desktop guide image frame. */
+@media(min-width:761px){#article.japanese-pressings .xt-jp-page{max-width:1100px!important;padding:0 16px 26px!important;margin:18px auto 0!important}#article.japanese-pressings .xt-jp-page .xt-jp-hero{width:100%!important;max-width:none!important;height:420px!important;margin:0 0 35px!important;border-radius:18px!important}#article.japanese-pressings .xt-jp-page .xt-jp-hero__content{padding:clamp(30px,5vw,65px)!important}#article.japanese-pressings .xt-jp-page .xt-jp-hero__accent{font-size:clamp(54px,7.5vw,86px)!important}}
+
+@media(max-width:520px){#article.homepage .xt-hero-img{height:auto!important;aspect-ratio:1640/720;object-fit:contain!important;object-position:center!important;background:none!important;box-shadow:none!important}}
+
+/* The same header navigation, fitted to the phone drawer. */
+@media(max-width:1180px){
+ nav.menu.header.mobile{width:min(327px,calc(100vw - 32px))!important;margin:12px auto!important;border-radius:18px!important;top:8px!important}
+ nav.menu.header.mobile>.content{width:100%!important;align-items:stretch!important;gap:2px!important;padding:12px!important}
+ nav.menu.header.mobile>.content>a.link,nav.menu.header.mobile .dropdown.mobile>.top>.navItem{min-height:44px!important;width:100%!important;display:flex!important;align-items:center!important;justify-content:space-between!important;text-align:left!important;padding:10px 15px!important}
+ nav.menu.header.mobile .dropdown.mobile .subMenu.open{position:static!important;width:100%!important;max-width:none!important;margin:0!important;border-radius:10px!important;box-shadow:none!important}
+ nav.menu.header.mobile .dropdown.mobile .subMenu.open ul{padding:5px!important}
+ nav.menu.header.mobile .dropdown.mobile .subMenu.open a.link{min-height:42px!important;display:flex!important;align-items:center!important;padding:9px 10px!important;text-align:left!important}
+}
+@media(max-width:1180px){nav.menu.header.mobile::after{display:none!important}nav.menu.header.mobile::before{border-radius:18px!important}nav.menu.header.mobile .dropdown.mobile>.top{width:100%!important;display:block!important}nav.menu.header.mobile .dropdown.mobile>.top>.navItem{max-width:none!important}}
+
+@media(max-width:850px){#xt-gifts .printed{font-size:10px!important}#xt-gifts .code{font-size:8px!important}}
+
+@media(max-width:620px){#xt-turntables{width:calc(100% + 30px)!important;margin:18px -15px 42px!important}#xt-turntables .xt-tt-hero{min-height:280px!important;border-radius:18px!important}}
+
+/* One 15px content gutter for phone page banners. */
+@media(max-width:620px){#article.homepage .xt-hero{padding:0!important}#xt-turntables{width:100%!important;margin:18px 0 42px!important}#xt-turntables .xt-tt-hero{min-height:350px!important}#article.japanese-pressings .xt-jp-page .xt-jp-hero{width:100%!important;max-width:none!important;margin:18px 0 35px!important;border-radius:18px!important}}
+
+/* Hide the native pill until the shared navigation is ready; fail open if scripts do not run. */
+
+/* Keep the Essentials hero at the shared page width on first paint. */
+#content.centered:has(#article.essential-vinyl){width:min(1200px,100%)!important}
+
+/* Direct visitors to the sortable New/Sealed page. */
+#article.new-vinyl{max-width:1100px;min-height:410px;margin:56px auto 70px}
+#article.new-vinyl>.row{max-width:none;width:100%;padding:0 18px!important}
+#article.new-vinyl .block.text h1{margin:0 0 16px!important;color:#211d1b!important;font:600 clamp(34px,4.4vw,54px)/1.08 Georgia,serif!important;letter-spacing:-.04em}
+#article.new-vinyl .block.text p{max-width:560px;margin:0!important;color:#504b49;font:16px/1.55 Arial,Helvetica,sans-serif!important}
+#article.new-vinyl .block.linkButton{margin:26px 0 0}
+#article.new-vinyl .block.linkButton button.primary{min-height:49px;padding:15px 24px!important;border:1px solid #231f20!important;border-radius:0!important;background:#231f20!important;color:#fff!important;font:700 13px/1.2 Arial,Helvetica,sans-serif!important;letter-spacing:.02em}
+#article.new-vinyl .block.linkButton button.primary:hover{background:#443c39!important}
+#article.new-vinyl .block.linkButton button.primary:focus-visible{outline:2px solid #231f20;outline-offset:3px}
+@media(max-width:600px){#article.new-vinyl{min-height:340px;margin:35px auto 48px}#article.new-vinyl>.row{padding:0 30px!important}#article.new-vinyl .block.text p{font-size:15px!important}}
+
+/* Crosstalk release repair: native browse handoffs and phone shelf. */
+#catalogue,#searchResults{box-sizing:border-box;max-width:1132px!important;margin:0 auto!important;padding:30px 16px 70px!important;color:#211d1b}
+#catalogue h1,#searchResults h1{margin:0 0 22px!important;padding:0 0 15px;border-bottom:1px solid #d8d3d0;color:#211d1b;font:600 clamp(30px,4vw,45px)/1.1 Georgia,serif;letter-spacing:-.03em}
+#catalogue .header{align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+#catalogue .header .left{display:flex;flex-wrap:wrap;gap:9px}
+#catalogue .header .left button{min-height:44px;margin:0!important;padding:8px 14px;border:1px solid #211d1b;border-radius:6px;background:#211d1b;color:#fff;font:700 14px/1.2 Arial,sans-serif}
+#catalogue .header .left button+button{background:#fff;color:#211d1b}
+#catalogue .header .right{margin-left:auto;font:13px/1.3 Arial,sans-serif}
+#catalogue .pagination a{color:#211d1b;text-decoration:underline;text-underline-offset:3px}
+#catalogue .entries,#searchResults .entries{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:26px 14px!important}
+#catalogue .tile,#searchResults .tile{min-width:0;color:#211d1b;font:15px/1.4 Arial,sans-serif}
+#catalogue .tile .artwork,#searchResults .tile .artwork{display:block!important;position:relative;aspect-ratio:1;overflow:hidden;border-radius:7px;background:#eeeae5}
+#catalogue .tile .artwork img,#searchResults .tile .artwork img{display:block!important;width:100%!important;height:100%!important;object-fit:cover}
+#catalogue .tile .artwork:has(img[src*="MissingItem_"]),#searchResults .tile .artwork:has(img[src*="MissingItem_"]){background:#eeeae5}
+#catalogue .tile .artwork:has(img[src*="MissingItem_"]) img,#searchResults .tile .artwork:has(img[src*="MissingItem_"]) img{opacity:0}
+#catalogue .tile .artwork:has(img[src*="MissingItem_"]):after,#searchResults .tile .artwork:has(img[src*="MissingItem_"]):after{content:'Image unavailable';position:absolute;left:12px;bottom:12px;color:#685f5a;font:700 12px/1.3 Arial,sans-serif}
+#catalogue .tile .priceAndActions,#searchResults .tile .priceAndActions{margin:7px 0 2px;color:#211d1b;font-size:13px;font-weight:700}
+#catalogue .tile .artists,#searchResults .tile .artists{margin:4px 0 0;font-weight:700;overflow-wrap:anywhere}
+#catalogue .tile .title,#searchResults .tile .title{margin:0;color:#56504d;overflow-wrap:anywhere}
+#catalogue .tile a,#searchResults .tile a{color:inherit;text-decoration:none}
+#catalogue .tile .title a:hover,#searchResults .tile .title a:hover{text-decoration:underline}
+#searchResults form .filters{margin-bottom:16px}
+#searchResults form .checkbox{min-height:44px;display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid #d8d3d0;border-radius:6px;color:#211d1b;font:13px Arial,sans-serif}
+#article.gift-cards #xt-gifts .art{box-shadow:0 4px 0 #fff,0 18px 34px #211d1b22;outline-color:#d5cec6}
+#article.gift-cards #xt-gifts .editor{border-top:2px solid #211d1b;padding-top:17px}
+#article.gift-cards #xt-gifts .mast{border-bottom-color:#211d1b}
+#article.gift-cards #xt-gifts a[href^="/product/1782705256/"]{border-radius:4px!important;box-shadow:0 5px 0 #dcd5cd}
+#article.gift-cards #xt-gifts .align-buttons button{border-radius:4px!important}
+@media(max-width:850px){
+  #catalogue .entries,#searchResults .entries{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:620px){
+  #catalogue,#searchResults{padding:24px 20px 54px!important}
+  #catalogue h1,#searchResults h1{font-size:30px}
+  #catalogue .entries,#searchResults .entries{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px 12px!important}
+  #catalogue .header .right{margin:0;width:100%;justify-content:flex-start}
+  #article.homepage .xt-essentials{padding:0 20px;overflow:visible}
+  #article.homepage .xt-essentials-head{display:flex;align-items:end;justify-content:space-between;gap:12px;padding-right:0}
+  #article.homepage .xt-essentials h2{font-size:clamp(25px,7vw,30px);line-height:1.08}
+  #article.homepage .xt-essentials-toggle{flex:none;min-height:42px;padding:8px 12px;font-size:13px}
+  #article.homepage .xt-essentials-list{display:grid;grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-columns:auto;gap:20px 12px;overflow:visible;scroll-snap-type:none;padding:0}
+  #article.homepage .xt-essentials-list>.xt-essentials-card:nth-child(n+5){display:none}
+  #article.gift-cards #xt-gifts .editor{margin-top:12px}
+}
+@media(max-width:360px){
+  #article.homepage .xt-essentials-head{align-items:start;flex-direction:column;gap:8px}
+}
+
+@media(max-width:620px){#content.centered.mobile:has(#catalogue),#content.centered.mobile:has(#searchResults){box-sizing:border-box;width:100%!important;max-width:none!important;margin:0!important;padding:18px 12px 40px!important;grid-template-columns:minmax(0,1fr)!important}#catalogue,#searchResults{width:100%!important;padding:20px 4px 54px!important}}
+
+#catalogue .header .left button:first-child{background:#211d1b!important;color:#fff!important}
+#catalogue .tile.productItem .artwork:has(a[href^="/product/1782705256/"]),#catalogue .tile.productItem .artwork:has(img[alt*="Gift Voucher"]){background:#f3efea}
+#catalogue .tile.productItem .artwork:has(img[alt*="Gift Voucher"]) img,#searchResults .tile.productItem .artwork:has(img[alt*="Gift Voucher"]) img{object-fit:contain!important}
+@media(max-width:760px){.header-shell-mobile .xt-mobile-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;width:100%;padding:0 10px 9px;box-sizing:border-box;background:#fff}.header-shell-mobile .xt-mobile-links a{display:flex;align-items:center;justify-content:center;min-height:38px;border:1px solid #d9d3d0;border-right:0;color:#24201e;text-decoration:none;text-transform:uppercase;font:700 11px/1.2 Arial,sans-serif;letter-spacing:.06em}.header-shell-mobile .xt-mobile-links a:first-child{border-radius:5px 0 0 5px}.header-shell-mobile .xt-mobile-links a:last-child{border-right:1px solid #d9d3d0;border-radius:0 5px 5px 0}.header-shell-mobile .xt-mobile-links a:focus-visible{outline:2px solid #3c3763;outline-offset:2px}}
+
+/* Native catalogue density and controls, matched at the platform rule specificity. */
+body:has(#catalogue) #catalogue .entries.tileView{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:26px 14px!important}
+#catalogue > .header .left button.primary{border-radius:6px!important}
+#catalogue > .header .left button.primary:first-child{background:#211d1b!important;border-color:#211d1b!important;color:#fff!important}
+@media(max-width:850px){body:has(#catalogue) #catalogue .entries.tileView{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:620px){body:has(#catalogue) #catalogue .entries.tileView{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px 12px!important}}
+
+body:has(#catalogue) #catalogue > .content.showFilters .entries{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:26px 14px!important}
+@media(max-width:850px){body:has(#catalogue) #catalogue > .content.showFilters .entries{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:620px){body:has(#catalogue) #catalogue > .content.showFilters .entries{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px 12px!important}}
+
+/* Category filters already have an explicit button; keep the phone hero clear. */
+@media(max-width:760px){[data-xt-vinyl-browser] .xt-edge-grip:not([hidden]){display:none!important}}
+
+/* Cold-load handoff: keep old native collections as a timed failure fallback. */
+@keyframes xt-native-reveal{to{max-height:12000px;visibility:visible}}
+@keyframes xt-native-note-hide{to{visibility:hidden}}
+#article:has([data-xt-vinyl-browser]) .column>.block.embed+.block.mb-gutter-2x.collection:not([data-xt-vinyl-browser-native-hidden]){max-height:0;visibility:hidden;overflow:hidden;margin-bottom:0;animation:xt-native-reveal 0s 5s forwards}
+#article.homepage .block.collection:has(>.content>.header>a.title[href^="/collection/20/2026-releases"]):not(.xt-essentials-native-hidden):not(.xt-essentials-native-fallback){position:relative;max-height:72px;overflow:hidden;animation:xt-native-reveal 0s 5s forwards}
+#article.homepage .block.collection:has(>.content>.header>a.title[href^="/collection/20/2026-releases"]):not(.xt-essentials-native-hidden):not(.xt-essentials-native-fallback)>.content{visibility:hidden;animation:xt-native-reveal 0s 5s forwards}
+#article.homepage .block.collection:has(>.content>.header>a.title[href^="/collection/20/2026-releases"]):not(.xt-essentials-native-hidden):not(.xt-essentials-native-fallback)::before{content:'CHRISTMAS PICKS · CHECKING RECORDS';position:absolute;top:16px;left:20px;color:#625c64;font:700 13px/1.4 Arial,sans-serif;letter-spacing:.06em;animation:xt-native-note-hide 0s 5s forwards}
+
+main>#collection:has(a[href^="/collection/22/japanese-pressings"]):not([data-xt-japanese-native-hidden]){position:relative;max-height:72px;overflow:hidden;animation:xt-native-reveal 0s 5s forwards}
+main>#collection:has(a[href^="/collection/22/japanese-pressings"]):not([data-xt-japanese-native-hidden])>*{visibility:hidden;animation:xt-native-reveal 0s 5s forwards}
+main>#collection:has(a[href^="/collection/22/japanese-pressings"]):not([data-xt-japanese-native-hidden])::before{content:'JAPANESE PRESSINGS · CHECKING RECORDS';position:absolute;top:16px;left:20px;color:#625c64;font:700 13px/1.4 Arial,sans-serif;letter-spacing:.06em;animation:xt-native-note-hide 0s 5s forwards}
+
+
+/* Crosstalk mobile navigation repair v0.2.0 — 9 December 2026.
+   Follow Common Ground's actual mobile state, including tablet widths.
+   Native burger, dropdown and closed-menu visibility remain in control. */
+
+#header.mobile .header-shell-mobile {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#header.mobile .header-shell-mobile > .content {
+  box-sizing: border-box;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 72px !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 8px 16px 4px !important;
+}
+
+#header.mobile .header-shell-mobile > .content .logo {
+  flex: 0 1 auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+
+#header.mobile .header-shell-mobile .logo a {
+  display: block;
+}
+
+#header.mobile .header-shell-mobile .logo img {
+  display: block;
+  width: clamp(112px, 32vw, 132px) !important;
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+#header.mobile .header-shell-mobile .profileAndBasket {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  align-items: center !important;
+  gap: 4px !important;
+  margin: 0 !important;
+  padding-top: 0 !important;
+}
+
+#header.mobile .header-shell-mobile .profileAndBasket > button,
+#header.mobile .header-shell-mobile .burger-button {
+  box-sizing: border-box;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 44px !important;
+  min-width: 44px !important;
+  height: 44px !important;
+  min-height: 44px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+#header.mobile .header-shell-mobile .profileAndBasket > button > i,
+#header.mobile .header-shell-mobile .burger-button > i {
+  display: block;
+  font-size: 22px !important;
+  line-height: 1 !important;
+}
+
+/* Keep the native basket count readable without enlarging the icon row. */
+#header.mobile .header-shell-mobile [data-testid="basket-button"] {
+  position: relative;
+}
+
+#header.mobile .header-shell-mobile [data-testid="basket-button"] .quantity {
+  box-sizing: border-box;
+  position: absolute;
+  top: 3px;
+  right: 1px;
+  display: block;
+  min-width: 16px;
+  height: 16px;
+  margin: 0 !important;
+  padding: 0 3px;
+  border: 1px solid #fff;
+  border-radius: 999px;
+  background: #292232;
+  color: #fff;
+  font: 700 10px/14px Arial, Helvetica, sans-serif !important;
+  text-align: center;
+}
+
+#header.mobile .header-shell-mobile .burger {
+  flex: 0 0 44px;
+  margin: 0 !important;
+}
+
+/* Shortcut spacing must apply anywhere the platform uses its mobile header. */
+#header.mobile .header-shell-mobile .xt-mobile-links {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 16px;
+  background: #fff;
+}
+
+#header.mobile .header-shell-mobile .xt-mobile-links a {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 2px;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #292232;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  font: 600 11px/1.2 Arial, Helvetica, sans-serif;
+  letter-spacing: .045em;
+}
+
+#header.mobile .header-shell-mobile .xt-mobile-links a:hover,
+#header.mobile .header-shell-mobile .xt-mobile-links a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* The open drawer fills the viewport space below the actual header height.
+   Its content is the single scrolling menu area; the nav itself is not sticky. */
+#header.mobile #mobileMenu.open {
+  box-sizing: border-box;
+  top: 100% !important;
+  right: 0 !important;
+  bottom: auto !important;
+  left: 0 !important;
+  width: 100% !important;
+  min-height: 0 !important;
+  height: calc(100vh - 100%) !important;
+  height: calc(100dvh - 100%) !important;
+  max-height: calc(100vh - 100%) !important;
+  max-height: calc(100dvh - 100%) !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  overscroll-behavior-y: contain;
+  background: #fff;
+}
+
+#header.mobile #mobileMenu > .content {
+  box-sizing: border-box;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 8px 12px max(20px, env(safe-area-inset-bottom)) !important;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile {
+  box-sizing: border-box;
+  position: static !important;
+  top: auto !important;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  overflow: visible !important;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile::before,
+#header.mobile #mobileMenu nav.menu.header.mobile::after {
+  content: none !important;
+  display: none !important;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile > .content {
+  box-sizing: border-box;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 0 !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Native mobile links also work before the optional navigation enhancer runs. */
+#header.mobile #mobileMenu nav.menu.header.mobile > .content > .html {
+  display: none !important;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile > .content > .dropdown,
+#header.mobile #mobileMenu nav.menu.header.mobile .dropdown.mobile > .top {
+  box-sizing: border-box;
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile > .content > a.link,
+#header.mobile #mobileMenu nav.menu.header.mobile .dropdown.mobile > .top > .navItem {
+  box-sizing: border-box;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  padding: 12px 14px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #ede9f1 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #2c2436 !important;
+  text-align: left !important;
+  white-space: normal !important;
+  font: 650 12.5px/1.3 Arial, Helvetica, sans-serif !important;
+  letter-spacing: .065em !important;
+  text-transform: uppercase !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile .dropdown.mobile .subMenu.open {
+  box-sizing: border-box;
+  position: static !important;
+  width: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 0 6px !important;
+  padding: 0 0 4px 10px !important;
+  border: 0 !important;
+  border-left: 2px solid #ded7e5 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  overflow: visible !important;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile .subMenu.open ul {
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile .subMenu.open li.entry {
+  margin: 0 !important;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile .subMenu.open a.link {
+  box-sizing: border-box;
+  display: flex !important;
+  align-items: center !important;
+  min-height: 44px !important;
+  margin: 0 !important;
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #51465e !important;
+  text-align: left !important;
+  white-space: normal !important;
+  font: 500 12px/1.4 Arial, Helvetica, sans-serif !important;
+  letter-spacing: .04em !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+#header.mobile #mobileMenu nav.menu.header.mobile a.link:hover,
+#header.mobile #mobileMenu nav.menu.header.mobile button.navItem:hover {
+  background: #f3eff7 !important;
+  color: #292232 !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+#header.mobile .header-shell-mobile button:focus-visible,
+#header.mobile .header-shell-mobile .xt-mobile-links a:focus-visible,
+#header.mobile #mobileMenu nav.menu.header.mobile a.link:focus-visible,
+#header.mobile #mobileMenu nav.menu.header.mobile button.navItem:focus-visible {
+  outline: 2px solid #66518c !important;
+  outline-offset: -2px !important;
+}
+
+/* Keep scrolling within the open drawer, preserving the page position on close. */
+html:has(#header.mobile #mobileMenu.open),
+body:has(#header.mobile #mobileMenu.open) {
+  overflow: hidden !important;
+}
+
+/* Reserve space above the controls for the existing floating Eliza switch. */
+body:has(.xt-eliza-toggle) #header.mobile .header-shell-mobile .profileAndBasket {
+  box-sizing: border-box;
+  padding-top: 36px !important;
+}
+
+/* Keep the existing hand-drawn hat, perched on the cover instead of floating
+   above it. The SVG's brim sits around 72% of its height; the translation
+   leaves that brim overlapping the sleeve edge by a few pixels. */
+#article.homepage .xt-essentials-card.xt-essentials-hat .xt-essentials-art::after,
+#xt-essentials-page-root .xt-essentials-card.xt-essentials-hat .xt-essentials-art::after {
+  width: clamp(30px, 22%, 42px) !important;
+  top: 4px !important;
+  right: 0 !important;
+  transform: translate(22%, -60%) rotate(12deg) !important;
+  transform-origin: 50% 75% !important;
+  filter: drop-shadow(0 1px 0 #0002) !important;
+}
+
+/* The 64–76px list thumbnails get the same ornament at a smaller scale. */
+#article.homepage .xt-essentials-list-view .xt-essentials-card.xt-essentials-hat .xt-essentials-art::after,
+#xt-essentials-page-root .xt-essentials-list-view .xt-essentials-card.xt-essentials-hat .xt-essentials-art::after {
+  width: 22px !important;
+  top: 3px !important;
+}
+
+/* Align the shelf title with the covers rather than the global article-heading indent. */
+#article.homepage .xt-essentials-head #xt-essentials-title { padding-left: 0 !important; }
+
+/* Shop All presentation: preserve complete artwork and align mobile alphabet labels. */
+[data-xt-all-browser] .xt-card .xt-cover img {
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 590px) {
+  [data-xt-all-browser] .xt-letters button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0;
+  }
+
+  [data-xt-all-browser] .xt-letters button:first-child {
+    min-width: 36px;
+    flex-basis: 36px;
+  }
+}
+
+/* Gift voucher editor: clear field purposes and a compact, consistent form. */
+#article.gift-cards #xt-gifts .editor {
+  margin: 0;
+  padding: 0;
+  border-top: 0;
+}
+
+#article.gift-cards #xt-gifts .xt-gift-editor-help {
+  margin: 0 0 16px;
+  color: #655e59;
+  font: 400 13px/1.5 Arial, Helvetica, sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+#article.gift-cards #xt-gifts .editor > label {
+  margin: 0 0 14px;
+  font-size: 12px;
+  line-height: 1.35;
+  letter-spacing: .08em;
+}
+
+#article.gift-cards #xt-gifts .editor input,
+#article.gift-cards #xt-gifts .editor textarea,
+#article.gift-cards #xt-gifts .editor select {
+  min-height: 44px;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid #d8d3d0 !important;
+  border-radius: 6px !important;
+  font: 400 16px/1.4 Arial, Helvetica, sans-serif !important;
+}
+
+#article.gift-cards #xt-gifts .editor input:focus-visible,
+#article.gift-cards #xt-gifts .editor textarea:focus-visible,
+#article.gift-cards #xt-gifts .editor select:focus-visible {
+  border-color: #211d1b !important;
+}
+
+#article.gift-cards #xt-gifts .editor textarea {
+  min-height: 88px;
+}
+
+#article.gift-cards #xt-gifts .art {
+  box-shadow: none;
+}
+
+#article.gift-cards #xt-gifts .reverse {
+  margin-top: 12px;
+}
+
+#article.gift-cards #xt-gifts .reverse summary {
+  min-height: 44px;
+  padding: 10px 0;
+  border-top: 0;
+  border-bottom: 1px solid #d8d3d0;
+  font-size: 12px;
+  letter-spacing: .08em;
+}
+
+#article.gift-cards #xt-gifts .align-controls {
+  margin: 0 0 16px;
+}
+
+#article.gift-cards #xt-gifts .align-buttons button {
+  min-height: 44px !important;
+  padding: 10px 14px !important;
+  border-radius: 6px !important;
+}
+
+#article.gift-cards #xt-gifts a[href^="/product/1782705256/"] {
+  border-radius: 6px !important;
+  box-shadow: none;
+}
+
+@media (max-width: 850px) {
+  #article.gift-cards #xt-gifts .layout {
+    gap: 20px;
+  }
+}
+
+
+/* Crosstalk browse consistency repair — 10 December 2026 */
+/* Browse-page frame — product layout must not control the page's intrinsic width. */
+#content.centered:has(#article:is(.newsealed-vinyl, .used-vinyl, .essential-vinyl, .shop-all)) {
+  width: min(1200px, 100%) !important;
+  min-width: 0;
+}
+
+/* Shared descriptor type: use the site's existing Inter face, without loading another font. */
+#article:is(.newsealed-vinyl, .used-vinyl, .essential-vinyl) .xt-category__intro p,
+#article.shop-all [data-xt-all-browser] .xt-lead p {
+  font: 400 13px/1.55 "Inter Google Font", Inter, system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+  color: #625d66 !important;
+  min-width: 0;
+}
+

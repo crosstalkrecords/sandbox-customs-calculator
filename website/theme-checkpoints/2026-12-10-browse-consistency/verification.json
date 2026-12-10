@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Australia/Sydney",
+  "environment": "published Common Ground theme",
+  "active_theme_id": "6b1686abd5e26ce58b8477fe",
+  "browser_observations": {
+    "new-grid-list": {
+      "grid": {
+        "ancestors": [
+          {
+            "alignItems": "normal",
+            "cls": "centered",
+            "display": "grid",
+            "id": "content",
+            "tag": "DIV",
+            "width": "1200px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "grid",
+            "id": "app",
+            "tag": "DIV",
+            "width": "1348px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "block",
+            "id": "",
+            "tag": "BODY",
+            "width": "1348px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "block",
+            "id": "",
+            "tag": "HTML",
+            "width": "1348px"
+          }
+        ],
+        "docWidth": 1348,
+        "items": [
+          {
+            "alignSelf": "auto",
+            "cls": "leftAligned sticky",
+            "display": "block",
+            "h": 136,
+            "id": "header",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1348,
+            "width": "1348px",
+            "x": 0
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "centered",
+            "display": "grid",
+            "h": 3504.5625,
+            "id": "content",
+            "justifySelf": "auto",
+            "maxWidth": "1200px",
+            "w": 1200,
+            "width": "1200px",
+            "x": 74
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "newsealed-vinyl",
+            "display": "block",
+            "h": 3410.5625,
+            "id": "article",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1168,
+            "width": "1168px",
+            "x": 90
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "",
+            "display": "block",
+            "h": 89.640625,
+            "id": "xt-sealed-title",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 694.28125,
+            "width": "694.281px",
+            "x": 220.875
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "xt-grid",
+            "display": "grid",
+            "h": 2224.46875,
+            "id": "",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1106,
+            "width": "1106px",
+            "x": 121
+          }
+        ],
+        "url": "https://www.crosstalkrecords.com/newsealed-vinyl?xt_sort=artist-az#browse-new-vinyl",
+        "width": 1363
+      },
+      "list": {
+        "ancestors": [
+          {
+            "alignItems": "normal",
+            "cls": "centered",
+            "display": "grid",
+            "id": "content",
+            "tag": "DIV",
+            "width": "1200px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "grid",
+            "id": "app",
+            "tag": "DIV",
+            "width": "1348px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "block",
+            "id": "",
+            "tag": "BODY",
+            "width": "1348px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "block",
+            "id": "",
+            "tag": "HTML",
+            "width": "1348px"
+          }
+        ],
+        "docWidth": 1348,
+        "items": [
+          {
+            "alignSelf": "auto",
+            "cls": "leftAligned sticky",
+            "display": "block",
+            "h": 136,
+            "id": "header",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1348,
+            "width": "1348px",
+            "x": 0
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "centered",
+            "display": "grid",
+            "h": 4184.09375,
+            "id": "content",
+            "justifySelf": "auto",
+            "maxWidth": "1200px",
+            "w": 1200,
+            "width": "1200px",
+            "x": 74
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "newsealed-vinyl",
+            "display": "block",
+            "h": 4090.09375,
+            "id": "article",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1168,
+            "width": "1168px",
+            "x": 90
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "",
+            "display": "block",
+            "h": 89.640625,
+            "id": "xt-sealed-title",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 694.28125,
+            "width": "694.281px",
+            "x": 220.875
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "xt-grid xt-list",
+            "display": "grid",
+            "h": 2904,
+            "id": "",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1106,
+            "width": "1106px",
+            "x": 121
+          }
+        ],
+        "url": "https://www.crosstalkrecords.com/newsealed-vinyl?xt_sort=artist-az&xt_view=list#browse-new-vinyl",
+        "width": 1363
+      }
+    },
+    "used-grid-list": {
+      "grid": {
+        "ancestors": [
+          {
+            "alignItems": "normal",
+            "cls": "centered",
+            "display": "grid",
+            "id": "content",
+            "tag": "DIV",
+            "width": "1200px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "grid",
+            "id": "app",
+            "tag": "DIV",
+            "width": "1348px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "block",
+            "id": "",
+            "tag": "BODY",
+            "width": "1348px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "block",
+            "id": "",
+            "tag": "HTML",
+            "width": "1348px"
+          }
+        ],
+        "docWidth": 1348,
+        "items": [
+          {
+            "alignSelf": "auto",
+            "cls": "leftAligned sticky",
+            "display": "block",
+            "h": 136,
+            "id": "header",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1348,
+            "width": "1348px",
+            "x": 0
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "centered",
+            "display": "grid",
+            "h": 3379.78125,
+            "id": "content",
+            "justifySelf": "auto",
+            "maxWidth": "1200px",
+            "w": 1200,
+            "width": "1200px",
+            "x": 74
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "used-vinyl",
+            "display": "block",
+            "h": 3285.78125,
+            "id": "article",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1168,
+            "width": "1168px",
+            "x": 90
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "",
+            "display": "block",
+            "h": 102.4375,
+            "id": "xt-used-title",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 430.25,
+            "width": "430.25px",
+            "x": 220.875
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "xt-grid",
+            "display": "grid",
+            "h": 2186.6875,
+            "id": "",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1106,
+            "width": "1106px",
+            "x": 121
+          }
+        ],
+        "url": "https://www.crosstalkrecords.com/used-vinyl",
+        "width": 1363
+      },
+      "list": {
+        "ancestors": [
+          {
+            "alignItems": "normal",
+            "cls": "centered",
+            "display": "grid",
+            "id": "content",
+            "tag": "DIV",
+            "width": "1200px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "grid",
+            "id": "app",
+            "tag": "DIV",
+            "width": "1348px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "block",
+            "id": "",
+            "tag": "BODY",
+            "width": "1348px"
+          },
+          {
+            "alignItems": "normal",
+            "cls": "",
+            "display": "block",
+            "id": "",
+            "tag": "HTML",
+            "width": "1348px"
+          }
+        ],
+        "docWidth": 1348,
+        "items": [
+          {
+            "alignSelf": "auto",
+            "cls": "leftAligned sticky",
+            "display": "block",
+            "h": 136,
+            "id": "header",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1348,
+            "width": "1348px",
+            "x": 0
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "centered",
+            "display": "grid",
+            "h": 4097.09375,
+            "id": "content",
+            "justifySelf": "auto",
+            "maxWidth": "1200px",
+            "w": 1200,
+            "width": "1200px",
+            "x": 74
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "used-vinyl",
+            "display": "block",
+            "h": 4003.09375,
+            "id": "article",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1168,
+            "width": "1168px",
+            "x": 90
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "",
+            "display": "block",
+            "h": 102.4375,
+            "id": "xt-used-title",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 430.25,
+            "width": "430.25px",
+            "x": 220.875
+          },
+          {
+            "alignSelf": "auto",
+            "cls": "xt-grid xt-list",
+            "display": "grid",
+            "h": 2904,
+            "id": "",
+            "justifySelf": "auto",
+            "maxWidth": "none",
+            "w": 1106,
+            "width": "1106px",
+            "x": 121
+          }
+        ],
+        "url": "https://www.crosstalkrecords.com/used-vinyl?xt_view=list",
+        "width": 1363
+      }
+    },
+    "picks-search-sort-list": {
+      "content": 1200,
+      "descriptorHeight": 20.140625,
+      "header": 1348,
+      "url": "https://www.crosstalkrecords.com/essential-vinyl?xt_q=Radiohead&xt_sort=price-low&xt_view=list",
+      "visible": [
+        "A$55.00RadioheadThe BendsNew",
+        "A$65.00RadioheadIn RainbowsNew",
+        "A$65.00RadioheadOK ComputerNew"
+      ]
+    },
+    "shop-all-list": {
+      "content": 1200,
+      "descriptors": [
+        {
+          "font": "13px / 20.15px \"Inter Google Font\", Inter, system-ui, sans-serif",
+          "h": 20.140625,
+          "text": "Browse A–Z or narrow by format, condition and price."
+        }
+      ],
+      "docWidth": 1348,
+      "header": 1348,
+      "listPressed": "true",
+      "url": "https://www.crosstalkrecords.com/shop-all?xt_view=list"
+    },
+    "mobile-picks": {
+      "drawer": {
+        "content": 360,
+        "drawerRole": "dialog",
+        "drawerWidth": 316.796875,
+        "formats": [
+          "",
+          "12\"",
+          "33 ⅓ RPM",
+          "Album",
+          "Compilation",
+          "Forest Shadow",
+          "Limited Edition",
+          "LP",
+          "Mono",
+          "Reissue",
+          "Remastered",
+          "Repress",
+          "Stereo"
+        ],
+        "overflow": "hidden",
+        "priceFont": "16px",
+        "scrollWidth": 360,
+        "width": 360
+      },
+      "list": {
+        "content": 360,
+        "listView": true,
+        "overflow": "",
+        "panelHidden": true,
+        "scrollWidth": 360,
+        "width": 360
+      }
+    }
+  },
+  "additional_observed_checks": {
+    "native_product_navigation": "Christmas Picks Radiohead OK Computer result opens the native product page; browser Back restores browse state",
+    "desktop_descriptor": "Christmas Picks uses regular 13px Inter; full description occupies one 20.140625px line at a 1363px viewport",
+    "mobile_drawer": "At 360px the filter drawer is 316.796875px wide, maximum-price input is 16px, no horizontal overflow; closing restores body scrolling",
+    "module_tests": "10 passed, including condition/price offer consistency, URL state, homepage isolation, keyboard-height resize, and live metadata normalisation/deduplication"
+  },
+  "limits": "No purchase, payment, shipping or inventory mutation was part of this browse repair."
+}

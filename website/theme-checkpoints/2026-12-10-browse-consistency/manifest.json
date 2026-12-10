@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Australia/Sydney",
+  "repository": "crosstalkrecords/sandbox-customs-calculator",
+  "branch": "review/webstore-handoff-20261209",
+  "parent_commit": "f57264b5ed0d534737d388d798c990f89f0c62ef",
+  "active_theme_id": "6b1686abd5e26ce58b8477fe",
+  "immutable_module": {
+    "path": "website/essential-vinyl-v0.2.5-rc16.js",
+    "version": "0.2.5-rc16",
+    "commit": "f57264b5ed0d534737d388d798c990f89f0c62ef",
+    "url": "https://cdn.jsdelivr.net/gh/crosstalkrecords/sandbox-customs-calculator@f57264b5ed0d534737d388d798c990f89f0c62ef/website/essential-vinyl-v0.2.5-rc16.js",
+    "bytes": 49529,
+    "sha256": "dee3f563e16d6baca81c2d85fdd4cd7fe070a5f2d3ac14556d5dd9a9db1484f9",
+    "integrity": "sha384-36Ce8z84jjGQrsQu70gSvCuMSn++p55t2al/JmmB1a1HZuBpCUJhiHrdliYz4IaN"
+  },
+  "module_regression_tests_passed": 10,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3197,
+      "sha256": "daaf67508a08ffee3a2e122cf197b2de025f1fab21fed4cb74bd747661f505bb",
+      "git_blob_sha": "a7f4fbd5f34863173d7c3fc937c271e56949f755"
+    },
+    {
+      "path": "after.css",
+      "bytes": 82597,
+      "sha256": "bf6ac8cbd46e2d9f067b03c1d0f4a5fbd4077b7090ac07e683e997602f30c931",
+      "git_blob_sha": "d01f0f2027ba8eef36beeffd036cec1adf08d75e"
+    },
+    {
+      "path": "after.js",
+      "bytes": 27398,
+      "sha256": "e6d02ee91b4cfb36ae172957aa8706163b1cbd35c3ea2679113c358ed925da52",
+      "git_blob_sha": "f9b50f54a78e07c3fc1e75fd7c5c714bb0057523"
+    },
+    {
+      "path": "before.css",
+      "bytes": 81892,
+      "sha256": "3606b37efac79887617dfa20a14898e33b9f9615a692351e3ebd5c0f97fb812a",
+      "git_blob_sha": "6bc5da04a9253ba4f5ba3e36acec676baa7003ef"
+    },
+    {
+      "path": "before.js",
+      "bytes": 27398,
+      "sha256": "38400366166f52064a23de9e1df6f690c66c0392c388547275929bcf3bb5fba2",
+      "git_blob_sha": "0b708c25238bd84a9f0b329037d2f0d83aa8a848"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 13070,
+      "sha256": "92eee7618407f3c379b149f16e02f52c352fc062ca0b23359faf082c6ee709a5",
+      "git_blob_sha": "fc0784a4984acbd900c079e8dd802390e96ea2b5"
+    }
+  ]
+}
