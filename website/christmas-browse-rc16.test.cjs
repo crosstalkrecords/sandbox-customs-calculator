@@ -94,3 +94,22 @@ test('mobile keyboard resizing preserves the drawer; crossing the layout breakpo
  assert.equal(panel.hidden,true);assert.equal(document.body.style.overflow,'');
  dispose(page,shelf);
 });
+test('messy live metadata is trimmed, whitespace-normalised and deduplicated in options and matching',()=>{
+ const item={id:'99',type:'ReleaseItem',isForbiddenForSale:false,uri:'/release/99/messy',
+  data:{title:'Test',artists:[{name:'Test artist'}],genres:[' Rock','Rock ','Funk  / Soul'],
+   formats:[{name:' Vinyl ',descriptions:[' Album','Album',' Reissue','Reissue',' Forest  Shadow',' Limited\tEdition','  ']}],
+   country:' United  Kingdom ',releaseDate:'2020-01-01',images:[{uri:'https://cdn.example.test/test.jpg'}]},
+  listings:[{preOrder:false,secondHand:false,stock:{quantity:1},prices:{sale:65}}]};
+ const row=api.normalize(item);assert.ok(row);
+ assert.deepEqual(row.genres,['Rock','Funk / Soul']);
+ assert.deepEqual(row.formats,['Vinyl','Album','Reissue','Forest Shadow','Limited Edition']);
+ assert.equal(row.country,'United Kingdom');
+ const messy={...rows[0],genres:[' Rock '],formats:[' Album','Reissue ',' Limited  Edition'],country:' United  Kingdom '};
+ const {page,shelf}=mounted([row,messy], 'https://www.crosstalkrecords.com/essential-vinyl?xt_format=%20Reissue');
+ assert.deepEqual([...shelf.querySelector('#xt-picks-format').options].map(o=>o.value),['','Album','Forest Shadow','Limited Edition','Reissue']);
+ assert.equal(shelf.querySelector('#xt-picks-format').value,'Reissue');assert.equal(shown(shelf).length,2);
+ change(shelf.querySelector('#xt-picks-genre'),'Rock');change(shelf.querySelector('#xt-picks-country'),'United Kingdom');
+ assert.equal(shown(shelf).length,2);
+ change(shelf.querySelector('#xt-picks-format'),'Forest Shadow');assert.equal(shown(shelf).length,1);
+ dispose(page,shelf);
+});

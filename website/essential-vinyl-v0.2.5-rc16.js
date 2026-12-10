@@ -69,7 +69,7 @@
       .map(x => String(x?.name || '').trim()).filter(Boolean).join(', ');
     const vinyl = Array.isArray(item.data?.formats) && item.data.formats.some(format =>
       [format?.name, ...(Array.isArray(format?.descriptions) ? format.descriptions : [])]
-        .some(value => String(value || '').toLowerCase() === 'vinyl'));
+        .some(value => cleanFacet(value).toLowerCase() === 'vinyl'));
     const image = (Array.isArray(item.data?.images) ? item.data.images : [])
       .map(x => safeImageURL(x?.uri)).find(Boolean);
     if (!path || !title || !artist || !vinyl || !image) return null;
@@ -88,10 +88,10 @@
     return { id, path, title, artist, image, price: offers[0].prices.sale,
       used: offers[0].secondHand === true, offerCount: offers.length,
       offers: offers.map(offer => ({ price: offer.prices.sale, used: offer.secondHand })),
-      genres: (Array.isArray(item.data?.genres) ? item.data.genres : []).filter(x => typeof x === 'string'),
+      genres: [...new Set((Array.isArray(item.data?.genres) ? item.data.genres : []).map(cleanFacet).filter(Boolean))],
       formats: [...new Set(item.data.formats.flatMap(format => [format?.name,
-        ...(Array.isArray(format?.descriptions) ? format.descriptions : [])]).filter(x => typeof x === 'string'))],
-      country: String(item.data?.country || ''),
+        ...(Array.isArray(format?.descriptions) ? format.descriptions : [])]).map(cleanFacet).filter(Boolean))],
+      country: cleanFacet(item.data?.country),
       year: Number.isInteger(year) && year >= 1800 && year <= 2100 ? String(year) : '' };
   }
   function selectRows(body, ids = IDS) {
@@ -122,11 +122,14 @@
     condition: ['Condition', 'Any condition']
   };
   const BROWSE_PARAMS = ['q','genre','format','year','country','condition','price','sort','view'];
+  function cleanFacet(value) {
+    return typeof value === 'string' ? value.replace(/\s+/g,' ').trim() : '';
+  }
   function browseChoices(rows) {
     const collator = new Intl.Collator('en-AU', {sensitivity:'base',numeric:true});
-    const unique = values => [...new Set(values.filter(Boolean))].sort(collator.compare);
+    const unique = values => [...new Set(values.map(cleanFacet).filter(Boolean))].sort(collator.compare);
     return {genre: unique(rows.flatMap(row=>row.genres||[])),
-      format: unique(rows.flatMap(row=>row.formats||[]).filter(x=>x!=='Vinyl')),
+      format: unique(rows.flatMap(row=>row.formats||[])).filter(x=>x.toLowerCase()!=='vinyl'),
       year: unique(rows.map(row=>row.year)).reverse(), country: unique(rows.map(row=>row.country)),
       condition: ['new','used'].filter(value=>rows.some(row=>(row.offers||[{used:row.used}])
         .some(offer=>offer.used === (value==='used'))))};
@@ -137,7 +140,7 @@
       genre:'',format:'',year:'',country:'',condition:'',price:'',sort:'curator',view:'grid'};
     const choices = browseChoices(rows);
     for (const key of Object.keys(BROWSE_FIELDS)) {
-      const value=params.get('xt_'+key);
+      const value=cleanFacet(params.get('xt_'+key));
       if (value && choices[key].includes(value)) state[key]=value;
     }
     const price=params.get('xt_price');
@@ -163,9 +166,10 @@
     return rows.flatMap(row=> {
       const search=(row.artist+' '+row.title).toLocaleLowerCase('en-AU');
       if(terms.some(term=>!search.includes(term)) ||
-        state.genre && !(row.genres||[]).includes(state.genre) ||
-        state.format && !(row.formats||[]).includes(state.format) ||
-        state.year && row.year!==state.year || state.country && row.country!==state.country) return [];
+        state.genre && !(row.genres||[]).some(value=>cleanFacet(value)===cleanFacet(state.genre)) ||
+        state.format && !(row.formats||[]).some(value=>cleanFacet(value)===cleanFacet(state.format)) ||
+        state.year && cleanFacet(row.year)!==cleanFacet(state.year) ||
+        state.country && cleanFacet(row.country)!==cleanFacet(state.country)) return [];
       const offers=(row.offers||[{price:row.price,used:row.used}]).filter(offer=>
         (!state.condition || offer.used===(state.condition==='used')) &&
         (state.price==='' || state.price==null || offer.price<=Number(state.price)))
