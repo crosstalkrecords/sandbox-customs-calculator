@@ -1,0 +1,281 @@
+<!-- ==============================
+CROSSTALK CUSTOMS HERO (FINAL REFINED)
+================================ -->
+
+<div style="
+width:100%;
+margin-top:-25px;
+padding:20px 20px 30px;
+background:linear-gradient(180deg,#f4f4f4 0%, #eaeaea 100%);
+box-sizing:border-box;
+">
+
+<div style="max-width:1000px;margin:0 auto;">
+
+<!-- HERO IMAGE -->
+<div style="
+position:relative;
+height:420px;
+border-radius:22px;
+overflow:hidden;
+box-shadow:0 24px 60px rgba(0,0,0,.18);
+">
+
+<img src="https://i.imgur.com/KISitho.jpeg"
+style="
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:55% 40%;
+filter:brightness(.75);
+display:block;
+">
+
+<!-- overlay -->
+<div style="
+position:absolute;
+inset:0;
+background:linear-gradient(
+to bottom,
+rgba(0,0,0,.2),
+rgba(0,0,0,.45),
+rgba(0,0,0,.7)
+);
+"></div>
+
+<!-- TEXT -->
+<div style="
+position:absolute;
+bottom:110px;
+left:0;
+width:100%;
+text-align:center;
+color:white;
+padding:0 20px;
+box-sizing:border-box;
+">
+
+<div style="
+font-family:Playfair Display, serif;
+font-size:64px;
+line-height:1;
+text-shadow:0 10px 40px rgba(0,0,0,.75);
+">
+Crosstalk
+</div>
+
+<div style="
+font-family:Brush Script MT, cursive;
+font-size:50px;
+color:#ff3030;
+margin-top:6px;
+text-shadow:0 5px 16px rgba(0,0,0,.95);
+">
+Customs
+</div>
+
+<div style="
+margin-top:10px;
+font-size:13px;
+letter-spacing:.2em;
+text-transform:uppercase;
+opacity:.9;
+">
+CUSTOM LATHE-CUT VINYL RECORDS
+</div>
+
+</div>
+</div>
+
+<!-- ==============================
+DESKTOP CARDS
+================================ -->
+
+<div class="xt-info-desktop">
+
+<!-- WHAT -->
+<div class="xt-card">
+<div class="xt-label">WHAT IS THIS</div>
+<div class="xt-text">
+Custom, small-run vinyl cut on our specialty record lathe
+</div>
+</div>
+
+<!-- PRICE (NOW WITH CTA) -->
+<div class="xt-card xt-card--price">
+
+<div class="xt-label">PRICE</div>
+
+<div class="xt-price">FROM $75</div>
+
+<a href="https://www.youtube.com/shorts/S96Y0107Wj0" target="_blank" class="xt-inline-video xt-inline-video--center">
+
+<div class="xt-play">▶</div>
+
+<div class="xt-inline-text">
+See how we do it
+</div>
+
+</a>
+
+</div>
+
+<!-- TURNAROUND -->
+<div class="xt-card">
+<div class="xt-label">TURNAROUND</div>
+<div class="xt-text">
+7–10 days (urgent orders accommodated)
+</div>
+</div>
+
+</div>
+
+<!-- ==============================
+MOBILE CARD
+================================ -->
+
+<div class="xt-info-mobile">
+
+<div class="xt-card xt-card--mobile">
+
+<div class="xt-label">CUSTOM VINYL RECORDS</div>
+
+<div class="xt-text" style="margin-bottom:12px;">
+Custom, small-run vinyl cut on our specialty record lathe
+</div>
+
+<div class="xt-price" style="margin-bottom:10px;">
+FROM $75
+</div>
+
+<a href="https://www.youtube.com/shorts/S96Y0107Wj0" target="_blank" class="xt-inline-video xt-inline-video--center" style="margin-bottom:12px;">
+
+<div class="xt-play">▶</div>
+
+<div class="xt-inline-text">
+See how we do it
+</div>
+
+</a>
+
+<div class="xt-text">
+7–10 days turnaround (urgent orders accommodated)
+</div>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+<!-- ==============================
+STYLES
+================================ -->
+
+<style>
+
+.xt-info-desktop{
+display:flex;
+gap:16px;
+margin-top:20px;
+}
+
+.xt-info-mobile{
+display:none;
+margin-top:20px;
+}
+
+.xt-card{
+flex:1;
+background:#ffffff;
+border-radius:16px;
+padding:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+border:1px solid rgba(0,0,0,.05);
+}
+
+.xt-card--price{
+background:#111;
+color:#fff;
+text-align:center;
+}
+
+.xt-card--mobile{
+text-align:center;
+padding:22px;
+}
+
+.xt-label{
+font-size:11px;
+letter-spacing:.18em;
+text-transform:uppercase;
+opacity:.6;
+margin-bottom:8px;
+}
+
+.xt-text{
+font-size:14px;
+line-height:1.5;
+}
+
+.xt-price{
+font-size:26px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+/* INLINE VIDEO CTA */
+
+.xt-inline-video{
+display:flex;
+align-items:center;
+gap:10px;
+text-decoration:none;
+color:inherit;
+opacity:.85;
+transition:all .2s ease;
+}
+
+.xt-inline-video--center{
+justify-content:center;
+}
+
+.xt-inline-video:hover{
+opacity:1;
+transform:translateY(-1px);
+}
+
+.xt-play{
+width:28px;
+height:28px;
+border-radius:50%;
+background:#ff3030;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:12px;
+color:#fff;
+flex-shrink:0;
+}
+
+.xt-inline-text{
+font-size:13px;
+font-weight:600;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.xt-info-desktop{
+display:none;
+}
+
+.xt-info-mobile{
+display:block;
+}
+
+}
+
+</style>

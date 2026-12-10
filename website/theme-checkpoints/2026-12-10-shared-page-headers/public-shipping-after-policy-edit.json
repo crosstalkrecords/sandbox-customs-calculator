@@ -1,0 +1,62 @@
+{
+  "route": "/shipping",
+  "url": "https://www.crosstalkrecords.com/shipping",
+  "cookieHeaderSent": false,
+  "cookieJarUsed": false,
+  "queryParametersSent": false,
+  "requestHeaders": {
+    "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+  },
+  "requestCount": 1,
+  "publicationEvidence": "shipping-policy-meaning-same-publication.json",
+  "status": 200,
+  "finalUrl": "https://www.crosstalkrecords.com/shipping",
+  "responseHeaders": {
+    "Date": "Thu, 10 Dec 2026 05:39:53 GMT",
+    "Age": null,
+    "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "ETag": "W/\"58f7a-akACg/xB4lpd9QXTJVnpaNh687A\"",
+    "Via": "2 fly.io, 2 fly.io",
+    "Vary": "Accept-Encoding",
+    "Server": "envoy",
+    "Last-Modified": null,
+    "CF-Cache-Status": null,
+    "X-Cache": null
+  },
+  "bodyBytes": 364410,
+  "bodySha256": "c4d3be6cbc9fa1df445576f695e744bc32c03eec88295218d2d2ef06226c4dbc",
+  "hydrationThemes": [
+    {
+      "id": "29",
+      "version": "975"
+    }
+  ],
+  "themeStyleBlocks": [
+    {
+      "attributes": {
+        "data-eshop-next": "theme-css",
+        "data-theme-id": "29"
+      },
+      "characters": 62035,
+      "sha256": "278eab5a62151aff7e5a792e4824a58799ea05c8ea19dc96c308e89b0d1cbc82"
+    }
+  ],
+  "compiledThemeCssCharacters": 62035,
+  "compiledThemeCssSha256": "278eab5a62151aff7e5a792e4824a58799ea05c8ea19dc96c308e89b0d1cbc82",
+  "checks": {
+    "sharedHeaderToken": false,
+    "sharedWidth1068": false,
+    "sharedHeight420": false,
+    "mobileHeight300": false,
+    "shippingFramePaddingVariable": false,
+    "legacyStudyHeightAbsent": false
+  },
+  "newPolicyPhrasePresent": false,
+  "currentCssPresent": false,
+  "expectedThemeIdMatch": false,
+  "expectedThemeVersionMatch": false,
+  "styleThemeIdMatch": false,
+  "expectedCompiledThemeCssMatch": false,
+  "passed": false,
+  "blocked": false
+}

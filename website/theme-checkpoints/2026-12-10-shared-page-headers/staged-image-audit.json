@@ -1,0 +1,37 @@
+{
+  "scope": "Captured image-element readiness; Shipping CSS background requires visual evidence.",
+  "source": "staged-complete-metrics.json",
+  "sourceSha256": "5b8296a1a1d67fc9cdf0e9760b613ca7412fcd76ab180aa46d7c5518e4df316b",
+  "captures": 56,
+  "readyImageCaptures": 52,
+  "pseudoElementExceptions": [
+    {
+      "device": "desktop",
+      "route": "/shipping",
+      "view": "default",
+      "reason": "CSS pseudo-element image; requires visual evidence instead of img.complete."
+    },
+    {
+      "device": "phone",
+      "route": "/shipping",
+      "view": "default",
+      "reason": "CSS pseudo-element image; requires visual evidence instead of img.complete."
+    },
+    {
+      "device": "compact",
+      "route": "/shipping",
+      "view": "default",
+      "reason": "CSS pseudo-element image; requires visual evidence instead of img.complete."
+    },
+    {
+      "device": "medium",
+      "route": "/shipping",
+      "view": "default",
+      "reason": "CSS pseudo-element image; requires visual evidence instead of img.complete."
+    }
+  ],
+  "unsettledImageCaptures": [],
+  "allElementImagesReady": true,
+  "gridListControlCaptures": 32,
+  "allGridListControlsPressed": true
+}

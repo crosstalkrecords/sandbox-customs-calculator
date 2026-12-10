@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "issue": "AUD-UI-001",
+  "environment": "published",
+  "requiredViewportGroups": [
+    "desktop",
+    "phone"
+  ],
+  "ok": true,
+  "sampleCount": 28,
+  "errors": [],
+  "warnings": [],
+  "groups": [
+    {
+      "device": "desktop",
+      "viewport": {
+        "width": 1363,
+        "height": 936
+      },
+      "samples": 14,
+      "routes": 10,
+      "ranges": {
+        "hero.x": [
+          140,
+          140
+        ],
+        "hero.width": [
+          1068,
+          1068
+        ],
+        "hero.height": [
+          420,
+          420
+        ],
+        "gapAfterChrome": [
+          24,
+          24
+        ],
+        "titleLeftInset": [
+          62,
+          62
+        ],
+        "radius[0]": [
+          18,
+          18
+        ],
+        "radius[1]": [
+          18,
+          18
+        ],
+        "radius[2]": [
+          18,
+          18
+        ],
+        "radius[3]": [
+          18,
+          18
+        ],
+        "title.fontSize": [
+          84.924,
+          84.924
+        ],
+        "title.lineHeight": [
+          88.321,
+          88.321
+        ],
+        "title.letterSpacing": [
+          -3.822,
+          -3.822
+        ],
+        "globalHeader.x": [
+          0,
+          0
+        ],
+        "globalHeader.y": [
+          39,
+          39
+        ],
+        "globalHeader.width": [
+          1348,
+          1348
+        ],
+        "globalHeader.height": [
+          136,
+          136
+        ],
+        "content.x": [
+          74,
+          74
+        ],
+        "content.width": [
+          1200,
+          1200
+        ]
+      }
+    },
+    {
+      "device": "phone",
+      "viewport": {
+        "width": 375,
+        "height": 667
+      },
+      "samples": 14,
+      "routes": 10,
+      "ranges": {
+        "hero.x": [
+          16,
+          16
+        ],
+        "hero.width": [
+          328,
+          328
+        ],
+        "hero.height": [
+          300,
+          300
+        ],
+        "gapAfterChrome": [
+          24,
+          24
+        ],
+        "titleLeftInset": [
+          24,
+          24
+        ],
+        "radius[0]": [
+          18,
+          18
+        ],
+        "radius[1]": [
+          18,
+          18
+        ],
+        "radius[2]": [
+          18,
+          18
+        ],
+        "radius[3]": [
+          18,
+          18
+        ],
+        "title.fontSize": [
+          37.8,
+          37.8
+        ],
+        "title.lineHeight": [
+          39.312,
+          39.312
+        ],
+        "title.letterSpacing": [
+          -1.701,
+          -1.701
+        ],
+        "globalHeader.x": [
+          0,
+          0
+        ],
+        "globalHeader.y": [
+          0,
+          0
+        ],
+        "globalHeader.width": [
+          360,
+          360
+        ],
+        "globalHeader.height": [
+          136,
+          136
+        ],
+        "content.x": [
+          0,
+          0
+        ],
+        "content.width": [
+          360,
+          360
+        ]
+      }
+    }
+  ],
+  "scope": "Numerical image-header gate for the named environment and captured viewport groups only; manual smoke, exception-page visuals and other publishing checks remain separate."
+}

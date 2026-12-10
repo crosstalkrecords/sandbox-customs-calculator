@@ -1,0 +1,402 @@
+{
+  "initial": [
+    {
+      "chromeBottom": 213,
+      "content": {
+        "height": 2827.46875,
+        "width": 1200,
+        "x": 74,
+        "y": 213
+      },
+      "device": "desktop",
+      "document": {
+        "clientWidth": 1348,
+        "scrollWidth": 1348
+      },
+      "globalHeader": {
+        "height": 136,
+        "width": 1348,
+        "x": 0,
+        "y": 39
+      },
+      "hero": {
+        "height": 420,
+        "radius": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "width": 1068,
+        "x": 140,
+        "y": 237
+      },
+      "images": [
+        {
+          "complete": false,
+          "naturalWidth": 1141,
+          "src": "https://i.imgur.com/dTmyD6d.jpeg"
+        }
+      ],
+      "route": "/japanese-pressings",
+      "scrollY": 0,
+      "ticker": {
+        "height": 38,
+        "width": 1348,
+        "x": 0,
+        "y": 175
+      },
+      "title": {
+        "fontFamily": "Georgia, \"Times New Roman\", serif",
+        "fontSize": 84.924,
+        "fontWeight": "600",
+        "height": 88.3125,
+        "letterSpacing": -3.82158,
+        "lineHeight": 88.321,
+        "text": "Japanese Pressings",
+        "width": 620.75,
+        "x": 202,
+        "y": 469.890625
+      },
+      "url": "https://www.crosstalkrecords.com/japanese-pressings",
+      "view": "default",
+      "viewport": {
+        "height": 936,
+        "width": 1363
+      },
+      "surface": "inactive-theme preview"
+    },
+    {
+      "chromeBottom": 174,
+      "content": {
+        "height": 3530.875,
+        "width": 360,
+        "x": 0,
+        "y": 174
+      },
+      "device": "phone",
+      "document": {
+        "clientWidth": 360,
+        "scrollWidth": 360
+      },
+      "globalHeader": {
+        "height": 136,
+        "width": 360,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 300,
+        "radius": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "width": 328,
+        "x": 16,
+        "y": 198
+      },
+      "images": [
+        {
+          "complete": false,
+          "naturalWidth": 0,
+          "src": ""
+        }
+      ],
+      "route": "/crosstalk-customs",
+      "scrollY": 0,
+      "ticker": {
+        "height": 38,
+        "width": 360,
+        "x": 0,
+        "y": 136
+      },
+      "title": {
+        "fontFamily": "Georgia, \"Times New Roman\", serif",
+        "fontSize": 37.8,
+        "fontWeight": "600",
+        "height": 39.296875,
+        "letterSpacing": -1.701,
+        "lineHeight": 39.312,
+        "text": "Customs",
+        "width": 128.8125,
+        "x": 40,
+        "y": 404.703125
+      },
+      "url": "https://www.crosstalkrecords.com/crosstalk-customs",
+      "view": "default",
+      "viewport": {
+        "height": 667,
+        "width": 375
+      },
+      "surface": "inactive-theme preview"
+    },
+    {
+      "chromeBottom": 174,
+      "content": {
+        "height": 1370.171875,
+        "width": 360,
+        "x": 0,
+        "y": 174
+      },
+      "device": "phone",
+      "document": {
+        "clientWidth": 360,
+        "scrollWidth": 360
+      },
+      "globalHeader": {
+        "height": 136,
+        "width": 360,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 300,
+        "radius": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "width": 328,
+        "x": 16,
+        "y": 198
+      },
+      "images": [
+        {
+          "complete": false,
+          "naturalWidth": 0,
+          "src": ""
+        }
+      ],
+      "route": "/japanese-pressings",
+      "scrollY": 0,
+      "ticker": {
+        "height": 38,
+        "width": 360,
+        "x": 0,
+        "y": 136
+      },
+      "title": {
+        "fontFamily": "Georgia, \"Times New Roman\", serif",
+        "fontSize": 37.8,
+        "fontWeight": "600",
+        "height": 39.296875,
+        "letterSpacing": -1.701,
+        "lineHeight": 39.312,
+        "text": "Japanese Pressings",
+        "width": 276.34375,
+        "x": 40,
+        "y": 390.703125
+      },
+      "url": "https://www.crosstalkrecords.com/japanese-pressings",
+      "view": "default",
+      "viewport": {
+        "height": 667,
+        "width": 375
+      },
+      "surface": "inactive-theme preview"
+    }
+  ],
+  "settled": [
+    {
+      "chromeBottom": 213,
+      "content": {
+        "height": 2827.46875,
+        "width": 1200,
+        "x": 74,
+        "y": 213
+      },
+      "device": "desktop",
+      "document": {
+        "clientWidth": 1348,
+        "scrollWidth": 1348
+      },
+      "globalHeader": {
+        "height": 136,
+        "width": 1348,
+        "x": 0,
+        "y": 39
+      },
+      "hero": {
+        "height": 420,
+        "radius": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "width": 1068,
+        "x": 140,
+        "y": 237
+      },
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1141,
+          "src": "https://i.imgur.com/dTmyD6d.jpeg"
+        }
+      ],
+      "route": "/japanese-pressings",
+      "scrollY": 0,
+      "ticker": {
+        "height": 38,
+        "width": 1348,
+        "x": 0,
+        "y": 175
+      },
+      "title": {
+        "fontFamily": "Georgia, \"Times New Roman\", serif",
+        "fontSize": 84.924,
+        "fontWeight": "600",
+        "height": 88.3125,
+        "letterSpacing": -3.82158,
+        "lineHeight": 88.321,
+        "text": "Japanese Pressings",
+        "width": 620.75,
+        "x": 202,
+        "y": 469.890625
+      },
+      "url": "https://www.crosstalkrecords.com/japanese-pressings",
+      "view": "default",
+      "viewport": {
+        "height": 936,
+        "width": 1363
+      },
+      "surface": "inactive-theme preview"
+    },
+    {
+      "chromeBottom": 174,
+      "content": {
+        "height": 3530.875,
+        "width": 360,
+        "x": 0,
+        "y": 174
+      },
+      "device": "phone",
+      "document": {
+        "clientWidth": 360,
+        "scrollWidth": 360
+      },
+      "globalHeader": {
+        "height": 136,
+        "width": 360,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 300,
+        "radius": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "width": 328,
+        "x": 16,
+        "y": 198
+      },
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1536,
+          "src": "https://i.imgur.com/KISitho.jpeg"
+        }
+      ],
+      "route": "/crosstalk-customs",
+      "scrollY": 0,
+      "ticker": {
+        "height": 38,
+        "width": 360,
+        "x": 0,
+        "y": 136
+      },
+      "title": {
+        "fontFamily": "Georgia, \"Times New Roman\", serif",
+        "fontSize": 37.8,
+        "fontWeight": "600",
+        "height": 39.296875,
+        "letterSpacing": -1.701,
+        "lineHeight": 39.312,
+        "text": "Customs",
+        "width": 128.8125,
+        "x": 40,
+        "y": 404.703125
+      },
+      "url": "https://www.crosstalkrecords.com/crosstalk-customs",
+      "view": "default",
+      "viewport": {
+        "height": 667,
+        "width": 375
+      },
+      "surface": "inactive-theme preview"
+    },
+    {
+      "chromeBottom": 174,
+      "content": {
+        "height": 1370.171875,
+        "width": 360,
+        "x": 0,
+        "y": 174
+      },
+      "device": "phone",
+      "document": {
+        "clientWidth": 360,
+        "scrollWidth": 360
+      },
+      "globalHeader": {
+        "height": 136,
+        "width": 360,
+        "x": 0,
+        "y": 0
+      },
+      "hero": {
+        "height": 300,
+        "radius": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "width": 328,
+        "x": 16,
+        "y": 198
+      },
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1141,
+          "src": "https://i.imgur.com/dTmyD6d.jpeg"
+        }
+      ],
+      "route": "/japanese-pressings",
+      "scrollY": 0,
+      "ticker": {
+        "height": 38,
+        "width": 360,
+        "x": 0,
+        "y": 136
+      },
+      "title": {
+        "fontFamily": "Georgia, \"Times New Roman\", serif",
+        "fontSize": 37.8,
+        "fontWeight": "600",
+        "height": 39.296875,
+        "letterSpacing": -1.701,
+        "lineHeight": 39.312,
+        "text": "Japanese Pressings",
+        "width": 276.34375,
+        "x": 40,
+        "y": 390.703125
+      },
+      "url": "https://www.crosstalkrecords.com/japanese-pressings",
+      "view": "default",
+      "viewport": {
+        "height": 667,
+        "width": 375
+      },
+      "surface": "inactive-theme preview"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "surface": "ordinary public desktop URLs",
+  "captured_states": 13,
+  "passed": true,
+  "comparison_note": "Normal scroll caused by interacting with browse controls is retained. Hero document Y is rect.y+scrollY; ticker-to-hero gap compares current rectangles. This is separate from the zero-scroll numerical matrix.",
+  "rows": [
+    {
+      "state": "Christmas search Radiohead",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/essential-vinyl?xt_q=Radiohead"
+    },
+    {
+      "state": "Christmas title sort",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/essential-vinyl?xt_q=Radiohead&xt_sort=title-az"
+    },
+    {
+      "state": "Christmas filtered Hip Hop",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/essential-vinyl?xt_genre=Hip+Hop&xt_sort=title-az"
+    },
+    {
+      "state": "New direct list",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/newsealed-vinyl?xt_view=list"
+    },
+    {
+      "state": "New grid restored",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/newsealed-vinyl?xt_shown=35"
+    },
+    {
+      "state": "New filtered Hip Hop",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/newsealed-vinyl?xt_genre=Hip+Hop"
+    },
+    {
+      "state": "Used direct list",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/used-vinyl?xt_view=list"
+    },
+    {
+      "state": "Used grid restored",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/used-vinyl"
+    },
+    {
+      "state": "Used filtered Jazz",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/used-vinyl?xt_genre=Jazz"
+    },
+    {
+      "state": "Shop all filtered Hip Hop",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/shop-all?xt_genre=Hip+Hop"
+    },
+    {
+      "state": "Shop all filtered list",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/shop-all?xt_genre=Hip+Hop&xt_view=list"
+    },
+    {
+      "state": "Shop all Back restores filtered grid",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/shop-all?xt_genre=Hip+Hop"
+    },
+    {
+      "state": "Shop all Forward restores filtered list",
+      "passed": true,
+      "checks": {
+        "hero_width": true,
+        "hero_height": true,
+        "hero_x": true,
+        "document_hero_y": true,
+        "ticker_gap": true,
+        "radius": true,
+        "title_inset": true,
+        "title_font": true,
+        "nav_size": true,
+        "no_horizontal_overflow": true
+      },
+      "url": "https://www.crosstalkrecords.com/shop-all?xt_genre=Hip+Hop&xt_view=list"
+    }
+  ],
+  "stock_refresh": {
+    "status": "not-present",
+    "note": "No Show updated stock/records control was offered during settled Shop all browse; no catalogue update was forced."
+  },
+  "merch_product": {
+    "surface": "ordinary public URL",
+    "url": "https://www.crosstalkrecords.com/product/1777446475/crosstalk-records-what-does-that-say-crosstalk-records-t-shirt",
+    "nativeProductReached": true,
+    "cartChanged": false
+  },
+  "japanese_collection": {
+    "surface": "ordinary public URL",
+    "url": "https://www.crosstalkrecords.com/collection/22/japanese-pressings?sort=posted&order=-1",
+    "nativeCollectionReached": true
+  }
+}

@@ -1,0 +1,99 @@
+[
+  {
+    "documentWidth": 1348,
+    "header": {
+      "height": 136,
+      "width": 1348,
+      "x": 0,
+      "y": 39
+    },
+    "headings": [
+      "Audio Technica",
+      "AT-LP60X Automatic Turntable \u2014 Black",
+      "Audio Technica",
+      "AT-LP60X Automatic Turntable \u2014 Black"
+    ],
+    "route": "/product/6579971905/audio-technica-at-lp60x-automatic-turntable-black",
+    "scrollWidth": 1348,
+    "sharedHeroVariable": "",
+    "url": "https://www.crosstalkrecords.com/product/6579971905/audio-technica-at-lp60x-automatic-turntable-black",
+    "orderLinkWorked": true,
+    "addToBasket": {
+      "ariaDisabled": null,
+      "disabled": null,
+      "tag": "SPAN"
+    }
+  },
+  {
+    "documentWidth": 1348,
+    "header": {
+      "height": 136,
+      "width": 1348,
+      "x": 0,
+      "y": 39
+    },
+    "headings": [
+      "2026 Releases",
+      "New Arrivals - Sealed",
+      "New Arrivals - Used"
+    ],
+    "route": "/",
+    "scrollWidth": 1348,
+    "sharedHeroVariable": "",
+    "url": "https://www.crosstalkrecords.com/",
+    "surface": "inactive-theme preview"
+  },
+  {
+    "documentWidth": 1348,
+    "header": {
+      "height": 136,
+      "width": 1348,
+      "x": 0,
+      "y": 39
+    },
+    "headings": [
+      "Gift vouchers"
+    ],
+    "route": "/gift-cards",
+    "scrollWidth": 1348,
+    "sharedHeroVariable": "",
+    "url": "https://www.crosstalkrecords.com/gift-cards",
+    "surface": "inactive-theme preview"
+  },
+  {
+    "documentWidth": 1348,
+    "header": {
+      "height": 136,
+      "width": 1348,
+      "x": 0,
+      "y": 39
+    },
+    "headings": [
+      "CONTACT\u00a0US"
+    ],
+    "route": "/contact-us",
+    "scrollWidth": 1348,
+    "sharedHeroVariable": "",
+    "url": "https://www.crosstalkrecords.com/contact-us",
+    "surface": "inactive-theme preview"
+  },
+  {
+    "documentWidth": 1348,
+    "header": {
+      "height": 136,
+      "width": 1348,
+      "x": 0,
+      "y": 39
+    },
+    "headings": [
+      "Japanese Pressings",
+      "Available records",
+      "Japanese Pressings"
+    ],
+    "route": "/collection/22/japanese-pressings",
+    "scrollWidth": 1348,
+    "sharedHeroVariable": "",
+    "url": "https://www.crosstalkrecords.com/collection/22/japanese-pressings",
+    "surface": "inactive-theme preview"
+  }
+]

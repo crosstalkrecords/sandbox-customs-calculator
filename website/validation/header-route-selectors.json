@@ -1,0 +1,56 @@
+[
+  {
+    "route": "/about",
+    "hero": "#article.about .block.embed:first-child > div:first-child > div:first-of-type",
+    "title": "#article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:first-child"
+  },
+  {
+    "route": "/crosstalk-customs",
+    "hero": "#article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type",
+    "title": "#article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:nth-child(2)"
+  },
+  {
+    "route": "/shipping",
+    "hero": "#shippingPolicies > .header",
+    "title": "#shippingPolicies > .header > h1"
+  },
+  {
+    "route": "/audio-technica-turntables",
+    "hero": "#xt-turntables .xt-tt-hero",
+    "title": "#xt-turntables .xt-tt-hero h1"
+  },
+  {
+    "route": "/newsealed-vinyl",
+    "hero": ".xt-sealed .xt-category__hero",
+    "title": "#xt-sealed-title",
+    "browse": true
+  },
+  {
+    "route": "/used-vinyl",
+    "hero": ".xt-used .xt-category__hero",
+    "title": "#xt-used-title",
+    "browse": true
+  },
+  {
+    "route": "/essential-vinyl",
+    "hero": "#xt-essential-article .xt-category__hero",
+    "title": "#xt-essential-article-title",
+    "browse": true
+  },
+  {
+    "route": "/shop-all",
+    "hero": "#article.shop-all .xt-all-hero",
+    "title": "#article.shop-all .xt-all-hero h1",
+    "browse": true
+  },
+  {
+    "route": "/merch",
+    "hero": "#xt-merch .hero",
+    "title": "#xt-merch .hero h1"
+  },
+  {
+    "route": "/japanese-pressings",
+    "hero": ".xt-jp-page .xt-jp-hero",
+    "title": ".xt-jp-hero__accent"
+  }
+]

@@ -1,0 +1,376 @@
+<style>
+/* ==========================================
+   CROSSTALK — JAPANESE PRESSINGS COLLECTION
+   ========================================== */
+
+.xt-jp-page{
+  max-width:1000px;
+  margin:0 auto;
+  padding:0 20px 26px;
+  box-sizing:border-box;
+  color:#222;
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,
+    "Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+
+/* ===== HERO ===== */
+
+.xt-jp-hero{
+  position:relative;
+  overflow:hidden;
+  height:360px;
+  border-radius:24px;
+  margin:0 0 28px;
+  box-shadow:0 28px 80px rgba(0,0,0,0.12);
+}
+
+.xt-jp-hero img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+
+  /* CHANGE THIS % TO MOVE THE IMAGE UP/DOWN */
+  object-position:center 50%;
+
+  display:block;
+  transform:scale(1.04);
+}
+
+/* Hero darkening */
+
+.xt-jp-hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(
+      ellipse at center,
+      rgba(0,0,0,0) 32%,
+      rgba(0,0,0,0.30) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0,0,0,0.06) 0%,
+      rgba(0,0,0,0.52) 100%
+    );
+  pointer-events:none;
+}
+
+/* Texture */
+
+.xt-jp-hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background-image:
+    url("https://www.transparenttextures.com/patterns/asfalt-light.png");
+  opacity:0.10;
+  mix-blend-mode:overlay;
+  pointer-events:none;
+}
+
+/* ===== HERO TEXT ===== */
+
+.xt-jp-hero__content{
+  position:absolute;
+  inset:0;
+  z-index:2;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+}
+
+.xt-jp-hero__content,
+.xt-jp-hero__content *{
+  mix-blend-mode:normal !important;
+}
+
+.xt-jp-hero__title{
+  margin:0;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(40px,5vw,66px);
+  line-height:0.95;
+  letter-spacing:-0.03em;
+  font-weight:500;
+  color:#fff !important;
+  -webkit-text-fill-color:#fff;
+  text-shadow:0 3px 16px rgba(0,0,0,0.48);
+}
+
+.xt-jp-hero__accent{
+  margin-top:8px;
+  font-size:clamp(28px,3vw,42px);
+  line-height:1;
+  color:#ff2f23 !important;
+  -webkit-text-fill-color:#ff2f23;
+  font-style:italic;
+  font-weight:700;
+  font-family:
+    "Brush Script MT",
+    "Segoe Script",
+    "Snell Roundhand",
+    cursive;
+  text-shadow:0 3px 16px rgba(0,0,0,0.48);
+}
+
+.xt-jp-hero__sub{
+  margin-top:18px;
+  max-width:760px;
+  font-size:12px;
+  line-height:1.55;
+  letter-spacing:0.22em;
+  text-transform:uppercase;
+  color:#fff !important;
+  -webkit-text-fill-color:#fff;
+  font-weight:600;
+  text-shadow:0 3px 16px rgba(0,0,0,0.55);
+}
+
+/* ===== INTRO CARD ===== */
+
+.xt-jp-intro{
+  position:relative;
+  background:#fff;
+  border-radius:22px;
+  padding:28px 30px 29px;
+  box-shadow:0 22px 60px rgba(0,0,0,0.08);
+  overflow:hidden;
+}
+
+.xt-jp-intro::before{
+  content:"";
+  position:absolute;
+  top:0;
+  left:0;
+  width:110px;
+  height:4px;
+  border-radius:999px;
+  background:#c9302c;
+}
+
+.xt-jp-kicker{
+  margin:0 0 9px;
+  font-size:13px;
+  font-weight:800;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:#777;
+}
+
+.xt-jp-heading{
+  margin:0 0 15px;
+  font-size:clamp(30px,4vw,44px);
+  line-height:1.02;
+  letter-spacing:-0.03em;
+  font-weight:750;
+}
+
+.xt-jp-copy{
+  max-width:850px;
+  font-size:15px;
+  line-height:1.7;
+  color:#444;
+}
+
+.xt-jp-copy p{
+  margin:0 0 13px;
+}
+
+.xt-jp-copy p:last-child{
+  margin-bottom:0;
+}
+
+/* ===== LITTLE INFO ROW ===== */
+
+.xt-jp-details{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:0;
+  margin-top:22px;
+  padding-top:20px;
+  border-top:1px solid rgba(0,0,0,0.08);
+}
+
+.xt-jp-detail{
+  padding:0 20px;
+  border-left:1px solid rgba(0,0,0,0.08);
+}
+
+.xt-jp-detail:first-child{
+  padding-left:0;
+  border-left:0;
+}
+
+.xt-jp-detail:last-child{
+  padding-right:0;
+}
+
+.xt-jp-detail-title{
+  display:block;
+  margin-bottom:5px;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:0.10em;
+  text-transform:uppercase;
+  color:#666;
+}
+
+.xt-jp-detail-copy{
+  font-size:13px;
+  line-height:1.55;
+  color:#555;
+}
+
+/* ===== COLLECTION HAND-OFF ===== */
+
+.xt-jp-browse{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin:30px 0 0;
+}
+
+.xt-jp-browse-line{
+  height:1px;
+  flex:1;
+  background:rgba(0,0,0,0.09);
+}
+
+.xt-jp-browse-text{
+  white-space:nowrap;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  color:#777;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width:860px){
+
+  .xt-jp-page{
+    padding-left:14px;
+    padding-right:14px;
+  }
+
+  .xt-jp-hero{
+    height:300px;
+    border-radius:20px;
+  }
+
+  .xt-jp-hero img{
+    object-position:center 50%;
+  }
+
+  .xt-jp-hero__sub{
+    font-size:10px;
+    letter-spacing:0.14em;
+  }
+
+  .xt-jp-intro{
+    padding:25px 22px 26px;
+  }
+
+  .xt-jp-details{
+    grid-template-columns:1fr;
+  }
+
+  .xt-jp-detail,
+  .xt-jp-detail:first-child,
+  .xt-jp-detail:last-child{
+    padding:13px 0;
+    border-left:0;
+    border-top:1px solid rgba(0,0,0,0.07);
+  }
+
+  .xt-jp-detail:first-child{
+    border-top:0;
+    padding-top:0;
+  }
+
+  .xt-jp-browse{
+    margin-top:25px;
+  }
+}
+</style>
+
+
+<div class="xt-jp-page">
+
+  <!-- HERO -->
+
+  <div class="xt-jp-hero">
+
+    <img
+      src="https://i.imgur.com/dTmyD6d.jpeg"
+      alt="Japanese vinyl pressings at Crosstalk Records"
+    >
+
+    <div class="xt-jp-hero__content">
+
+      <div class="xt-jp-hero__title">
+        Crosstalk
+      </div>
+
+      <h1 class="xt-jp-hero__accent">
+        Japanese Pressings
+      </h1>
+
+      <div class="xt-jp-hero__sub">
+        DIRECT FROM JAPAN · NEW, USED &amp; COLLECTIBLE VINYL
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- INTRO -->
+
+  <div class="xt-jp-intro">
+
+    <p class="xt-jp-kicker">
+      日本盤 · Japanese Vinyl
+    </p>
+
+    <h2 class="xt-jp-heading">
+      Dig Japan
+    </h2>
+
+    <div class="xt-jp-copy">
+
+      <p>
+        Wherever you happen to be crate-digging around the world, there's something special about pulling a Japanese pressing
+        from the racks. Why do we love them? Beautiful manufacture, famously high-fidelity sound on whisper-quiet pressings,
+        meticulous presentation and, of course,
+        that tall mysterious vertical sash of paper known as The OBI Strip that has transfixed collectors across the globe since vinyl time immortal (except in Japan, probably). 
+      </p>
+
+
+    </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- HAND-OFF TO COMMON GROUND COLLECTION -->
+
+  <div class="xt-jp-browse">
+
+    <div class="xt-jp-browse-line"></div>
+
+    <div class="xt-jp-browse-text">
+      Browse Japanese Pressings
+    </div>
+
+    <div class="xt-jp-browse-line"></div>
+
+  </div>
+
+</div>

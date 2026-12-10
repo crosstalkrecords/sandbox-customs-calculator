@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Australia/Sydney",
+  "issue": "AUD-UI-001",
+  "status": "published; numerical layout and ordinary anonymous canonical-route delivery gates passed",
+  "previous_checkpoint": "d660a0cd130a82155b6444b0b3d62533e7ea3bfe",
+  "active_theme_id": "6b1a35e980b37cfc8dcec945",
+  "scope": "Shared image-header CSS, native theme activation, and backed-up CMS publication revisions",
+  "javascript_unchanged": true,
+  "files": {
+    "before.css": {
+      "bytes": 82597,
+      "sha256": "bf6ac8cbd46e2d9f067b03c1d0f4a5fbd4077b7090ac07e683e997602f30c931"
+    },
+    "after.css": {
+      "bytes": 82361,
+      "sha256": "996961bc542c3f753f30714e0c8a58e1151edf6e6ecbabb150ab62051bf35ffb"
+    },
+    "before.js": {
+      "bytes": 27398,
+      "sha256": "e6d02ee91b4cfb36ae172957aa8706163b1cbd35c3ea2679113c358ed925da52"
+    },
+    "after.js": {
+      "bytes": 27398,
+      "sha256": "e6d02ee91b4cfb36ae172957aa8706163b1cbd35c3ea2679113c358ed925da52"
+    }
+  },
+  "staged_captures": 56,
+  "customer_payload_delta_bytes": -236,
+  "preview_credentials_removed_from_evidence": true,
+  "audit_status": "closed for documented shared image-header scope",
+  "published_captures": 28,
+  "staged_viewport_groups": [
+    "desktop",
+    "phone",
+    "compact",
+    "medium"
+  ],
+  "published_surfaces": {
+    "ordinary_public_desktop_urls": 14,
+    "published_active_theme_mobile_preview": 14
+  },
+  "additional_public_desktop_interaction_captures": 13,
+  "loaded_image_element_captures": {
+    "staged": 52,
+    "published": 26
+  },
+  "shipping_background": "CSS background; mobile photograph and title visually confirmed",
+  "anonymous_source_revalidation": "Historical query-tagged About response passed but did not close ordinary delivery; final separate canonical-route gate passes all ten routes.",
+  "previous_bare_url_http_response": "Older response retained; exact caching layer unknown; no cache purge claimed",
+  "performance_scope": "No added requests, scripts or fonts for this change. No physical-device/cold-network benchmark.",
+  "stock_refresh_exception": "Refresh control absent during settled Shop all observation; not forced or marked tested.",
+  "user_regression": "New Customs screenshot supplied during final verification shows old narrow/tall header. Query-tagged source success does not establish ordinary customer delivery.",
+  "previous_active_theme_id": "6b1686abd5e26ce58b8477fe",
+  "public_theme_id": 32,
+  "public_theme_version": 977,
+  "cms_republication": {
+    "article_ids": [
+      37,
+      53,
+      50,
+      51,
+      52,
+      58,
+      56,
+      45,
+      5,
+      17
+    ],
+    "article_change": "invisible HTML revision comment appended to first embed only; exact readback",
+    "shipping_policy": "Only equivalent phrase No code needed. -> No code is needed.; native editor Submit and reload exact readback. This alone did not recover ordinary delivery.",
+    "rate_changes": false,
+    "shipping_article": "Legacy Article17 verified to target /shipping; invisible publication comment added; native readback exact. The subsequent ordinary anonymous Shipping GET passed."
+  },
+  "republished_copy_css_js_exact": true,
+  "ordinary_anonymous_delivery": {
+    "passed": true,
+    "routes_passed": 10,
+    "routes_required": 10,
+    "file": "anonymous-route-matrix-closed.json",
+    "public_theme_id": "32",
+    "public_theme_version": "977",
+    "compiled_css_characters": 61019,
+    "compiled_css_sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+    "observation_times": "Nine passing routes 2026-12-10 16:34 Sydney; Shipping 2026-12-10 16:41:46 Sydney; per-route source dates retained",
+    "prior_failed_evidence_retained": true
+  }
+}

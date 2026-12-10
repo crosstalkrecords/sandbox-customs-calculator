@@ -1,0 +1,58 @@
+{
+  "url": "https://www.crosstalkrecords.com/crosstalk-customs",
+  "finalUrl": "https://www.crosstalkrecords.com/crosstalk-customs",
+  "status": 200,
+  "method": "GET",
+  "requestCount": 1,
+  "cookieHeaderSent": false,
+  "cookieJarUsed": false,
+  "queryParametersSent": false,
+  "requestHeaders": {
+    "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+  },
+  "responseHeaders": {
+    "Date": "Thu, 10 Dec 2026 05:22:25 GMT",
+    "Age": null,
+    "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "ETag": null,
+    "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+    "Last-Modified": null,
+    "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "CF-Cache-Status": null,
+    "X-Cache": null,
+    "Server": "envoy"
+  },
+  "bytes": 395725,
+  "sha256": "625834dab48fcc464d9b802234b5c9bc667622c17ec76522af3788e29d97635c",
+  "sameAsEarlierBareCustomsResponse": false,
+  "themeStyleBlocks": [
+    {
+      "attributes": {
+        "data-eshop-next": "theme-css",
+        "data-theme-id": "32"
+      },
+      "characters": 61019
+    }
+  ],
+  "hydrationThemes": [
+    {
+      "id": "32",
+      "version": "977"
+    }
+  ],
+  "checks": {
+    "publicationRevisionCommentPresent": false,
+    "sharedHeaderToken": true,
+    "sharedWidth1068": true,
+    "sharedHeight420": true,
+    "mobileHeight300": true,
+    "shippingFramePaddingVariable": true,
+    "legacyStudyHeightAbsent": true
+  },
+  "passed": true,
+  "publicationContext": "Parent backed up native Article37 first embed, appended only the specified HTML revision comment, used native Done+Save, and reloaded to verify exact editor readback before this single ordinary GET.",
+  "scope": "One normal-header, cookie-free, query-free Customs GET after native article publication; no retries.",
+  "themeDeliveryPassed": true,
+  "revisionCommentObservation": "The literal revision comment was not observed in the public HTML or hydration payload. This does not negate the independently observed current theme32/version977 and shared CSS. The rendering behaviour/cause of comment omission is not established here.",
+  "interpretation": "An ordinary query-free, cookie-free Customs response now carries the current shared header CSS after the native article-save action. This is temporal evidence, not proof of the internal invalidation mechanism or of other routes."
+}

@@ -1,0 +1,454 @@
+{
+  "scope": "One normal-header, cookie-free, query-free GET per remaining image-header route after the native Customs article save. Sequential requests; no retries.",
+  "expectedThemeId": "32",
+  "expectedThemeVersion": "977",
+  "otherRouteCount": 9,
+  "rows": [
+    {
+      "route": "/about",
+      "url": "https://www.crosstalkrecords.com/about",
+      "cookieHeaderSent": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/about",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:25:20 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"32856-EECzj4bIWDz03/DjvEybIlGwPN4\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy"
+      },
+      "bodyBytes": 206934,
+      "bodySha256": "687019b7ea79f6aeb7522dc44ff9d67b4029efc9b0c9c139da1a59a3a5fe5f60",
+      "hydrationThemes": [
+        {
+          "id": "6",
+          "version": "767"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "6"
+          },
+          "characters": 17812
+        }
+      ],
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    },
+    {
+      "route": "/shipping",
+      "url": "https://www.crosstalkrecords.com/shipping",
+      "cookieHeaderSent": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/shipping",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:25:25 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"58f7a-akACg/xB4lpd9QXTJVnpaNh687A\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy"
+      },
+      "bodyBytes": 364410,
+      "bodySha256": "c4d3be6cbc9fa1df445576f695e744bc32c03eec88295218d2d2ef06226c4dbc",
+      "hydrationThemes": [
+        {
+          "id": "29",
+          "version": "975"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "29"
+          },
+          "characters": 62035
+        }
+      ],
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": false
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    },
+    {
+      "route": "/audio-technica-turntables",
+      "url": "https://www.crosstalkrecords.com/audio-technica-turntables",
+      "cookieHeaderSent": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/audio-technica-turntables",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:25:29 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"5fc24-imnQV6GzJ3uviCm+kYsHMfSA8Es\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy"
+      },
+      "bodyBytes": 392228,
+      "bodySha256": "812cd8aae662c6acf86b267b5e7b522f1de28875c78fbf1ae78d84c48b82879b",
+      "hydrationThemes": [
+        {
+          "id": "29",
+          "version": "971"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "29"
+          },
+          "characters": 61623
+        }
+      ],
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": false
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    },
+    {
+      "route": "/newsealed-vinyl",
+      "url": "https://www.crosstalkrecords.com/newsealed-vinyl",
+      "cookieHeaderSent": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/newsealed-vinyl",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:25:34 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"52eee-Q77AcQ5iSu5+2OPE/FH1184tL+c\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy"
+      },
+      "bodyBytes": 339694,
+      "bodySha256": "e68ac405c1dc9ddbb0651d6853e4007372e61cc47ac7a0976d34130957382e4f",
+      "hydrationThemes": [
+        {
+          "id": "28",
+          "version": "851"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "28"
+          },
+          "characters": 35667
+        }
+      ],
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": false
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    },
+    {
+      "route": "/used-vinyl",
+      "url": "https://www.crosstalkrecords.com/used-vinyl",
+      "cookieHeaderSent": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/used-vinyl",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:25:39 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"4e0c7-qfDkl9CWixCdveRoOvp7UV4pkm4\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy"
+      },
+      "bodyBytes": 319687,
+      "bodySha256": "d4a6a7f0a8488bd34ebbc6086568eb109e23b34bff7b5cc05fab18a6e75dd2ee",
+      "hydrationThemes": [
+        {
+          "id": "28",
+          "version": "851"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "28"
+          },
+          "characters": 35667
+        }
+      ],
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": false
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    },
+    {
+      "route": "/essential-vinyl",
+      "url": "https://www.crosstalkrecords.com/essential-vinyl",
+      "cookieHeaderSent": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/essential-vinyl",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:25:44 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"5a575-KxKuZ0Gq8DFMPNH/OpnHxjKUkNk\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy"
+      },
+      "bodyBytes": 370037,
+      "bodySha256": "ca2c9cc3defaecec6aed4ece9a1b5e8e95d2041895966fcdd4365e74fdb073b1",
+      "hydrationThemes": [
+        {
+          "id": "29",
+          "version": "963"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "29"
+          },
+          "characters": 59721
+        }
+      ],
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": false
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    },
+    {
+      "route": "/shop-all",
+      "url": "https://www.crosstalkrecords.com/shop-all",
+      "cookieHeaderSent": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/shop-all",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:25:49 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"4a465-eYraYeeCNXiB21m129Wd630eW/k\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy"
+      },
+      "bodyBytes": 304229,
+      "bodySha256": "283022c0d9607dee4fb6f8d9fab9b1516f43e354d4ba17783c4e3af30f00312a",
+      "hydrationThemes": [
+        {
+          "id": "29",
+          "version": "909"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "29"
+          },
+          "characters": 41266
+        }
+      ],
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": false
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    },
+    {
+      "route": "/merch",
+      "url": "https://www.crosstalkrecords.com/merch",
+      "cookieHeaderSent": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/merch",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:25:54 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"4bdf0-XH8V3D3LzPlx7T5ZututaRgIADc\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy"
+      },
+      "bodyBytes": 310768,
+      "bodySha256": "251512ed2eb8b864940f9d84aaf417ca51cfaa063e3c3f4e68a8ca83a3c0a411",
+      "hydrationThemes": [
+        {
+          "id": "29",
+          "version": "909"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "29"
+          },
+          "characters": 41266
+        }
+      ],
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": false
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    },
+    {
+      "route": "/japanese-pressings",
+      "url": "https://www.crosstalkrecords.com/japanese-pressings",
+      "cookieHeaderSent": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/japanese-pressings",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:25:59 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"5bb41-U5lq70qD9tgnwKjeOzZndQGlQSU\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy"
+      },
+      "bodyBytes": 375617,
+      "bodySha256": "98143e6d7b8c26ae930f188bcb82d12031c111e367ecff4f1966bbf2538a6c3a",
+      "hydrationThemes": [
+        {
+          "id": "6",
+          "version": "799"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "6"
+          },
+          "characters": 31818
+        }
+      ],
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": false
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    }
+  ],
+  "stoppedForBlock": false,
+  "customsEvidence": "public-customs-after-article-save.json",
+  "interpretation": "These are observed server responses and theme fingerprints, not rendered geometry or proof of an invalidation mechanism.",
+  "completedRouteCount": 9,
+  "allRequestedRoutesPassed": false
+}

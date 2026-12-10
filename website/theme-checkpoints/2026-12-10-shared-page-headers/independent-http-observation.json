@@ -1,0 +1,58 @@
+{
+  "url": "https://www.crosstalkrecords.com/about",
+  "finalUrl": "https://www.crosstalkrecords.com/about",
+  "status": 200,
+  "requestMethod": "GET",
+  "cookieHeaderSent": false,
+  "queryParametersSent": false,
+  "requestCount": 1,
+  "bytes": 206934,
+  "sha256": "687019b7ea79f6aeb7522dc44ff9d67b4029efc9b0c9c139da1a59a3a5fe5f60",
+  "matchingThemeStyleBlocks": 0,
+  "checks": {
+    "shared_header_custom_property_marker": false,
+    "shared_width1068": false,
+    "shared_height420": false,
+    "mobile_height300": false,
+    "shipping_frame_padding_variable": false,
+    "legacy_study_height_absent": true,
+    "legacy_about_breakout_absent": true,
+    "legacy_customs_breakout_absent": true
+  },
+  "passed": false,
+  "methodNote": "Fresh urllib opener without CookieProcessor or Cookie header. Ordinary public URL; no preview/theme query parameters. Comments may be removed in public minification, so custom-property and legacy-rule fingerprints are checked.",
+  "responseHeadersCaptured": false,
+  "responseHeadersUnavailable": [
+    "Date",
+    "Age",
+    "Cache-Control",
+    "ETag",
+    "Via"
+  ],
+  "originalAuditHtmlSha256": "687019b7ea79f6aeb7522dc44ff9d67b4029efc9b0c9c139da1a59a3a5fe5f60",
+  "byteIdenticalToOriginalAuditHtml": true,
+  "inlineThemeStyle": {
+    "attributes": {
+      "data-eshop-next": "theme-css",
+      "data-theme-id": "6"
+    },
+    "characters": 17812,
+    "sha256": "ad31368d87b6a17ddb939484e1dfed0d700f7f20139b3f9a824d4e6b8fc44015"
+  },
+  "inlineBootstrapJs": "React Flight record20 passes js:\"\" and dependsOn only two pinned head-tag scripts.",
+  "pinnedThemeScripts": [
+    "https://cdn.jsdelivr.net/gh/crosstalkrecords/sandbox-customs-calculator@6fb2d7919ead067f2de97f186c760af4195756bb/website/eliza-mode.js",
+    "https://cdn.jsdelivr.net/gh/crosstalkrecords/sandbox-customs-calculator@a0dac0dd0e9f448ec803496703ffedb9e8718deb/website/catalog-families.js"
+  ],
+  "interpretation": "Response carries an older concrete inline theme and matching React Flight theme CSS; it is not an empty SSR shell. No current shared-header marker occurs anywhere. The existing response alone does not establish whether stale transport/cache or session-specific delivery caused the difference from browser/admin evidence.",
+  "hydrationTheme": {
+    "id": 6,
+    "version": 767,
+    "cssRecordIds": [
+      "27",
+      "33"
+    ],
+    "cssCharacters": 17812,
+    "customJs": ""
+  }
+}

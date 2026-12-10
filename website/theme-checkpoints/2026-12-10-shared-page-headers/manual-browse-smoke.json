@@ -1,0 +1,973 @@
+{
+  "date": "2026-12-10",
+  "surface": "ordinary public desktop URLs",
+  "baseline": {
+    "chromeBottom": 213,
+    "content": {
+      "height": 4184.828125,
+      "width": 1200,
+      "x": 74,
+      "y": 213
+    },
+    "device": "desktop",
+    "document": {
+      "clientWidth": 1348,
+      "scrollWidth": 1348
+    },
+    "globalHeader": {
+      "height": 136,
+      "width": 1348,
+      "x": 0,
+      "y": 39
+    },
+    "hero": {
+      "height": 420,
+      "radius": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "width": 1068,
+      "x": 140,
+      "y": 237
+    },
+    "images": [
+      {
+        "complete": true,
+        "naturalWidth": 1024,
+        "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+      }
+    ],
+    "route": "/essential-vinyl",
+    "scrollY": 0,
+    "ticker": {
+      "height": 38,
+      "width": 1348,
+      "x": 0,
+      "y": 175
+    },
+    "title": {
+      "fontFamily": "Georgia, \"Times New Roman\", serif",
+      "fontSize": 84.924,
+      "fontWeight": "600",
+      "height": 88.3125,
+      "letterSpacing": -3.82158,
+      "lineHeight": 88.321,
+      "text": "Christmas Picks",
+      "width": 534.671875,
+      "x": 202,
+      "y": 469.890625
+    },
+    "url": "https://www.crosstalkrecords.com/essential-vinyl",
+    "view": "default",
+    "viewport": {
+      "height": 936,
+      "width": 1363
+    }
+  },
+  "states": [
+    {
+      "state": "Christmas search Radiohead",
+      "result": "3 of 29 Christmas Picks",
+      "sample": {
+        "chromeBottom": -252,
+        "content": {
+          "height": 1441.703125,
+          "width": 1200,
+          "x": 74,
+          "y": -252
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -228
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+          }
+        ],
+        "route": "/essential-vinyl",
+        "scrollY": 465,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -290
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Christmas Picks",
+          "width": 534.671875,
+          "x": 202,
+          "y": 4.890625
+        },
+        "url": "https://www.crosstalkrecords.com/essential-vinyl?xt_q=Radiohead",
+        "view": "default",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "Christmas title sort",
+      "result": "A$65.00\nRadiohead\nIn Rainbows\nNew\nA$65.00\nRadiohead\nOK Computer\nNew\nA$55.00\nRadiohead\nThe Bends\nNew",
+      "sample": {
+        "chromeBottom": -252,
+        "content": {
+          "height": 1441.703125,
+          "width": 1200,
+          "x": 74,
+          "y": -252
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -228
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+          }
+        ],
+        "route": "/essential-vinyl",
+        "scrollY": 465,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -290
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Christmas Picks",
+          "width": 534.671875,
+          "x": 202,
+          "y": 4.890625
+        },
+        "url": "https://www.crosstalkrecords.com/essential-vinyl?xt_q=Radiohead&xt_sort=title-az",
+        "view": "default",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "Christmas filtered Hip Hop",
+      "sample": {
+        "chromeBottom": -321,
+        "content": {
+          "height": 1790.078125,
+          "width": 1200,
+          "x": 74,
+          "y": -321
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -297
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+          }
+        ],
+        "route": "/essential-vinyl",
+        "scrollY": 534,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -359
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Christmas Picks",
+          "width": 534.671875,
+          "x": 202,
+          "y": -64.109375
+        },
+        "url": "https://www.crosstalkrecords.com/essential-vinyl?xt_genre=Hip+Hop&xt_sort=title-az",
+        "view": "default",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "New direct list",
+      "sample": {
+        "chromeBottom": 213,
+        "content": {
+          "height": 5350.09375,
+          "width": 1200,
+          "x": 74,
+          "y": 213
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 39
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": 237
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+          }
+        ],
+        "route": "/newsealed-vinyl",
+        "scrollY": 0,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": 175
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "New & Sealed Vinyl",
+          "width": 655.28125,
+          "x": 202,
+          "y": 469.890625
+        },
+        "url": "https://www.crosstalkrecords.com/newsealed-vinyl?xt_view=list",
+        "view": "list",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "New grid restored",
+      "sample": {
+        "chromeBottom": -351,
+        "content": {
+          "height": 4494.515625,
+          "width": 1200,
+          "x": 74,
+          "y": -351
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -327
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+          }
+        ],
+        "route": "/newsealed-vinyl",
+        "scrollY": 564,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -389
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "New & Sealed Vinyl",
+          "width": 655.28125,
+          "x": 202,
+          "y": -94.109375
+        },
+        "url": "https://www.crosstalkrecords.com/newsealed-vinyl?xt_shown=35",
+        "view": "grid",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "New filtered Hip Hop",
+      "sample": {
+        "chromeBottom": -351,
+        "content": {
+          "height": 4735.015625,
+          "width": 1200,
+          "x": 74,
+          "y": -351
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -327
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+          }
+        ],
+        "route": "/newsealed-vinyl",
+        "scrollY": 564,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -389
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "New & Sealed Vinyl",
+          "width": 655.28125,
+          "x": 202,
+          "y": -94.109375
+        },
+        "url": "https://www.crosstalkrecords.com/newsealed-vinyl?xt_genre=Hip+Hop",
+        "view": "grid",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "Used direct list",
+      "sample": {
+        "chromeBottom": 213,
+        "content": {
+          "height": 1041.09375,
+          "width": 1200,
+          "x": 74,
+          "y": 213
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 39
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": 237
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+          }
+        ],
+        "route": "/used-vinyl",
+        "scrollY": 0,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": 175
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Used Vinyl",
+          "width": 355.765625,
+          "x": 202,
+          "y": 469.890625
+        },
+        "url": "https://www.crosstalkrecords.com/used-vinyl?xt_view=list",
+        "view": "list",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "Used grid restored",
+      "sample": {
+        "chromeBottom": -261,
+        "content": {
+          "height": 3346.78125,
+          "width": 1200,
+          "x": 74,
+          "y": -261
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -237
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+          }
+        ],
+        "route": "/used-vinyl",
+        "scrollY": 474,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -299
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Used Vinyl",
+          "width": 355.765625,
+          "x": 202,
+          "y": -4.109375
+        },
+        "url": "https://www.crosstalkrecords.com/used-vinyl",
+        "view": "grid",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "Used filtered Jazz",
+      "sample": {
+        "chromeBottom": -351,
+        "content": {
+          "height": 3587.28125,
+          "width": 1200,
+          "x": 74,
+          "y": -351
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -327
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+          }
+        ],
+        "route": "/used-vinyl",
+        "scrollY": 564,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -389
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Used Vinyl",
+          "width": 355.765625,
+          "x": 202,
+          "y": -94.109375
+        },
+        "url": "https://www.crosstalkrecords.com/used-vinyl?xt_genre=Jazz",
+        "view": "grid",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "Shop all filtered Hip Hop",
+      "stockRefreshControlPresent": 0,
+      "sample": {
+        "chromeBottom": -197,
+        "content": {
+          "height": 3618.53125,
+          "width": 1200,
+          "x": 74,
+          "y": -197
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -173
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+          }
+        ],
+        "route": "/shop-all",
+        "scrollY": 410,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -235
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Shop all",
+          "width": 264.40625,
+          "x": 202,
+          "y": 96.6875
+        },
+        "url": "https://www.crosstalkrecords.com/shop-all?xt_genre=Hip+Hop",
+        "view": "grid",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "Shop all filtered list",
+      "sample": {
+        "chromeBottom": -197,
+        "content": {
+          "height": 3880.03125,
+          "width": 1200,
+          "x": 74,
+          "y": -197
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -173
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+          }
+        ],
+        "route": "/shop-all",
+        "scrollY": 410,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -235
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Shop all",
+          "width": 264.40625,
+          "x": 202,
+          "y": 96.6875
+        },
+        "url": "https://www.crosstalkrecords.com/shop-all?xt_genre=Hip+Hop&xt_view=list",
+        "view": "list",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "Shop all Back restores filtered grid",
+      "sample": {
+        "chromeBottom": -197,
+        "content": {
+          "height": 3618.53125,
+          "width": 1200,
+          "x": 74,
+          "y": -197
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -173
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+          }
+        ],
+        "route": "/shop-all",
+        "scrollY": 410,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -235
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Shop all",
+          "width": 264.40625,
+          "x": 202,
+          "y": 96.6875
+        },
+        "url": "https://www.crosstalkrecords.com/shop-all?xt_genre=Hip+Hop",
+        "view": "grid",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "state": "Shop all Forward restores filtered list",
+      "sample": {
+        "chromeBottom": -197,
+        "content": {
+          "height": 3880.03125,
+          "width": 1200,
+          "x": 74,
+          "y": -197
+        },
+        "device": "desktop",
+        "document": {
+          "clientWidth": 1348,
+          "scrollWidth": 1348
+        },
+        "globalHeader": {
+          "height": 136,
+          "width": 1348,
+          "x": 0,
+          "y": 0
+        },
+        "hero": {
+          "height": 420,
+          "radius": [
+            18,
+            18,
+            18,
+            18
+          ],
+          "width": 1068,
+          "x": 140,
+          "y": -173
+        },
+        "images": [
+          {
+            "complete": true,
+            "naturalWidth": 1024,
+            "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+          }
+        ],
+        "route": "/shop-all",
+        "scrollY": 410,
+        "ticker": {
+          "height": 38,
+          "width": 1348,
+          "x": 0,
+          "y": -235
+        },
+        "title": {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "fontSize": 84.924,
+          "fontWeight": "600",
+          "height": 88.3125,
+          "letterSpacing": -3.82158,
+          "lineHeight": 88.321,
+          "text": "Shop all",
+          "width": 264.40625,
+          "x": 202,
+          "y": 96.6875
+        },
+        "url": "https://www.crosstalkrecords.com/shop-all?xt_genre=Hip+Hop&xt_view=list",
+        "view": "list",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    }
+  ],
+  "merchProductSmoke": {
+    "surface": "ordinary public URL",
+    "url": "https://www.crosstalkrecords.com/product/1777446475/crosstalk-records-what-does-that-say-crosstalk-records-t-shirt",
+    "nativeProductReached": true,
+    "cartChanged": false
+  },
+  "japanCollectionSmoke": {
+    "surface": "ordinary public URL",
+    "url": "https://www.crosstalkrecords.com/collection/22/japanese-pressings?sort=posted&order=-1",
+    "nativeCollectionReached": true
+  },
+  "stockRefresh": {
+    "status": "not-present",
+    "note": "No Show updated stock/records control was offered during settled Shop all browse; no catalogue update was forced."
+  }
+}

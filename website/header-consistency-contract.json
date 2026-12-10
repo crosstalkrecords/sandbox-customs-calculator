@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "issue": "AUD-UI-001",
+  "status": "closed",
+  "timezone": "Australia/Sydney",
+  "purpose": "Matched cross-page header geometry and behaviour gate; no performance certification.",
+  "measurement_units": "CSS px; use same viewport and browser zoom for each comparison",
+  "required_viewports": [
+    {
+      "name": "desktop",
+      "width": 1363,
+      "height": 936,
+      "document_client_width": 1348,
+      "width_source": "window.innerWidth; document_client_width records documentElement.clientWidth separately"
+    },
+    {
+      "name": "phone",
+      "width": 375,
+      "height": 667,
+      "document_client_width": 360,
+      "width_source": "window.innerWidth; document_client_width records documentElement.clientWidth separately"
+    },
+    {
+      "name": "compact",
+      "width": 640,
+      "height": 824,
+      "document_client_width": 625,
+      "width_source": "window.innerWidth; document_client_width records documentElement.clientWidth separately"
+    },
+    {
+      "name": "medium",
+      "width": 905,
+      "height": 824,
+      "document_client_width": 890,
+      "width_source": "window.innerWidth; document_client_width records documentElement.clientWidth separately"
+    }
+  ],
+  "boundary_checks": [
+    {
+      "width": 320,
+      "routes": [
+        "/about",
+        "/audio-technica-turntables",
+        "/newsealed-vinyl"
+      ],
+      "required": false,
+      "status": "optional-not-captured"
+    },
+    {
+      "width": 768,
+      "routes": [
+        "/about",
+        "/audio-technica-turntables",
+        "/newsealed-vinyl"
+      ],
+      "required": false,
+      "status": "optional-not-captured"
+    },
+    {
+      "width": 1920,
+      "routes": [
+        "/about",
+        "/audio-technica-turntables",
+        "/newsealed-vinyl"
+      ],
+      "required": false,
+      "status": "optional-not-captured"
+    }
+  ],
+  "environments": [
+    "inactive-theme",
+    "published"
+  ],
+  "required_metrics": [
+    "viewport",
+    "documentWidth",
+    "scrollWidth",
+    "contentWidth",
+    "navigationRect",
+    "heroRect",
+    "heroGapAfterTicker",
+    "titleFont",
+    "titleLineHeight",
+    "titleOverflow",
+    "heroRadius",
+    "textInset"
+  ],
+  "geometry_expectations": {
+    "source": "shared-header tokens in candidate CSS; exact values pending published verification",
+    "max_cross_route_difference_css_px": 1,
+    "no_horizontal_overflow": true
+  },
+  "routes": [
+    {
+      "path": "/about",
+      "family": "image-hero",
+      "states": [
+        "direct-load",
+        "settled"
+      ],
+      "automated_metric_states": [
+        "default"
+      ],
+      "manual_smoke_states": [
+        "direct-load",
+        "settled"
+      ]
+    },
+    {
+      "path": "/audio-technica-turntables",
+      "family": "image-hero",
+      "states": [
+        "direct-load",
+        "settled",
+        "native-order-link"
+      ],
+      "automated_metric_states": [
+        "default"
+      ],
+      "manual_smoke_states": [
+        "direct-load",
+        "settled",
+        "native-order-link"
+      ]
+    },
+    {
+      "path": "/newsealed-vinyl",
+      "family": "image-hero",
+      "states": [
+        "grid",
+        "list",
+        "grid-restored",
+        "direct-list",
+        "filtered"
+      ],
+      "automated_metric_states": [
+        "grid",
+        "list"
+      ],
+      "manual_smoke_states": [
+        "grid-restored",
+        "direct-list",
+        "filtered"
+      ]
+    },
+    {
+      "path": "/used-vinyl",
+      "family": "image-hero",
+      "states": [
+        "grid",
+        "list",
+        "grid-restored",
+        "direct-list",
+        "filtered"
+      ],
+      "automated_metric_states": [
+        "grid",
+        "list"
+      ],
+      "manual_smoke_states": [
+        "grid-restored",
+        "direct-list",
+        "filtered"
+      ]
+    },
+    {
+      "path": "/essential-vinyl",
+      "family": "image-hero",
+      "states": [
+        "grid",
+        "list",
+        "filtered",
+        "search",
+        "sort"
+      ],
+      "automated_metric_states": [
+        "grid",
+        "list"
+      ],
+      "manual_smoke_states": [
+        "filtered",
+        "search",
+        "sort"
+      ]
+    },
+    {
+      "path": "/shop-all",
+      "family": "image-hero",
+      "states": [
+        "grid",
+        "list",
+        "filtered",
+        "stock-refresh"
+      ],
+      "automated_metric_states": [
+        "grid",
+        "list"
+      ],
+      "manual_smoke_states": [
+        "filtered",
+        "stock-refresh"
+      ]
+    },
+    {
+      "path": "/crosstalk-customs",
+      "family": "image-hero",
+      "states": [
+        "direct-load",
+        "settled"
+      ],
+      "automated_metric_states": [
+        "default"
+      ],
+      "manual_smoke_states": [
+        "direct-load",
+        "settled"
+      ]
+    },
+    {
+      "path": "/merch",
+      "family": "image-hero",
+      "states": [
+        "direct-load",
+        "settled",
+        "product-link"
+      ],
+      "automated_metric_states": [
+        "default"
+      ],
+      "manual_smoke_states": [
+        "direct-load",
+        "settled",
+        "product-link"
+      ]
+    },
+    {
+      "path": "/japanese-pressings",
+      "family": "image-hero",
+      "states": [
+        "direct-load",
+        "settled",
+        "collection-link"
+      ],
+      "automated_metric_states": [
+        "default"
+      ],
+      "manual_smoke_states": [
+        "direct-load",
+        "settled",
+        "collection-link"
+      ]
+    },
+    {
+      "path": "/shipping",
+      "family": "image-hero",
+      "states": [
+        "direct-load",
+        "settled"
+      ],
+      "automated_metric_states": [
+        "default"
+      ],
+      "manual_smoke_states": [
+        "direct-load",
+        "settled"
+      ]
+    },
+    {
+      "path": "/contact-us",
+      "family": "text-only-exception",
+      "states": [
+        "direct-load",
+        "settled"
+      ],
+      "exception": "Contact text and map retain their content layout; shared navigation/shell checked."
+    },
+    {
+      "path": "/collection/22/japanese-pressings",
+      "family": "native-collection",
+      "states": [
+        "direct-load",
+        "grid",
+        "list"
+      ]
+    },
+    {
+      "path": "/",
+      "family": "brand-artwork-exception",
+      "states": [
+        "direct-load",
+        "settled"
+      ],
+      "exception": "Homepage brand image is not an internal title hero; shared navigation/shell still checked."
+    },
+    {
+      "path": "/gift-cards",
+      "family": "voucher-artwork-exception",
+      "states": [
+        "direct-load",
+        "settled"
+      ],
+      "exception": "Voucher artwork and form keep their functional proportions; shared navigation/shell still checked."
+    }
+  ],
+  "additional_sample": "One native product route observed through a real product link; do not invent a URL.",
+  "performance_gate": [
+    "No new font/image/blocking-script/catalogue request solely for header geometry.",
+    "Record CSS and JS byte delta.",
+    "Verify reserved hero geometry through initial and settled states.",
+    "Do not equate preview latency with real-device cold-network performance."
+  ],
+  "closure_requirements": [
+    "All required route/view rows for the named environment recorded as pass or an explicit reviewed exception.",
+    "Every named image-header route serves current CSS on an ordinary anonymous canonical URL without query/preview/session overrides.",
+    "Representative screenshots inspected for crops, readable titles and spacing; contradictory owner evidence resolved.",
+    "Actual functional smoke scope and untested states explicitly recorded; no whole-retail certification.",
+    "Native source readbacks, publication/CMS actions and rollback checkpoint linked.",
+    "Any missing, failed or contradictory required evidence retains open status."
+  ],
+  "boundary_coverage_policy": "The matched desktop, phone, compact and medium matrix is required for the numerical gate. These are actual measured native-preview sizes. Widths320px,768px and1920px remain optional, unmeasured additional suggestions, not completion requirements. No further optional expansion is requested.",
+  "required_viewport_groups_by_environment": {
+    "inactive-theme": [
+      "desktop",
+      "phone",
+      "compact",
+      "medium"
+    ],
+    "published": [
+      "desktop",
+      "phone"
+    ]
+  },
+  "environment_coverage_note": "Staged theme requires56 captures across4 measured groups. Published readback requires28 captures across desktop/phone; this is an explicit published subset, not a claim of56 published captures.",
+  "manual_state_policy": "automated_metric_states are enforced by the numerical gate; manual_smoke_states list separate UI observations and are never implicitly marked passed by numerical validation.",
+  "ordinary_delivery_gate": {
+    "required": true,
+    "routes": "Every route with family=image-hero",
+    "request_surface": "Ordinary canonical URL, clean anonymous request with no cookies/login/preview/theme/cache-busting query",
+    "evidence": [
+      "HTTP outcome",
+      "observed theme id/version",
+      "shared CSS fingerprints",
+      "exact request surface",
+      "contradictions and publication actions"
+    ],
+    "current_expected_public_theme": {
+      "id": "32",
+      "version": "977",
+      "native_active_id": "6b1a35e980b37cfc8dcec945"
+    },
+    "status": "passed",
+    "latest_result": "10/10 ordinary canonical cookie/query-free routes serve public theme32/version977 and identical compiled CSS after documented native article publication; previous failures retained.",
+    "prohibitions": [
+      "Do not treat a tagged or preview response as repair of a failing ordinary URL.",
+      "Do not infer cache layer, purge success or physical-device delivery without evidence."
+    ],
+    "compiled_css_sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+    "compiled_css_characters": 61019,
+    "final_evidence_file": "theme-checkpoints/2026-12-10-shared-page-headers/anonymous-route-matrix-closed.json"
+  },
+  "new_route_rule": "Every new image-header route must join the route/selector contract before release.",
+  "reviewed_exceptions": [
+    {
+      "state": "stock-refresh",
+      "status": "not-tested-control-not-offered",
+      "reason": "No Show updated stock/records control appeared; no forced catalogue update."
+    },
+    {
+      "state": "physical-phone-and-cold-network",
+      "status": "not-tested",
+      "reason": "Phone geometry uses native preview; no real-device speed claim."
+    },
+    {
+      "state": "whole-retail-fulfilment",
+      "status": "out-of-scope",
+      "reason": "Header/layout checks do not certify checkout, payment, gift issuance, email or stock freshness."
+    }
+  ],
+  "closure_scope": "Shared image-header geometry at recorded viewport/surface groups and current ordinary anonymous CSS delivery on all ten named routes; no whole-retail or universal-device certification.",
+  "verified_coverage": {
+    "staged_geometry_captures": 56,
+    "post_publication_geometry_captures": 28,
+    "ordinary_desktop_existing_session_captures": 14,
+    "published_theme_mobile_preview_captures": 14,
+    "representative_desktop_interaction_states": 13,
+    "ordinary_anonymous_source_routes": 10,
+    "physical_phone_tested": false,
+    "cold_network_speed_certified": false,
+    "stock_refresh_control_tested": false,
+    "history_navigation_coverage": "Shop All only",
+    "failed_delivery_history_preserved": true
+  }
+}

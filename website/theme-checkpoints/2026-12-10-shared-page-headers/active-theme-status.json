@@ -1,0 +1,11 @@
+{
+  "cardText": "Crosstalk v01 \u2014\u2026\nActive",
+  "status": [
+    "Active"
+  ],
+  "themeHref": "/editor/theme/6b1686abd5e26ce58b8477fe",
+  "historical": true,
+  "observation_stage": "Original theme status before native duplication and activation of the release copy",
+  "superseded_by": "6b1a35e980b37cfc8dcec945",
+  "final_activation_evidence": "activation.json"
+}

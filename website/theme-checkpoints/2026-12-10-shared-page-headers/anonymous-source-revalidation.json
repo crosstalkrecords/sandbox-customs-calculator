@@ -1,0 +1,56 @@
+{
+  "url": "https://www.crosstalkrecords.com/about?xt_header_audit=20261210-final",
+  "finalUrl": "https://www.crosstalkrecords.com/about?xt_header_audit=20261210-final",
+  "status": 200,
+  "method": "GET",
+  "requestCount": 1,
+  "cookieHeaderSent": false,
+  "cookieJarUsed": false,
+  "requestHeaders": {
+    "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)",
+    "Cache-Control": "no-cache",
+    "Pragma": "no-cache"
+  },
+  "responseHeaders": {
+    "Date": "Thu, 10 Dec 2026 05:07:14 GMT",
+    "Age": null,
+    "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "ETag": null,
+    "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+    "Last-Modified": null,
+    "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "CF-Cache-Status": null,
+    "X-Cache": null,
+    "Server": "envoy"
+  },
+  "bytes": 384609,
+  "sha256": "43612cbb08f19982b397184b66c03e340616bacedd6db3ef1f3b22bb8a06ee12",
+  "sameAsEarlierUncookiedResponse": false,
+  "themeStyleBlocks": [
+    {
+      "attributes": {
+        "data-eshop-next": "theme-css",
+        "data-theme-id": "29"
+      },
+      "characters": 61019
+    }
+  ],
+  "hydrationThemes": [
+    {
+      "id": "29",
+      "version": "977"
+    }
+  ],
+  "checks": {
+    "shared_header_token": true,
+    "shared_width1068": true,
+    "shared_height420": true,
+    "mobile_height300": true,
+    "shipping_frame_padding_variable": true,
+    "legacy_study_height_absent": true,
+    "legacy_about_breakout_absent": true,
+    "legacy_customs_breakout_absent": true
+  },
+  "passed": true,
+  "scope": "One uncookied public About GET with an audit query and no-cache request headers. No login, theme or preview parameters. Not a cache purge and not proof that every existing URL cache variant is current."
+}

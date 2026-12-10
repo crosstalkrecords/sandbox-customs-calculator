@@ -1,0 +1,74 @@
+[
+  {
+    "id": 53,
+    "route": "/audio-technica-turntables",
+    "exactReadback": true,
+    "onlyInvisibleCommentAdded": true,
+    "beforeLength": 10088,
+    "afterLength": 10164
+  },
+  {
+    "id": 50,
+    "route": "/newsealed-vinyl",
+    "exactReadback": true,
+    "onlyInvisibleCommentAdded": true,
+    "beforeLength": 3680,
+    "afterLength": 3756
+  },
+  {
+    "id": 51,
+    "route": "/used-vinyl",
+    "exactReadback": true,
+    "onlyInvisibleCommentAdded": true,
+    "beforeLength": 3520,
+    "afterLength": 3596
+  },
+  {
+    "id": 52,
+    "route": "/essential-vinyl",
+    "exactReadback": true,
+    "onlyInvisibleCommentAdded": true,
+    "beforeLength": 3711,
+    "afterLength": 3787
+  },
+  {
+    "id": 58,
+    "route": "/shop-all",
+    "exactReadback": true,
+    "onlyInvisibleCommentAdded": true,
+    "beforeLength": 1572,
+    "afterLength": 1648
+  },
+  {
+    "id": 56,
+    "route": "/merch",
+    "exactReadback": true,
+    "onlyInvisibleCommentAdded": true,
+    "beforeLength": 4484,
+    "afterLength": 4560
+  },
+  {
+    "id": 45,
+    "route": "/japanese-pressings",
+    "exactReadback": true,
+    "onlyInvisibleCommentAdded": true,
+    "beforeLength": 6515,
+    "afterLength": 6591
+  },
+  {
+    "id": 5,
+    "route": "/about",
+    "exactReadback": true,
+    "onlyInvisibleCommentAdded": true,
+    "beforeLength": 7821,
+    "afterLength": 7897
+  },
+  {
+    "id": 17,
+    "route": "/shipping",
+    "exactReadback": true,
+    "onlyInvisibleCommentAdded": true,
+    "beforeLength": 1425,
+    "afterLength": 1501
+  }
+]

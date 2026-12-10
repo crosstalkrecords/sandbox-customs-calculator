@@ -1,0 +1,613 @@
+{
+  "scope": "One ordinary, cookie-free, query-free GET per image-header route after concrete native publication actions on all ten routes. Sequential requests, no retries.",
+  "startedAtUtc": "2026-12-10T05:34:07.283110+00:00",
+  "expectedThemeId": "32",
+  "expectedThemeVersion": "977",
+  "requiredRoutes": [
+    "/about",
+    "/shipping",
+    "/audio-technica-turntables",
+    "/newsealed-vinyl",
+    "/used-vinyl",
+    "/essential-vinyl",
+    "/shop-all",
+    "/merch",
+    "/japanese-pressings",
+    "/crosstalk-customs"
+  ],
+  "rows": [
+    {
+      "route": "/about",
+      "url": "https://www.crosstalkrecords.com/about",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/about",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:13 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": null,
+        "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 384527,
+      "bodySha256": "88172219d04753ba94fdb9e67afb7fc2ec5383ae2db95b73ede8aae5383f4553",
+      "hydrationThemes": [
+        {
+          "id": "32",
+          "version": "977"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "32"
+          },
+          "characters": 61019,
+          "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+        }
+      ],
+      "compiledThemeCssCharacters": 61019,
+      "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+      "checks": {
+        "sharedHeaderToken": true,
+        "sharedWidth1068": true,
+        "sharedHeight420": true,
+        "mobileHeight300": true,
+        "shippingFramePaddingVariable": true,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": true,
+      "expectedThemeIdMatch": true,
+      "expectedThemeVersionMatch": true,
+      "styleThemeIdMatch": true,
+      "passed": true,
+      "blocked": false
+    },
+    {
+      "route": "/shipping",
+      "url": "https://www.crosstalkrecords.com/shipping",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/shipping",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:19 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"58f7a-akACg/xB4lpd9QXTJVnpaNh687A\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 364410,
+      "bodySha256": "c4d3be6cbc9fa1df445576f695e744bc32c03eec88295218d2d2ef06226c4dbc",
+      "hydrationThemes": [
+        {
+          "id": "29",
+          "version": "975"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "29"
+          },
+          "characters": 62035,
+          "sha256": "278eab5a62151aff7e5a792e4824a58799ea05c8ea19dc96c308e89b0d1cbc82"
+        }
+      ],
+      "compiledThemeCssCharacters": 62035,
+      "compiledThemeCssSha256": "278eab5a62151aff7e5a792e4824a58799ea05c8ea19dc96c308e89b0d1cbc82",
+      "checks": {
+        "sharedHeaderToken": false,
+        "sharedWidth1068": false,
+        "sharedHeight420": false,
+        "mobileHeight300": false,
+        "shippingFramePaddingVariable": false,
+        "legacyStudyHeightAbsent": false
+      },
+      "currentCssPresent": false,
+      "expectedThemeIdMatch": false,
+      "expectedThemeVersionMatch": false,
+      "styleThemeIdMatch": false,
+      "passed": false,
+      "blocked": false
+    },
+    {
+      "route": "/audio-technica-turntables",
+      "url": "https://www.crosstalkrecords.com/audio-technica-turntables",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/audio-technica-turntables",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:23 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": null,
+        "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 390088,
+      "bodySha256": "888b9b3426ebd104db007b88fabfc212b485481deb0cbd45b9c09277353e403c",
+      "hydrationThemes": [
+        {
+          "id": "32",
+          "version": "977"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "32"
+          },
+          "characters": 61019,
+          "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+        }
+      ],
+      "compiledThemeCssCharacters": 61019,
+      "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+      "checks": {
+        "sharedHeaderToken": true,
+        "sharedWidth1068": true,
+        "sharedHeight420": true,
+        "mobileHeight300": true,
+        "shippingFramePaddingVariable": true,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": true,
+      "expectedThemeIdMatch": true,
+      "expectedThemeVersionMatch": true,
+      "styleThemeIdMatch": true,
+      "passed": true,
+      "blocked": false
+    },
+    {
+      "route": "/newsealed-vinyl",
+      "url": "https://www.crosstalkrecords.com/newsealed-vinyl",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/newsealed-vinyl",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:28 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": null,
+        "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 436759,
+      "bodySha256": "6468e04a1b69e802a6de09695965f6613378d7583a498b5ca3bda740894b2f23",
+      "hydrationThemes": [
+        {
+          "id": "32",
+          "version": "977"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "32"
+          },
+          "characters": 61019,
+          "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+        }
+      ],
+      "compiledThemeCssCharacters": 61019,
+      "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+      "checks": {
+        "sharedHeaderToken": true,
+        "sharedWidth1068": true,
+        "sharedHeight420": true,
+        "mobileHeight300": true,
+        "shippingFramePaddingVariable": true,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": true,
+      "expectedThemeIdMatch": true,
+      "expectedThemeVersionMatch": true,
+      "styleThemeIdMatch": true,
+      "passed": true,
+      "blocked": false
+    },
+    {
+      "route": "/used-vinyl",
+      "url": "https://www.crosstalkrecords.com/used-vinyl",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/used-vinyl",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:33 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": null,
+        "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 425234,
+      "bodySha256": "bd5d83599b64c579411434acd25c43e9b64d847d4202d47d5c2d97335a46957f",
+      "hydrationThemes": [
+        {
+          "id": "32",
+          "version": "977"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "32"
+          },
+          "characters": 61019,
+          "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+        }
+      ],
+      "compiledThemeCssCharacters": 61019,
+      "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+      "checks": {
+        "sharedHeaderToken": true,
+        "sharedWidth1068": true,
+        "sharedHeight420": true,
+        "mobileHeight300": true,
+        "shippingFramePaddingVariable": true,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": true,
+      "expectedThemeIdMatch": true,
+      "expectedThemeVersionMatch": true,
+      "styleThemeIdMatch": true,
+      "passed": true,
+      "blocked": false
+    },
+    {
+      "route": "/essential-vinyl",
+      "url": "https://www.crosstalkrecords.com/essential-vinyl",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/essential-vinyl",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:38 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": null,
+        "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 375153,
+      "bodySha256": "55ccccd131215e99cc2ee6592fda42131ec17b65a6f5add03ecbd0214b6c3eb2",
+      "hydrationThemes": [
+        {
+          "id": "32",
+          "version": "977"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "32"
+          },
+          "characters": 61019,
+          "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+        }
+      ],
+      "compiledThemeCssCharacters": 61019,
+      "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+      "checks": {
+        "sharedHeaderToken": true,
+        "sharedWidth1068": true,
+        "sharedHeight420": true,
+        "mobileHeight300": true,
+        "shippingFramePaddingVariable": true,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": true,
+      "expectedThemeIdMatch": true,
+      "expectedThemeVersionMatch": true,
+      "styleThemeIdMatch": true,
+      "passed": true,
+      "blocked": false
+    },
+    {
+      "route": "/shop-all",
+      "url": "https://www.crosstalkrecords.com/shop-all",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/shop-all",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:43 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": null,
+        "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 370268,
+      "bodySha256": "bdc61009cc76c30e076e80690f042039955f7f3fdd46f1db314bff8311a17b8d",
+      "hydrationThemes": [
+        {
+          "id": "32",
+          "version": "977"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "32"
+          },
+          "characters": 61019,
+          "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+        }
+      ],
+      "compiledThemeCssCharacters": 61019,
+      "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+      "checks": {
+        "sharedHeaderToken": true,
+        "sharedWidth1068": true,
+        "sharedHeight420": true,
+        "mobileHeight300": true,
+        "shippingFramePaddingVariable": true,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": true,
+      "expectedThemeIdMatch": true,
+      "expectedThemeVersionMatch": true,
+      "styleThemeIdMatch": true,
+      "passed": true,
+      "blocked": false
+    },
+    {
+      "route": "/merch",
+      "url": "https://www.crosstalkrecords.com/merch",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/merch",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:50 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": null,
+        "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 376794,
+      "bodySha256": "835864edd35d6d28b6bf2ea9b249f45217f52f657a68c4d8694c66507e834de0",
+      "hydrationThemes": [
+        {
+          "id": "32",
+          "version": "977"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "32"
+          },
+          "characters": 61019,
+          "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+        }
+      ],
+      "compiledThemeCssCharacters": 61019,
+      "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+      "checks": {
+        "sharedHeaderToken": true,
+        "sharedWidth1068": true,
+        "sharedHeight420": true,
+        "mobileHeight300": true,
+        "shippingFramePaddingVariable": true,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": true,
+      "expectedThemeIdMatch": true,
+      "expectedThemeVersionMatch": true,
+      "styleThemeIdMatch": true,
+      "passed": true,
+      "blocked": false
+    },
+    {
+      "route": "/japanese-pressings",
+      "url": "https://www.crosstalkrecords.com/japanese-pressings",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/japanese-pressings",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:54 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": null,
+        "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+        "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 499753,
+      "bodySha256": "1ab8f078df593b77183f5b9ae6f2b601bad9988a27a5cb083976e7f9f6b65b2c",
+      "hydrationThemes": [
+        {
+          "id": "32",
+          "version": "977"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "32"
+          },
+          "characters": 61019,
+          "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+        }
+      ],
+      "compiledThemeCssCharacters": 61019,
+      "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+      "checks": {
+        "sharedHeaderToken": true,
+        "sharedWidth1068": true,
+        "sharedHeight420": true,
+        "mobileHeight300": true,
+        "shippingFramePaddingVariable": true,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": true,
+      "expectedThemeIdMatch": true,
+      "expectedThemeVersionMatch": true,
+      "styleThemeIdMatch": true,
+      "passed": true,
+      "blocked": false
+    },
+    {
+      "route": "/crosstalk-customs",
+      "url": "https://www.crosstalkrecords.com/crosstalk-customs",
+      "cookieHeaderSent": false,
+      "cookieJarUsed": false,
+      "queryParametersSent": false,
+      "requestHeaders": {
+        "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+      },
+      "status": 200,
+      "finalUrl": "https://www.crosstalkrecords.com/crosstalk-customs",
+      "responseHeaders": {
+        "Date": "Thu, 10 Dec 2026 05:34:59 GMT",
+        "Age": null,
+        "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+        "ETag": "W/\"609cd-ffhh14Jb5qHlwDVt695eymqe0CI\"",
+        "Via": "2 fly.io, 2 fly.io",
+        "Vary": "Accept-Encoding",
+        "Server": "envoy",
+        "Last-Modified": null,
+        "CF-Cache-Status": null,
+        "X-Cache": null
+      },
+      "bodyBytes": 395725,
+      "bodySha256": "625834dab48fcc464d9b802234b5c9bc667622c17ec76522af3788e29d97635c",
+      "hydrationThemes": [
+        {
+          "id": "32",
+          "version": "977"
+        }
+      ],
+      "themeStyleBlocks": [
+        {
+          "attributes": {
+            "data-eshop-next": "theme-css",
+            "data-theme-id": "32"
+          },
+          "characters": 61019,
+          "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+        }
+      ],
+      "compiledThemeCssCharacters": 61019,
+      "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+      "checks": {
+        "sharedHeaderToken": true,
+        "sharedWidth1068": true,
+        "sharedHeight420": true,
+        "mobileHeight300": true,
+        "shippingFramePaddingVariable": true,
+        "legacyStudyHeightAbsent": true
+      },
+      "currentCssPresent": true,
+      "expectedThemeIdMatch": true,
+      "expectedThemeVersionMatch": true,
+      "styleThemeIdMatch": true,
+      "passed": true,
+      "blocked": false
+    }
+  ],
+  "stoppedForBlock": false,
+  "initialFailureEvidence": "anonymous-route-matrix.json",
+  "customsEarlierRecoveryEvidence": "public-customs-after-article-save.json",
+  "publicationEvidence": [
+    "article-publication.json",
+    "shipping-policy-publication.json"
+  ],
+  "interpretation": "Observed server responses and theme fingerprints only; separate DOM geometry evidence is required. No internal invalidation mechanism is established.",
+  "completedRouteCount": 10,
+  "passedRouteCount": 9,
+  "allThemeCssHashesEqual": false,
+  "allRequestedRoutesPassed": false,
+  "lastRecordedAtUtc": "2026-12-10T05:35:00.330112+00:00"
+}

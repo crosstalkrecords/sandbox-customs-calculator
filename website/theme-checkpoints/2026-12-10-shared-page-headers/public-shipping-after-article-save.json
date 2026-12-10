@@ -1,0 +1,63 @@
+{
+  "route": "/shipping",
+  "url": "https://www.crosstalkrecords.com/shipping",
+  "cookieHeaderSent": false,
+  "cookieJarUsed": false,
+  "queryParametersSent": false,
+  "requestHeaders": {
+    "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+  },
+  "requestCount": 1,
+  "publicationEvidence": "article-publication.json",
+  "publicationAction": "Native Article 17 first embed saved with only an invisible HTML comment; exact editor readback verified by parent.",
+  "status": 200,
+  "finalUrl": "https://www.crosstalkrecords.com/shipping",
+  "responseHeaders": {
+    "Date": "Thu, 10 Dec 2026 05:41:46 GMT",
+    "Age": null,
+    "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "ETag": null,
+    "Via": "1.1 fly.io, 2 fly.io, 2 fly.io",
+    "Vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "Server": "envoy",
+    "Last-Modified": null,
+    "CF-Cache-Status": null,
+    "X-Cache": null
+  },
+  "bodyBytes": 361014,
+  "bodySha256": "92d4d8553aca11c5eaf5c528cb3ce72e9dc7436737a579cb858a201711503f82",
+  "hydrationThemes": [
+    {
+      "id": "32",
+      "version": "977"
+    }
+  ],
+  "themeStyleBlocks": [
+    {
+      "attributes": {
+        "data-eshop-next": "theme-css",
+        "data-theme-id": "32"
+      },
+      "characters": 61019,
+      "sha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a"
+    }
+  ],
+  "compiledThemeCssCharacters": 61019,
+  "compiledThemeCssSha256": "840eb880effbe7086dcd35aa3e141287b5365bafa50f5960ddcc731c6bf43e3a",
+  "checks": {
+    "sharedHeaderToken": true,
+    "sharedWidth1068": true,
+    "sharedHeight420": true,
+    "mobileHeight300": true,
+    "shippingFramePaddingVariable": true,
+    "legacyStudyHeightAbsent": true
+  },
+  "newPolicyPhrasePresent": true,
+  "currentCssPresent": true,
+  "expectedThemeIdMatch": true,
+  "expectedThemeVersionMatch": true,
+  "styleThemeIdMatch": true,
+  "expectedCompiledThemeCssMatch": true,
+  "passed": true,
+  "blocked": false
+}

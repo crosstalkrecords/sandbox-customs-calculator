@@ -1,0 +1,6 @@
+{
+  "surface": "native Preferences > Legal & Invoicing > Shipping policy",
+  "action": "submitted existing policy without editing content",
+  "exactReadback": true,
+  "shippingRateControlsEdited": false
+}

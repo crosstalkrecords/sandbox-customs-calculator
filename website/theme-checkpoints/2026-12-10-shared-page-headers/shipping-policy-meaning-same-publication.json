@@ -1,0 +1,8 @@
+{
+  "route": "/shipping",
+  "action": "Changed No code needed. to No code is needed. through the native Shipping policy editor. First immediate-reload readback was unchanged; native typing, blur, Submit, separate public-page check, and subsequent reload retained the equivalent phrase.",
+  "onlyEquivalentPhraseChanged": true,
+  "exactReadback": true,
+  "length": 982,
+  "shippingRateControlsEdited": false
+}

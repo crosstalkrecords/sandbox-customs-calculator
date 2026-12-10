@@ -1,0 +1,57 @@
+{
+  "evidenceType": "synthetic validator self-check; NOT a live site result",
+  "validFixtureCaptures": 28,
+  "validFixture": "PASS",
+  "mutationChecks": [
+    {
+      "name": "missing About capture",
+      "result": "expected rejection",
+      "matchedError": "desktop 1363\u00d7936 /about: missing required views ['default']."
+    },
+    {
+      "name": "narrow About frame",
+      "result": "expected rejection",
+      "matchedError": "desktop 1363\u00d7936 hero.width: 954.000 (/about:default) to 1068.000 (/used-vinyl:list); allowed spread 1px."
+    },
+    {
+      "name": "oversized About type",
+      "result": "expected rejection",
+      "matchedError": "desktop 1363\u00d7936 title.fontSize: 84.924 (/audio-technica-turntables:default) to 116.000 (/about:default); allowed spread 0.25px."
+    },
+    {
+      "name": "Shipping inset cascade regression",
+      "result": "expected rejection",
+      "matchedError": "desktop 1363\u00d7936 title left inset: 0.000 (/shipping:default) to 24.000 (/used-vinyl:list); allowed spread 1px."
+    },
+    {
+      "name": "wrong top spacing",
+      "result": "expected rejection",
+      "matchedError": "desktop 1363\u00d7936 chrome-to-hero gap: 24.000 (/audio-technica-turntables:default) to 50.000 (/about:default); allowed spread 1px."
+    },
+    {
+      "name": "horizontal document overflow",
+      "result": "expected rejection",
+      "matchedError": "sample[0] /about desktop default: document has 152.000px horizontal overflow."
+    },
+    {
+      "name": "title clipping",
+      "result": "expected rejection",
+      "matchedError": "sample[0] /about desktop default: title exceeds hero bottom boundary."
+    },
+    {
+      "name": "list resizes navigation",
+      "result": "expected rejection",
+      "matchedError": "desktop 1363\u00d7936 globalHeader.height: 162.000 (/about:default) to 180.000 (/newsealed-vinyl:list); allowed spread 1px."
+    },
+    {
+      "name": "list viewport mismatch",
+      "result": "expected rejection",
+      "matchedError": "desktop 1362\u00d7936 /about: missing required views ['default']."
+    },
+    {
+      "name": "capture before smooth scroll settles",
+      "result": "expected rejection",
+      "matchedError": "sample[0] /about desktop default: capture is scrolled 474px; capture at the document top."
+    }
+  ]
+}

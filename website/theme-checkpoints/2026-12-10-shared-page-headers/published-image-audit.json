@@ -1,0 +1,343 @@
+{
+  "sample_count": 28,
+  "image_element_samples": 26,
+  "all_image_elements_loaded": true,
+  "css_background_samples": [
+    {
+      "route": "/shipping",
+      "device": "desktop",
+      "view": "default"
+    },
+    {
+      "route": "/shipping",
+      "device": "phone",
+      "view": "default"
+    }
+  ],
+  "rows": [
+    {
+      "route": "/about",
+      "device": "desktop",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1920,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-02-mhMXjxlIM-banner-free-ratio.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/crosstalk-customs",
+      "device": "desktop",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1536,
+          "src": "https://i.imgur.com/KISitho.jpeg"
+        }
+      ]
+    },
+    {
+      "route": "/shipping",
+      "device": "desktop",
+      "view": "default",
+      "images": []
+    },
+    {
+      "route": "/audio-technica-turntables",
+      "device": "desktop",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1920,
+          "src": "https://static.common-ground.io/shops/141/media/Turntables-Banner--h04t1dfaS-banner-free-ratio.jpeg"
+        }
+      ]
+    },
+    {
+      "route": "/newsealed-vinyl",
+      "device": "desktop",
+      "view": "grid",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/used-vinyl",
+      "device": "desktop",
+      "view": "grid",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/essential-vinyl",
+      "device": "desktop",
+      "view": "grid",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/shop-all",
+      "device": "desktop",
+      "view": "grid",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/merch",
+      "device": "desktop",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1439,
+          "src": "https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/141/items/1777446475/img-lTDTNTksOK.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/japanese-pressings",
+      "device": "desktop",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1141,
+          "src": "https://i.imgur.com/dTmyD6d.jpeg"
+        }
+      ]
+    },
+    {
+      "route": "/newsealed-vinyl",
+      "device": "desktop",
+      "view": "list",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/used-vinyl",
+      "device": "desktop",
+      "view": "list",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/essential-vinyl",
+      "device": "desktop",
+      "view": "list",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/shop-all",
+      "device": "desktop",
+      "view": "list",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/about",
+      "device": "phone",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1920,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-02-mhMXjxlIM-banner-free-ratio.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/crosstalk-customs",
+      "device": "phone",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1536,
+          "src": "https://i.imgur.com/KISitho.jpeg"
+        }
+      ]
+    },
+    {
+      "route": "/shipping",
+      "device": "phone",
+      "view": "default",
+      "images": []
+    },
+    {
+      "route": "/audio-technica-turntables",
+      "device": "phone",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1920,
+          "src": "https://static.common-ground.io/shops/141/media/Turntables-Banner--h04t1dfaS-banner-free-ratio.jpeg"
+        }
+      ]
+    },
+    {
+      "route": "/newsealed-vinyl",
+      "device": "phone",
+      "view": "grid",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/used-vinyl",
+      "device": "phone",
+      "view": "grid",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/essential-vinyl",
+      "device": "phone",
+      "view": "grid",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/shop-all",
+      "device": "phone",
+      "view": "grid",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/merch",
+      "device": "phone",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1439,
+          "src": "https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/141/items/1777446475/img-lTDTNTksOK.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/japanese-pressings",
+      "device": "phone",
+      "view": "default",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1141,
+          "src": "https://i.imgur.com/dTmyD6d.jpeg"
+        }
+      ]
+    },
+    {
+      "route": "/newsealed-vinyl",
+      "device": "phone",
+      "view": "list",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/used-vinyl",
+      "device": "phone",
+      "view": "list",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/essential-vinyl",
+      "device": "phone",
+      "view": "list",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/Racking-1-t2C-9ckf-eY-medium.jpg"
+        }
+      ]
+    },
+    {
+      "route": "/shop-all",
+      "device": "phone",
+      "view": "list",
+      "images": [
+        {
+          "complete": true,
+          "naturalWidth": 1024,
+          "src": "https://static.common-ground.io/shops/141/media/AboutCarousel_1440x1080-01-bAK7bCmnG3-medium.jpg"
+        }
+      ]
+    }
+  ]
+}

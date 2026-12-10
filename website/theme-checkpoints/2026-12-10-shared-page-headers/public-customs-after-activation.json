@@ -1,0 +1,54 @@
+{
+  "url": "https://www.crosstalkrecords.com/crosstalk-customs",
+  "finalUrl": "https://www.crosstalkrecords.com/crosstalk-customs",
+  "status": 200,
+  "method": "GET",
+  "requestCount": 1,
+  "cookieHeaderSent": false,
+  "cookieJarUsed": false,
+  "queryParametersSent": false,
+  "requestHeaders": {
+    "User-Agent": "Mozilla/5.0 (compatible; CrosstalkHeaderReadback/1.0)"
+  },
+  "responseHeaders": {
+    "Date": "Thu, 10 Dec 2026 05:19:11 GMT",
+    "Age": null,
+    "Cache-Control": "private, no-cache, no-store, max-age=0, must-revalidate",
+    "ETag": "W/\"3896c-zCBs+SCSD5HwD/NH/2jPnd70Zbw\"",
+    "Via": "2 fly.io, 2 fly.io",
+    "Last-Modified": null,
+    "Vary": "Accept-Encoding",
+    "CF-Cache-Status": null,
+    "X-Cache": null,
+    "Server": "envoy"
+  },
+  "bytes": 231788,
+  "sha256": "b8907dc3707a4e300e2713ca517ee7fd9ce5423c6f43245b18eacf7e3bd1d8bf",
+  "sameAsEarlierBareCustomsResponse": true,
+  "themeStyleBlocks": [
+    {
+      "attributes": {
+        "data-eshop-next": "theme-css",
+        "data-theme-id": "6"
+      },
+      "characters": 17812
+    }
+  ],
+  "hydrationThemes": [
+    {
+      "id": "6",
+      "version": "783"
+    }
+  ],
+  "checks": {
+    "sharedHeaderToken": false,
+    "sharedWidth1068": false,
+    "sharedHeight420": false,
+    "mobileHeight300": false,
+    "shippingFramePaddingVariable": false,
+    "legacyStudyHeightAbsent": true
+  },
+  "passed": false,
+  "publicationContext": "Parent duplicated verified active theme without CSS/JS changes and activated new native theme6b1a35e980b37cfc8dcec945 before this single ordinary-URL read.",
+  "scope": "One normal-header, cookie-free, query-free Customs GET after native publication action; no retries."
+}

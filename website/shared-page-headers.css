@@ -1,0 +1,275 @@
+/*
+ * Crosstalk shared internal page image headers — 2026-12-10.
+ * One frame, crop height, inset and title scale at each viewport size.
+ * This owns geometry formerly split between embedded article styles and
+ * the old About/Customs/Shipping/Japanese “study” rules.
+ *
+ * About and Customs predate semantic hero classes, so their adapters use
+ * the verified first embed structure. No inline-style matching, JavaScript
+ * timing, network request or route-specific size correction is required.
+ * Scope deliberately excludes homepage artwork, products, vouchers, and
+ * text-only Contact / catalogue / native collection headers.
+ */
+#content.centered:has(#article:is(.about,.crosstalk-customs,.audio-technica-turntables,.newsealed-vinyl,.used-vinyl,.essential-vinyl,.shop-all,.japanese-pressings,.merch)),
+#content.centered:has(#shippingPolicies) {
+  --xt-page-header-width: 1068px;
+  --xt-page-header-height: 420px;
+  --xt-page-header-inset: clamp(28px, 4.6vw, 64px);
+  --xt-page-header-title: clamp(52px, 6.3vw, 86px);
+  --xt-page-header-radius: 18px;
+  --xt-page-header-label: 12px;
+  --xt-page-header-label-gap: 20px;
+  box-sizing: border-box !important;
+  width: min(1200px, 100%) !important;
+  max-width: 1200px !important;
+  min-width: 0 !important;
+  margin: 0 auto !important;
+  padding: 24px 16px 40px !important;
+}
+
+/* Reserve the existing 38px ticker before its synchronous DOM insertion.
+   :has removes the reservation as soon as the actual sibling is present. */
+#app:not(:has(#xt-store-ticker)) > #content.centered:has(#article:is(.about,.crosstalk-customs,.audio-technica-turntables,.newsealed-vinyl,.used-vinyl,.essential-vinyl,.shop-all,.japanese-pressings,.merch)),
+#app:not(:has(#xt-store-ticker)) > #content.centered:has(#shippingPolicies) {
+  margin-top: 38px !important;
+}
+
+/* The native first row adds another gutter. The frame owns its own width. */
+#content #article:is(.about,.crosstalk-customs,.audio-technica-turntables,.newsealed-vinyl,.used-vinyl,.essential-vinyl,.shop-all,.japanese-pressings,.merch) > .row:first-child {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  margin-top: 0 !important;
+}
+#content #article:is(.about,.crosstalk-customs,.audio-technica-turntables,.newsealed-vinyl,.used-vinyl,.essential-vinyl,.shop-all,.japanese-pressings,.merch) > .row:first-child > .column {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+/* Only the actual page wrappers, never product grids or image wrappers. */
+#content :is(
+  #article.about .block.embed:first-child > div:first-child,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child,
+  #article.newsealed-vinyl .xt-category,
+  #article.used-vinyl .xt-category,
+  #article.essential-vinyl .xt-category,
+  #article.japanese-pressings .xt-jp-page,
+  #xt-turntables,
+  #xt-merch,
+  #shippingPolicies
+) {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: var(--xt-page-header-width) !important;
+  min-width: 0 !important;
+  margin-top: 0 !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-top: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  transform: none !important;
+}
+#content #article.crosstalk-customs .block.embed:first-child > div:first-child {
+  background: transparent !important;
+}
+#content #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* All image header frames, including the native Shipping image header. */
+#content :is(
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type,
+  #article.newsealed-vinyl .xt-category__hero,
+  #article.used-vinyl .xt-category__hero,
+  #article.essential-vinyl .xt-category__hero,
+  #article.shop-all .xt-all-hero,
+  #article.japanese-pressings .xt-jp-hero,
+  #xt-turntables .xt-tt-hero,
+  #xt-merch .hero,
+  #shippingPolicies > .header
+) {
+  box-sizing: border-box !important;
+  position: relative !important;
+  isolation: isolate;
+  width: 100% !important;
+  max-width: var(--xt-page-header-width) !important;
+  height: var(--xt-page-header-height) !important;
+  min-height: var(--xt-page-header-height) !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  margin-top: 0 !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: var(--xt-page-header-frame-padding, 0) !important;
+  left: auto !important;
+  right: auto !important;
+  top: auto !important;
+  transform: none !important;
+  overflow: hidden !important;
+  border-radius: var(--xt-page-header-radius) !important;
+  box-shadow: none !important;
+}
+#content :is(
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type,
+  #article.newsealed-vinyl .xt-category__hero,
+  #article.used-vinyl .xt-category__hero,
+  #article.essential-vinyl .xt-category__hero,
+  #article.shop-all .xt-all-hero,
+  #article.japanese-pressings .xt-jp-hero,
+  #xt-turntables .xt-tt-hero,
+  #xt-merch .hero
+) > img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  object-fit: cover !important;
+}
+
+/* A single text frame: same lower-left anchor, inset and available width. */
+#content :is(
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2),
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2),
+  #article.newsealed-vinyl .xt-category__copy,
+  #article.used-vinyl .xt-category__copy,
+  #article.essential-vinyl .xt-category__copy,
+  #article.shop-all .xt-all-hero > div,
+  #article.japanese-pressings .xt-jp-hero__content,
+  #xt-turntables .xt-tt-hero-copy,
+  #xt-merch .hero-copy
+) {
+  box-sizing: border-box !important;
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 2;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-end !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: var(--xt-page-header-inset) !important;
+  transform: none !important;
+  text-align: left !important;
+  color: #fff !important;
+  text-shadow: none !important;
+}
+#content #shippingPolicies > .header {
+  --xt-page-header-frame-padding: var(--xt-page-header-inset);
+  display: flex !important;
+  align-items: flex-end !important;
+}
+#content #shippingPolicies > .header > h1::before {
+  content: "CROSSTALK RECORDS / DELIVERY & PICKUP";
+}
+
+/* This is the only title scale for these image headers. */
+#content :is(
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:first-child,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:nth-child(2),
+  #article.newsealed-vinyl .xt-category__copy > h1,
+  #article.used-vinyl .xt-category__copy > h1,
+  #article.essential-vinyl .xt-category__copy > h1,
+  #article.shop-all .xt-all-hero h1,
+  #article.japanese-pressings .xt-jp-hero__accent,
+  #xt-turntables .xt-tt-hero h1,
+  #xt-merch .hero h1,
+  #shippingPolicies > .header > h1
+) {
+  box-sizing: border-box !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font: 600 var(--xt-page-header-title)/1.04 Georgia, "Times New Roman", serif !important;
+  letter-spacing: -.045em !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  text-shadow: none !important;
+  text-transform: none !important;
+  white-space: normal !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+
+#content :is(
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:first-child,
+  #article.newsealed-vinyl .xt-category__kicker,
+  #article.used-vinyl .xt-category__kicker,
+  #article.essential-vinyl .xt-category__kicker,
+  #article.shop-all .xt-all-hero small,
+  #article.japanese-pressings .xt-jp-hero__title,
+  #xt-turntables .xt-tt-kicker,
+  #xt-merch .kicker
+),
+#content #shippingPolicies > .header > h1::before {
+  display: block !important;
+  flex: 0 0 auto !important;
+  max-width: 100% !important;
+  margin: 0 0 var(--xt-page-header-label-gap) !important;
+  padding: 0 !important;
+  font: 700 var(--xt-page-header-label)/1.4 Arial, Helvetica, sans-serif !important;
+  letter-spacing: .16em !important;
+  text-transform: uppercase !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  text-shadow: none !important;
+}
+#content :is(
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:last-child,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(2) > div:last-child,
+  #article.newsealed-vinyl .xt-category__deck,
+  #article.used-vinyl .xt-category__deck,
+  #article.essential-vinyl .xt-category__deck,
+  #article.japanese-pressings .xt-jp-hero__sub,
+  #xt-merch .hero-note
+) {
+  flex: 0 0 auto !important;
+  max-width: 100% !important;
+  margin: var(--xt-page-header-label-gap) 0 0 !important;
+  padding: 0 !important;
+  font: 700 var(--xt-page-header-label)/1.4 Arial, Helvetica, sans-serif !important;
+  letter-spacing: .16em !important;
+  text-transform: uppercase !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  text-shadow: none !important;
+}
+
+/* Preserve the established image treatment while removing the old study. */
+#content :is(
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type,
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type,
+  #article.japanese-pressings .xt-jp-hero
+) > img { filter: saturate(.82) blur(1px); }
+#content :is(
+  #article.about .block.embed:first-child > div:first-child > div:first-of-type > div:nth-of-type(1),
+  #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type > div:nth-of-type(1)
+),
+#content #article.japanese-pressings .xt-jp-hero::after {
+  background: linear-gradient(90deg,rgba(22,18,39,.88),rgba(34,26,57,.52) 55%,rgba(34,26,57,.18)) !important;
+}
+
+@media (max-width: 700px) {
+  #content.centered:has(#article:is(.about,.crosstalk-customs,.audio-technica-turntables,.newsealed-vinyl,.used-vinyl,.essential-vinyl,.shop-all,.japanese-pressings,.merch)),
+  #content.centered:has(#shippingPolicies) {
+    --xt-page-header-height: 300px;
+    --xt-page-header-inset: 24px;
+    --xt-page-header-title: clamp(36px, 10.5vw, 52px);
+    --xt-page-header-label: 10px;
+    --xt-page-header-label-gap: 16px;
+  }
+}

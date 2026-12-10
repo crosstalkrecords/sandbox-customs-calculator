@@ -1,0 +1,64 @@
+{
+  "scope": "Static local audit only. No new network or browser activity.",
+  "audit_status": "OPEN \u2014 customer screenshot still differs from tested published geometry",
+  "css_sha256": "996961bc542c3f753f30714e0c8a58e1151edf6e6ecbabb150ab62051bf35ffb",
+  "identical_files": [
+    "after.css",
+    "layout/theme-candidate.css",
+    "repo/website/theme-checkpoints/2026-12-10-shared-page-headers/after.css"
+  ],
+  "css_characters": 82232,
+  "header_geometry_at_1920_css_viewport": {
+    "max_width": 1068,
+    "height": 420,
+    "radius": 18,
+    "title_size": 86,
+    "copy_inset": 64,
+    "top_gap_after_ticker": 24
+  },
+  "header_breakpoints": [
+    "max-width:700px \u2014 height300, mobile title and inset tokens"
+  ],
+  "largest_min_width_query": "min-width:1181px \u2014 site navigation logo/menu/profile sizes only",
+  "large_breakpoint_1440_or_1920_present": false,
+  "customs_hero_selector": "#content #article.crosstalk-customs .block.embed:first-child > div:first-child > div:first-child > div:first-of-type",
+  "saved_customs_dom_matches_selector": true,
+  "saved_customs_title_text": "Customs",
+  "saved_customs_inline_hero_style": "position:relative;height:420px;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.18)",
+  "specificity": {
+    "common_hero_group": [
+      2,
+      7,
+      3
+    ],
+    "old_customs_hero_rule": [
+      1,
+      7,
+      3
+    ],
+    "important_in_common_group": true,
+    "important_in_old_rule": true
+  },
+  "screenshot_comparison": {
+    "reported_frame": [
+      954,
+      497
+    ],
+    "reported_aspect": 1.919517102615694,
+    "old_frame": [
+      1000,
+      520
+    ],
+    "old_aspect": 1.9230769230769231,
+    "new_frame": [
+      1068,
+      420
+    ],
+    "new_aspect": 2.5428571428571427,
+    "old_size_scale": [
+      0.954,
+      0.9557692307692308
+    ]
+  },
+  "conclusion": "The saved candidate contains no viewport-dependent route to the reported tall Customs geometry above700px. The screenshot proportions match the old header closely. The source/cache/public-theme delivery mechanism remains unproven and needs live diagnosis."
+}

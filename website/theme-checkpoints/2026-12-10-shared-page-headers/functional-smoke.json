@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-10",
+  "christmasPhoneFilter": {
+    "surface": "published active-theme mobile preview",
+    "dialogWidth": 316.796875,
+    "documentWidth": 360,
+    "opened": true,
+    "closed": true
+  },
+  "christmasDesktopDescriptor": {
+    "surface": "ordinary public URL",
+    "url": "https://www.crosstalkrecords.com/essential-vinyl",
+    "font": "13px Inter",
+    "lineHeight": 20.15,
+    "height": 20.140625,
+    "oneLine": true
+  },
+  "shippingPhoneBackground": {
+    "surface": "published active-theme mobile preview",
+    "visuallyInspected": true,
+    "photoVisible": true,
+    "titleVisible": true
+  },
+  "standardMode": {
+    "desktopAboutGeometryUnchanged": true,
+    "phoneAboutGeometryUnchanged": true
+  },
+  "rateLimit": {
+    "message": "Too many requests, please try again later.",
+    "resolvedAfterCooldownAndOneReload": true
+  }
+}
