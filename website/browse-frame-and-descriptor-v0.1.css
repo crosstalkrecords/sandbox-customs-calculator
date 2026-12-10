@@ -1,0 +1,15 @@
+/* Browse-page frame — product layout must not control the page's intrinsic width. */
+#content.centered:has(#article:is(.newsealed-vinyl, .used-vinyl, .essential-vinyl, .shop-all)) {
+  width: min(1200px, 100%) !important;
+  min-width: 0;
+}
+
+/* Shared descriptor type: use the site's existing Inter face, without loading another font. */
+#article:is(.newsealed-vinyl, .used-vinyl, .essential-vinyl) .xt-category__intro p,
+#article.shop-all [data-xt-all-browser] .xt-lead p {
+  font: 400 13px/1.55 "Inter Google Font", Inter, system-ui, sans-serif !important;
+  letter-spacing: 0 !important;
+  color: #625d66 !important;
+  min-width: 0;
+}
+
