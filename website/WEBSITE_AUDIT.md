@@ -114,3 +114,24 @@ The 13 December Arrivals theme was activated over the 10 December shared headers
 ### Rollback
 
 Use the page thumbnail settings to restore `Thumbnail_1080x1080-ycZsVGAXkf.jpg` on the assigned homepage and clear the five new page thumbnail assignments. Restore the previous 960 × 540 black-on-white logo in the Social image field only. The original files remain in the media collection. Restore any affected titles and descriptions in the site and page SEO dialogs separately. Preserve each URL, indexing choice, publication state and page contents. No theme release or stock update is involved.
+
+## AUD-NAV-001 — Japanese Pressings remained above other pages
+
+**13 December 2026 · Reproduced and fixed on the published shop.** A customer who opened Japanese Pressings could carry its entire grid onto later pages. On a 1363 px desktop session the Gift Cards article started 3,108 px from the document top and Custom Vinyl started 3,327 px down. A 24-record grid remained above both. The correct page title and URL masked the problem. Reloading each route independently also masked it. Earlier browse history coverage was limited to Shop All.
+
+### Cause and change
+
+Common Ground replaces the collection inside a shared main element. The Japanese browser inserted its own section alongside that collection. On successful navigation away it previously disconnected its observer without removing that section. The replacement script removes its section, restores the native display state, releases the mobile drawer, cancels pending work and ignores late responses. When returning from another collection it waits a frame for the new host before attaching. An unsuccessful stock query leaves the native collection available.
+
+### Evidence
+
+- The [repeatable Node test](validation/japanese-navigation.cjs) simulates 48 navigation states. The original script passed 8, the first repair passed 46 and the published build passed 48. The intermediate failures revealed a duplicate query on return from another collection. These are simulations. Separate customer-browser results follow.
+- A native duplicate and the public shop both passed Japanese Pressings → Gift Cards → Custom Vinyl and the direct exit to Custom Vinyl. After the repair both articles began 237 px from the top at the same desktop width. Each destination had zero Japanese grids, zero Japanese filter panels and no remaining Japanese markers or body scroll lock. Scrolling to the top showed the intended page first.
+- Public same-tab exits also passed to Home, About, Turntables, Merch, Contact, Shop All, Christmas Picks, New & Sealed, Used, Shipping and Terms. Each started from a rendered Japanese grid. The first visible page content and the absence of the old panel were checked after navigation. The voucher purchase link and Customs start control were present. No order was placed.
+- A direct product link can leave the theme preview. On the public site the first Japanese record opened its product page and Back returned to one grid with all 48 loaded records in List view. In a separate test Back restored List and the Rock filter after visiting Customs. Forward removed the Japanese browser again.
+- Ordinary entries on Home, Gift Cards, Custom Vinyl, Shop All, Christmas Picks, Used and the collection itself produced the revised Japanese script. Additional same-tab paths passed from Shop All to Gift Cards, Used to Gift Cards, Christmas Picks to Custom Vinyl and New & Sealed to Turntables.
+- On the active theme's 375 × 667 Common Ground portrait preview, the hamburger menu opened a single 24-card Japanese grid. Opening and closing Filters released the scroll lock. Gift Cards and Custom Vinyl each began at 179 px, with no retained grid or filter. The phone check used a preview. No physical handset was tested.
+
+### Release and rollback
+
+The active theme is Crosstalk — JP navigation 13 Dec 2026. Its [Japanese browser](japanese-collection-browser-v0.1.2-rc3.js) is pinned at `cbab9c4bd7ae5103dfdc9cf731c5836be9828d7f`. The script grew from 28,232 to 29,393 bytes before compression. No additional script or request was added. The 27,398-byte theme script changed only the Japanese URL and its integrity digest. Its SHA256 moved from `b5a82cbbb8c7a01f997d2a42f8d41cb8e789fbcd2a80c6b92a6370c20ea06891` to `a8af5b2eac94b414b0ef288a15df7a91254d42b9e62f207c6dec3df7b45f53ab`. CSS matched the saved source exactly. The prior Arrivals theme was retained. Compare against any later changes before restoring it. To revert just the Japanese loader, restore the prior version `japanese-collection-browser-v0.1.1-rc2.js` at `39142bfc98e96d5828426d7da734771d5cea3a60` and its matching integrity string from the retained theme. That version has the navigation defect described above.
