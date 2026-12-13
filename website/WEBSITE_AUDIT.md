@@ -89,3 +89,28 @@ All eight are LPs. Record each exact pressing match before uploading.
 ### Rollback
 
 The 13 December Arrivals theme was activated over the 10 December shared headers release. Compare the current theme for subsequent edits before restoring the retained version. If newer edits exist, restore only the previous script URL and integrity value from the preserved theme. The original script was `vinyl-browser-v0.3.6-rc21.js` at commit `9311c6e70b35582e8a4dd608e07a4ae83c8f36f9`. Neither action changes inventory or the independent refresh schedule.
+
+## AUD-SHARE-001 — social link previews
+
+**13 December 2026 · Live site verified.** The homepage used a square image and its preview description ended mid-word. Five retail pages inherited one black-on-white logo. The site now supplies a landscape space-dog card by default and separate cards for the pages below. The source artwork, record bins, store interior, lathe, turntable and voucher come from existing store media.
+
+| Page | Preview title | JPEG supplied |
+| --- | --- | --- |
+| [/](https://www.crosstalkrecords.com/) | Crosstalk Records \| Leichhardt | [crosstalk-home-share-1200x630.jpg](https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/141/media/NL03VUB1/crosstalk-home-share-1200x630.jpg) |
+| [/used-vinyl](https://www.crosstalkrecords.com/used-vinyl) | Used Vinyl \| Crosstalk Records | [crosstalk-used-share-1200x630.jpg](https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/141/media/8Z3CY532/crosstalk-used-share-1200x630.jpg) |
+| [/newsealed-vinyl](https://www.crosstalkrecords.com/newsealed-vinyl) | New & Sealed Vinyl \| Crosstalk Records | [crosstalk-sealed-share-1200x630.jpg](https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/141/media/HSSY4SW7/crosstalk-sealed-share-1200x630.jpg) |
+| [/crosstalk-customs](https://www.crosstalkrecords.com/crosstalk-customs) | Custom Vinyl Records \| Crosstalk Customs | [crosstalk-customs-share-1200x630.jpg](https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/141/media/Y6QAT64Q/crosstalk-customs-share-1200x630.jpg) |
+| [/audio-technica-turntables](https://www.crosstalkrecords.com/audio-technica-turntables) | Audio-Technica Turntables \| Crosstalk Records | [crosstalk-turntables-share-1200x630.jpg](https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/141/media/4C779X77/crosstalk-turntables-share-1200x630.jpg) |
+| [/gift-cards](https://www.crosstalkrecords.com/gift-cards) | Gift Vouchers \| Crosstalk Records | [crosstalk-gift-share-1200x630.jpg](https://static-production.fra1.cdn.digitaloceanspaces.com/accounts/141/media/RW15JURP/crosstalk-gift-share-1200x630.jpg) |
+
+### Checks to repeat after a theme, page or social image change
+
+- Fetch each public page without signing in. Check its title and description against the Open Graph and X fields. Confirm one correct image per route, a large image card, the original canonical URL and no accidental change to indexing. All six passed. The six public images opened at 1200 × 630 each.
+- Follow the non-www homepage to the canonical www address and compare the title, text and image. Confirm the default is used on Christmas Picks and an individual record retains its own cover. Both homepage forms and both control pages passed.
+- Check that link artwork does not appear as an extra image in the storefront. All six pages passed at the tested desktop width. The header logo, placeholder, email logo and favicon matched the previous settings after a reload.
+- Compare both homepage arrivals shelves with the first 12 entries in each corresponding browse page. All 24 matched on listing ID, artist, title, price, link and cover.
+- Check Facebook’s cached preview separately in the Sharing Debugger before a campaign. The public-page checks above establish what a fresh fetch receives.
+
+### Rollback
+
+Use the page thumbnail settings to restore `Thumbnail_1080x1080-ycZsVGAXkf.jpg` on the assigned homepage and clear the five new page thumbnail assignments. Restore the previous 960 × 540 black-on-white logo in the Social image field only. The original files remain in the media collection. Restore any affected titles and descriptions in the site and page SEO dialogs separately. Preserve each URL, indexing choice, publication state and page contents. No theme release or stock update is involved.
