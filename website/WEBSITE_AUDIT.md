@@ -49,3 +49,43 @@ The repaired theme was duplicated, read back exactly and activated through nativ
 5. Keep exact theme/CMS backups, native publication evidence, source-delivery failures/successes and the final checkpoint together. Compare live sources before rollback. Activating the retained former theme does not restore the prior layout because its code is identical; theme switching also does not undo CMS edits.
 
 The existing Repair Log and Roadmap receive this same scoped result after the checkpoint is committed. Their earlier dated observations remain intact.
+
+## AUD-STOCK-004 — public vinyl arrivals
+
+On 13 December 2026 we published a common order for the two homepage arrivals shelves and the Recently added view of Used Vinyl and New & Sealed Vinyl. Christmas Picks keeps its curator order. The published script is [vinyl-browser-v0.4.0-rc22.js](vinyl-browser-v0.4.0-rc22.js), pinned to commit `fb15f5e0f3407f18ebd0681db5cb302840b9c4a9`. The loader URL and integrity value are the only changes to the theme script. No CSS changed. The downloaded script shrank from 645,068 to 83,372 bytes before compression by removing an embedded catalogue snapshot. A local gzip comparison at level 9 measured 124,086 and 22,305 bytes respectively. These sizes do not measure connection or rendering time.
+
+### What counts as an arrival
+
+A record enters the front of its own category when a complete check first sees it for sale, sees a new listing for it, or sees it return after a previous check recorded it as unavailable. Editing artwork, changing the price or increasing stock on an already available listing does not promote it. The initial order comes from the inventory snapshots available at launch. Earlier exact publication times could not be recovered. Within the same check, availability date and release ID break ties. A sale and return entirely between checks can be missed.
+
+Checks run every ten minutes. The browser requests only the ordered public release IDs and reads actual product details and offers from Common Ground. It checks stock, price, condition, format, future availability and preorder status before displaying a card. An incomplete or implausible read must leave the last good snapshot intact. If the index is unavailable or over 30 minutes old, the original shelves and live browse order remain available. These fallbacks may differ in order.
+
+### Verification
+
+The first complete automatic recheck on 13 December started at 3:00:52 pm Sydney time. It loaded saved history, checked 1,151 Used and 565 Sealed releases and verified delivery at 3:02:22 pm. The public endpoint matched the stored ordered IDs exactly and allowed the shop origin. A failed or stale read keeps the previous history intact.
+
+- An unpublished duplicate was saved and reloaded, then compared against the tested script before activation. The prior active theme was retained for rollback. After activation, the homepage and both browse pages were opened at ordinary public URLs without preview parameters.
+- Each shelf matched the first twelve browse results on release ID, product path, price, artist, title and image URL. Each See more link points to the corresponding browse page.
+- Both browse pages returned 72 unique releases after two Load more actions. All 144 rows matched the preview. The preview also passed Rock filtering, Artist A–Z sorting, and restoration of Recently added.
+- The public desktop check measured a 1,348 px viewport, 1,348 × 136 px site header, 1,068 × 420 px image banner and 1,168 px browse container on both pages. Grid, List and return to Grid preserved widths, banner and header sizes and all 72 release IDs on each page. This is a scoped check. It does not renew the full ten-route header audit or certify a physical mobile device, checkout or payment.
+- All 50 Used, 50 Sealed and 26 Christmas Picks priority positions loaded cover images. Seven previously repaired product pages had a real cover and Add to basket. Eight Used LPs beyond the priority range had no cover at positions 54, 55, 56, 57, 59, 61, 63 and 64. Use the release IDs below because positions change.
+- The [order tests](validation/new-arrivals-order.cjs) exercise publication, restocks, multiple copies, bad or stale data and unchanged offers. The [browser tests](validation/new-arrivals-browser.cjs) cover both categories and failure recovery, including 72 consecutive unavailable records. From the validation directory run `node new-arrivals-order.cjs` and `node new-arrivals-browser.cjs ../vinyl-browser-v0.4.0-rc22.js --dom --gap`.
+
+### Next cover batch
+
+All eight are LPs. Record each exact pressing match before uploading.
+
+| Position at check | Artist and title | Public release ID |
+| --- | --- | --- |
+| 54 | Various – Special Reggae | 3090604517 |
+| 55 | Various – San Isidro Rock | 6781513988 |
+| 56 | Various – Best Of British Rockabillies | 9411349694 |
+| 57 | Various – The Original Rock & Roll Show | 8614658371 |
+| 59 | AC/DC – Highway To Hell | 3686332342 |
+| 61 | Voyage – Voyage | 4304913 |
+| 63 | Jessy Dixon – You Bring The Sun Out | 6884683917 |
+| 64 | The Preatures – Girlhood | 1278232534 |
+
+### Rollback
+
+The 13 December Arrivals theme was activated over the 10 December shared headers release. Compare the current theme for subsequent edits before restoring the retained version. If newer edits exist, restore only the previous script URL and integrity value from the preserved theme. The original script was `vinyl-browser-v0.3.6-rc21.js` at commit `9311c6e70b35582e8a4dd608e07a4ae83c8f36f9`. Neither action changes inventory or the independent refresh schedule.
