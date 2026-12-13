@@ -18,3 +18,12 @@ The homepage brand image, voucher artwork, product galleries, Contact page and n
 - Keep the geometry gate and the ordinary-delivery gate separate. Both must pass before closing the shared-header issue. Update the existing Repair Log and Roadmap with the actual result, including any failed observations and the action that preceded recovery. Do not close a site-wide issue based on a subset of pages.
 
 Do not add customer-page scripts, fonts or network requests solely to repair header geometry. Record CSS/JS byte changes and any observed loading-layout movement. These checks do not certify checkout, shipping rules or overall site performance.
+
+## Same-tab storefront checks
+
+For storefront navigation or catalogue changes, test direct entry and same-tab journeys separately. See AUD-NAV-001 in [the audit register](WEBSITE_AUDIT.md). Check both the draft and an ordinary live entry after publication. Record which routes, browsers and viewports were actually exercised.
+
+- From the website directory, run `node validation/japanese-navigation.cjs japanese-collection-browser-v0.1.2-rc3.js` against the candidate script, substituting its filename when updated. The simulation and real browser checks cover different risks.
+- From the homepage menu open Japanese Pressings. Wait for real cards. Click Gift Cards and then Custom Vinyl in the same tab. Scroll to the very top at each stop. Repeat directly to Custom Vinyl and across the other menu destinations. Start from other browse pages too. Check the first visible content and controls as well as the URL. A correct title can coexist with a stranded grid.
+- Off the Japanese route, verify zero `[data-xt-japanese-browser]`, `#xt-japanese-filters`, `[data-xt-japanese-mounted]` and `[data-xt-japanese-native-hidden]` elements. Check for stale grids from other categories and unintended scroll locks. On return expect one active grid when enhanced data is available. Check repeated trips, Back and Forward, List, filters, Load more, a real product return and mobile drawer exits. Distinguish a preview from a physical device.
+- Keep failures in the audit history. A pass on fresh URLs alone cannot close a same-tab failure.
