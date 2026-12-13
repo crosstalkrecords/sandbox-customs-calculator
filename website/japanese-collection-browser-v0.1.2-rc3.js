@@ -438,6 +438,7 @@
   function start() {
     if (started) return;
     started = true;
+    let pending = false;
     function scan() {
       // Most mutations are on unrelated pages. Never scan their trees.
       if (!eligible()) {
@@ -449,15 +450,23 @@
       if (active && (native !== active.native || !active.root.isConnected ||
           active.root.parentNode !== native.parentNode)) active.dispose();
       if (failedHost && native !== failedHost) failedHost = null;
-      if (native && !active && native !== failedHost) mount(native);
+      if (!pending && native && !active && native !== failedHost) mount(native);
     }
     // Check both sides of an in-page navigation. The URL and the page
     // element may be replaced in either order, including on Back/Forward.
     new MutationObserver(scan).observe(document.body || document.documentElement,
       {childList:true, subtree:true});
-    window.addEventListener('popstate', scan, {passive:true});
+    function routeChanged() {
+      if (!eligible()) { scan(); return; }
+      // A history event can precede the replacement of another collection.
+      // Tear down immediately on exit, but wait one frame before re-entry.
+      if (pending || active) return;
+      pending = true;
+      requestAnimationFrame(() => { pending = false; scan(); });
+    }
+    window.addEventListener('popstate', routeChanged, {passive:true});
     window.addEventListener('pageshow', scan, {passive:true});
-    window.navigation?.addEventListener('currententrychange', scan);
+    window.navigation?.addEventListener('currententrychange', routeChanged);
     scan();
   }
   return {VERSION,ROUTE,QUERY,normalize,fetchAll,sorted,matching,facetOptions,
