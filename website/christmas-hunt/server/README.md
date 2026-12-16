@@ -89,10 +89,10 @@ The record must be uniquely identified, a fixed-value coupon (`type: coupon`, `r
 | At least one recorded spending, correct original denomination and limit 1 | `redeemed`, irrespective of the ambiguous boolean flag or later expiry |
 | Zero spendings and `redeemed: true` | `disabled`, not a claim |
 | Zero spendings and outside the valid date range | `disabled` |
-| Zero spendings, explicit active/in-range values and unchanged expected balance | `available` |
+| Zero spendings, explicit active state, valid date bounds and unchanged expected balance | `available` |
 | Missing history, wrong amount/type/limit, missing record, duplicates or read failure | `unknown` |
 
-For a spent voucher, the original denomination must be present and correct even when remaining value is zero. A legacy unused voucher with `originalValue: null` can be verified from the unchanged current balance. Nullable per-spending order/amount/date fields are accepted when the CG spending record exists; private order references are never returned. A known expiry is rechecked during the cached minute, so an expired code is withheld even before the next read.
+For a spent voucher, the original denomination must be present and correct even when remaining value is zero. A legacy unused voucher with `originalValue: null` can be verified from the unchanged current balance. Nullable per-spending order/amount/date fields are accepted when the CG spending record exists; private order references are never returned. CG's `isInRange` Boolean is also nullable: when it is null, validated `startDate` and `expires` bounds determine date eligibility. A null date means an unbounded end of that interval; missing or malformed dates remain unknown. An explicit `isInRange: false` still disables the voucher. A known expiry is rechecked during the cached minute, so an expired code is withheld even before the next read.
 
 Status is a snapshot, normally refreshed on demand at most once per 60 seconds. It may remain available briefly after another customer redeems it; checkout remains the final authority. A failed refresh returns unknown and withholds the code instead of serving stale availability. Local tests verify this service's reveal behavior, not undocumented CG checkout concurrency internals or a completed paid order.
 
@@ -105,6 +105,8 @@ Status is a snapshot, normally refreshed on demand at most once per 60 seconds. 
 - All public HTTP traffic shares a 240-request rolling minute bound. HTTP 429 includes `Retry-After`.
 - Request bodies are at most 2 KiB and must finish within 1.5 seconds. Prize/config sizes are bounded.
 - Public responses are constructed from an explicit allowlist; raw CG records, error messages, order references and config are not serialized or logged.
+
+Each actual CG refresh also emits one bounded `hunt_cg_check` JSON log for operations. Successful reads report state counts. Failed reads report only a fixed HTTP/network/timeout/GraphQL/schema category and, when relevant, an HTTP status or fixed GraphQL error category. Invalid voucher records report the public placement ID and a fixed failed-field name. These logs never include codes, keys, tokens, query variables, raw responses or raw upstream errors; cache hits emit no additional diagnostic. There is no diagnostic HTTP endpoint.
 
 ## Verification and deployment handoff
 

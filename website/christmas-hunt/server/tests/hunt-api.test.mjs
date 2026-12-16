@@ -57,6 +57,7 @@ function harness(options = {}) {
   const raw = options.raw ?? rawConfig(options.mode);
   const config = loadConfiguration(environment(raw, options.env));
   const calls = [];
+  const diagnostics = [];
   let elapsed = 0;
   let wall = NOW;
   let rows = config.prizes.map(prize => voucher(prize));
@@ -66,6 +67,7 @@ function harness(options = {}) {
     now: () => wall,
     monotonicNow: () => elapsed,
     upstreamTimeoutMs: options.upstreamTimeoutMs,
+    diagnosticLog: event => { diagnostics.push(structuredClone(event)); if (options.throwOnLog) throw new Error('test logger failure'); },
     fetch: async (url, init) => {
       assert.equal(url, 'https://api-admin.common-ground.io/graphql');
       calls.push({ url, init });
@@ -82,7 +84,7 @@ function harness(options = {}) {
     }));
   }
   return {
-    config, calls, service, get, reveal, headers, payload,
+    config, calls, diagnostics, service, get, reveal, headers, payload,
     advance(ms) { elapsed += ms; wall += ms; },
     setRows(next) { rows = next; },
     setResponder(next) { responder = next; },
@@ -148,7 +150,7 @@ test('missing, ambiguous or inconsistent CG records stay unknown without a redee
     { spendingLimit: null }, { spendingLimit: 2 }, { type: 'giftCard' }, { redeemType: 'percentage' },
     { id: 'SOME-OTHER-SYNTHETIC-CODE' }, { originalValue: 0.02 }, { value: 0 },
     { originalValue: null, value: 0, spendings: [spending()] },
-    { redeemed: null }, { isInRange: null }, { expires: 'not-a-date' },
+    { redeemed: null }, { isInRange: undefined }, { isInRange: 'true' }, { expires: 'not-a-date' },
   ];
   for (const changes of invalid) {
     const result = classifyVoucher(prize, connection(voucher(prize, changes)), NOW);
@@ -172,6 +174,25 @@ test('out-of-range and expired coupons are disabled, never falsely marked redeem
     assert.equal(result.state, 'disabled');
     assert.equal(result.redemptionVerified, true);
   }
+});
+
+test('nullable CG range flag uses validated date bounds without weakening eligibility checks', () => {
+  const prize = loadConfiguration(environment()).prizes[0];
+  const classify = changes => classifyVoucher(prize, connection(voucher(prize, { isInRange: null, ...changes })), NOW);
+  // CG documents nullable isInRange and Date as milliseconds; the native test
+  // vouchers supply an expiry but no computed range flag.
+  assert.equal(classify({ startDate: null, expires: NOW + 60_000 }).state, 'available');
+  assert.equal(classify({ startDate: null, expires: null }).state, 'available');
+  assert.equal(classify({ startDate: NOW + 1, expires: NOW + 60_000 }).state, 'disabled');
+  assert.equal(classify({ expires: NOW - 1 }).state, 'disabled');
+  assert.equal(classify({ isInRange: false, expires: NOW + 60_000 }).state, 'disabled');
+  assert.equal(classify({ expires: undefined }).state, 'unknown');
+  assert.equal(classify({ startDate: 'malformed-date' }).state, 'unknown');
+  assert.equal(classify({ spendingLimit: null }).state, 'unknown');
+  assert.equal(classify({ spendings: null }).state, 'unknown');
+  assert.equal(classify({ originalValue: 1 }).state, 'unknown');
+  assert.equal(classify({ redeemed: true }).state, 'disabled');
+  assert.equal(classify({ value: 0, redeemed: true, spendings: [spending()] }).state, 'redeemed');
 });
 
 test('state is sanitized, fixed-query only and includes no codes, clues or order references', async () => {
@@ -436,4 +457,40 @@ test('health is anonymous, tiny and independent of keys, coupon data or preview 
   assert.deepEqual(await response.json(), { schema: 1, status: 'ok' });
   assert.equal(response.headers.get('access-control-allow-origin'), null);
   assert.equal(h.calls.length, 0);
+});
+
+test('refresh diagnostics reveal fixed categories and public IDs, never voucher data or credentials', async () => {
+  const h = harness();
+  h.setRows(h.config.prizes.map((prize, index) => voucher(prize, index === 0 ? { spendingLimit: null } : {})));
+  const result = await (await h.get()).json();
+  assert.equal(result.prizes[0].state, 'unknown');
+  assert.deepEqual(h.diagnostics, [{ event: 'hunt_cg_check', outcome: 'validation_error', httpStatus: 200, states: { available: 2, redeemed: 0, unknown: 1, disabled: 0 }, failures: [{ id: h.config.prizes[0].id, field: 'spending_limit' }] }]);
+  const serialized = JSON.stringify(h.diagnostics);
+  for (const prize of h.config.prizes) assert.ok(!serialized.includes(prize.code));
+  for (const secret of [TEST_TOKEN, 'unit-test-key-never-sent-to-a-network', 'synthetic-private-order-reference', 'SAMPLE']) assert.ok(!serialized.includes(secret));
+  await h.get();
+  assert.equal(h.diagnostics.length, 1, 'cached reads do not create repeated diagnostics');
+});
+
+test('upstream diagnostics distinguish HTTP, GraphQL and transport failures without raw error text', async () => {
+  for (const sample of [
+    { responder: () => json({ private: 'sensitive-fixture-marker' }, 401), expected: { category: 'http', httpStatus: 401 } },
+    { responder: () => json({ errors: [{ message: 'Forbidden: sensitive-fixture-marker', extensions: { code: 'FORBIDDEN' } }] }), expected: { category: 'graphql', httpStatus: 200, errorCount: 1, errorCategories: ['authentication_or_permission'] } },
+    { responder: () => json({ errors: [{ message: 'Cannot query field sensitive-fixture-marker' }] }), expected: { category: 'graphql', httpStatus: 200, errorCount: 1, errorCategories: ['schema_validation'] } },
+    { responder: () => { throw new Error('sensitive-fixture-marker'); }, expected: { category: 'network' } },
+    { responder: () => json({ unexpected: 'sensitive-fixture-marker' }), expected: { category: 'response_schema', httpStatus: 200 } },
+  ]) {
+    const h = harness({ responder: sample.responder });
+    assert.equal((await (await h.get()).json()).prizes[0].state, 'unknown');
+    assert.deepEqual(h.diagnostics, [{ event: 'hunt_cg_check', outcome: 'upstream_error', ...sample.expected }]);
+    assert.ok(!JSON.stringify(h.diagnostics).includes('sensitive-fixture-marker'));
+  }
+});
+
+test('a logging failure cannot change public availability or reveal behavior', async () => {
+  const h = harness({ throwOnLog: true });
+  const result = await (await h.reveal()).json();
+  assert.equal(result.state, 'available');
+  assert.equal(result.code, h.config.prizes[0].code);
+  assert.equal(h.diagnostics.length, 1);
 });

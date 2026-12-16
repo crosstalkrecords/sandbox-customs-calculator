@@ -43,6 +43,7 @@ type Dependencies = {
   now?: () => number;
   monotonicNow?: () => number;
   upstreamTimeoutMs?: number;
+  diagnosticLog?: (event: Record<string, unknown>) => void;
 };
 
 export const LIMITS = Object.freeze({
@@ -216,27 +217,42 @@ function spendingHistory(value: unknown): value is Record<string, any>[] {
 }
 
 /** Spending records, never the ambiguous redeemed flag alone, prove use. */
-export function classifyVoucher(prize: Prize, connection: unknown, now: number): InternalStatus {
-  const fail = () => unknown(prize);
-  if (!plain(connection) || !plain(connection.pagination) || connection.pagination.count !== 1 || !Array.isArray(connection.vouchers) || connection.vouchers.length !== 1) return fail();
+export function classifyVoucher(prize: Prize, connection: unknown, now: number, onFailure?: (field: string) => void): InternalStatus {
+  const fail = (field: string) => { onFailure?.(field); return unknown(prize); };
+  if (!plain(connection) || !plain(connection.pagination)) return fail('connection_shape');
+  if (connection.pagination.count !== 1) return fail('match_count');
+  if (!Array.isArray(connection.vouchers) || connection.vouchers.length !== 1) return fail('match_rows');
   const row = connection.vouchers[0];
-  if (!plain(row) || row.id !== prize.code || row.type !== 'coupon' || row.redeemType !== 'value' || row.spendingLimit !== 1 || !spendingHistory(row.spendings) || cents(row.value) === null) return fail();
+  if (!plain(row)) return fail('voucher_shape');
+  if (row.id !== prize.code) return fail('voucher_id');
+  if (row.type !== 'coupon') return fail('voucher_type');
+  if (row.redeemType !== 'value') return fail('redemption_type');
+  if (row.spendingLimit !== 1) return fail('spending_limit');
+  if (!Array.isArray(row.spendings)) return fail('spending_history_missing');
+  if (!spendingHistory(row.spendings)) return fail('spending_history_invalid');
+  if (cents(row.value) === null) return fail('remaining_value');
   const original = cents(row.originalValue);
   const expected = cents(prize.expectedAmount);
   // Legacy unused rows can establish denomination from their unchanged balance.
   // A spent row with no original denomination cannot establish the prize value.
   if (row.originalValue === null) {
-    if (row.spendings.length !== 0 || cents(row.value) !== expected) return fail();
-  } else if (original === null || original !== expected) return fail();
+    if (row.spendings.length !== 0) return fail('original_value_missing');
+    if (cents(row.value) !== expected) return fail('denomination');
+  } else if (original === null || original !== expected) return fail('denomination');
   const verified = { id: prize.id, redemptionVerified: true, redemptionSource: 'common-ground' as const };
   if (row.spendings.length >= row.spendingLimit) return { ...verified, state: 'redeemed' };
   if (row.redeemed === true) return { ...verified, state: 'disabled', reason: 'inactive' };
-  if (typeof row.redeemed !== 'boolean' || typeof row.isInRange !== 'boolean') return fail();
+  if (typeof row.redeemed !== 'boolean') return fail('redeemed_flag');
+  // CG's published Boolean field is nullable. When it is null, validate the
+  // explicit date bounds below; an explicit false still disables the voucher.
+  if (row.isInRange !== null && typeof row.isInRange !== 'boolean') return fail('range_flag');
   const startsAt = dateValue(row.startDate);
   const expiresAt = dateValue(row.expires);
-  if (startsAt === undefined || expiresAt === undefined || (startsAt !== null && expiresAt !== null && expiresAt <= startsAt)) return fail();
-  if (!row.isInRange || (startsAt !== null && startsAt > now) || (expiresAt !== null && expiresAt <= now)) return { ...verified, state: 'disabled', reason: 'outside-date-range' };
-  if (cents(row.value) !== expected) return fail();
+  if (startsAt === undefined) return fail('start_date_format');
+  if (expiresAt === undefined) return fail('expiry_format');
+  if (startsAt !== null && expiresAt !== null && expiresAt <= startsAt) return fail('date_order');
+  if (row.isInRange === false || (startsAt !== null && startsAt > now) || (expiresAt !== null && expiresAt <= now)) return { ...verified, state: 'disabled', reason: 'outside-date-range' };
+  if (cents(row.value) !== expected) return fail('remaining_balance');
   return { ...verified, state: 'available', ...(expiresAt === null ? {} : { expiresAt }) };
 }
 
@@ -302,6 +318,21 @@ function retryDelay(response: Response, wallNow: number): number {
   return Number.isFinite(milliseconds) ? Math.max(LIMITS.cacheMs, Math.min(milliseconds, 3_600_000)) : LIMITS.cacheMs;
 }
 
+function graphqlFailureCategories(errors: unknown[]): string[] {
+  const categories = errors.slice(0, 16).map(error => {
+    if (!plain(error)) return 'error_shape';
+    // Inspect in memory, but never return/log messages or extension values.
+    const message = typeof error.message === 'string' ? error.message.slice(0, 2_000) : '';
+    const code = plain(error.extensions) ? error.extensions.code : null;
+    if (['UNAUTHENTICATED', 'FORBIDDEN'].includes(code) || /unauthori[sz]ed|unauthenticated|authentication|forbidden|permission|access denied|invalid.{0,30}(?:token|secret|key)/i.test(message)) return 'authentication_or_permission';
+    if (code === 'RATE_LIMITED' || /too many requests|rate.{0,20}limit/i.test(message)) return 'rate_limit';
+    if (/complexity|too (?:deep|many aliases)|maximum.{0,20}(?:depth|alias)|depth.{0,20}(?:exceed|limit)/i.test(message)) return 'query_limit';
+    if (code === 'GRAPHQL_VALIDATION_FAILED' || /cannot query field|unknown (?:argument|type)|is not defined by type|variable.{0,80}(?:invalid|required|expect)/i.test(message)) return 'schema_validation';
+    return 'other_graphql_error';
+  });
+  return [...new Set(categories)];
+}
+
 /** Create one instance for the whole Bun process; do not create per request. */
 export function createHuntService(config: HuntConfig, dependencies: Dependencies = {}) {
   const fetcher = dependencies.fetch ?? globalThis.fetch;
@@ -314,6 +345,10 @@ export function createHuntService(config: HuntConfig, dependencies: Dependencies
   const requestBudget = new RollingBudget(LIMITS.publicRequestsPerMinute, 60_000, clock);
   const queryBody = JSON.stringify(fixedQuery(config.prizes));
   const tokenHash = createHash('sha256').update(config.previewToken).digest();
+  const diagnosticLog = dependencies.diagnosticLog ?? (event => console.info(JSON.stringify(event)));
+  const log = (details: Record<string, unknown>) => {
+    try { diagnosticLog({ event: 'hunt_cg_check', ...details }); } catch { /* Observability never changes availability. */ }
+  };
   let snapshot: Snapshot | null = null;
   let pending: Promise<Snapshot> | null = null;
   let upstreamBlockedUntil = 0;
@@ -324,9 +359,10 @@ export function createHuntService(config: HuntConfig, dependencies: Dependencies
     if (clock() < upstreamBlockedUntil || !cgBudget.take()) return allUnknown();
     const controller = new AbortController();
     let timeout: ReturnType<typeof setTimeout> | undefined;
+    let diagnostic: Record<string, unknown> = { category: 'network' };
     // The outer race also bounds a broken transport that ignores AbortSignal.
     const deadline = new Promise<never>((_, reject) => {
-      timeout = setTimeout(() => { controller.abort(); reject(new Error('upstream_timeout')); }, timeoutMs);
+      timeout = setTimeout(() => { diagnostic = { category: 'timeout' }; controller.abort(); reject(new Error('upstream_timeout')); }, timeoutMs);
     });
     const read = async (): Promise<Snapshot> => {
       const response = await fetcher(CG_ENDPOINT, {
@@ -338,22 +374,36 @@ export function createHuntService(config: HuntConfig, dependencies: Dependencies
         cache: 'no-store',
         credentials: 'omit',
       });
+      diagnostic = { category: 'http', httpStatus: response.status };
       if (!response.ok) {
         if (response.status === 429 || response.status === 503) upstreamBlockedUntil = clock() + retryDelay(response, wallNow());
         void response.body?.cancel().catch(() => {});
         throw new Error('upstream_unavailable');
       }
       if (!/^application\/(?:json|graphql-response\+json)(?:\s*;|$)/i.test(response.headers.get('content-type') ?? '')) {
+        diagnostic = { category: 'content_type', httpStatus: response.status };
         void response.body?.cancel().catch(() => {});
         throw new Error('upstream_protocol');
       }
+      diagnostic = { category: 'response_body', httpStatus: response.status };
       const result = await boundedJSON(response.body, response.headers.get('content-length'), LIMITS.upstreamBytes, controller.signal);
-      if (!plain(result) || !plain(result.data) || (result.errors !== undefined && (!Array.isArray(result.errors) || result.errors.length !== 0))) throw new Error('upstream_schema');
+      if (plain(result) && Array.isArray(result.errors) && result.errors.length > 0) {
+        diagnostic = { category: 'graphql', httpStatus: response.status, errorCount: Math.min(result.errors.length, 100), errorCategories: graphqlFailureCategories(result.errors) };
+        throw new Error('upstream_schema');
+      }
+      if (!plain(result) || !plain(result.data) || (result.errors !== undefined && !Array.isArray(result.errors))) {
+        diagnostic = { category: 'response_schema', httpStatus: response.status };
+        throw new Error('upstream_schema');
+      }
       const at = wallNow();
-      return { checkedAt: new Date(at).toISOString(), cachedAt: clock(), prizes: config.prizes.map((prize, index) => classifyVoucher(prize, result.data[`p${index}`], at)) };
+      const failures: { id: string; field: string }[] = [];
+      const prizes = config.prizes.map((prize, index) => classifyVoucher(prize, result.data[`p${index}`], at, field => failures.push({ id: prize.id, field })));
+      const states = Object.fromEntries([...STATES].map(state => [state, prizes.filter(prize => prize.state === state).length]));
+      log({ outcome: failures.length ? 'validation_error' : 'ok', httpStatus: response.status, states, ...(failures.length ? { failures } : {}) });
+      return { checkedAt: new Date(at).toISOString(), cachedAt: clock(), prizes };
     };
     try { return await Promise.race([read(), deadline]); }
-    catch { return allUnknown(); }
+    catch { log({ outcome: 'upstream_error', ...diagnostic }); return allUnknown(); }
     finally { if (timeout !== undefined) clearTimeout(timeout); controller.abort(); }
   }
 

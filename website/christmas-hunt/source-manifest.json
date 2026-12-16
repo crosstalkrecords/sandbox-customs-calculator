@@ -2,7 +2,7 @@
   "schema": 1,
   "local_date": "2026-12-16",
   "timezone": "Australia/Sydney",
-  "status": "Local source reviewed and tested; inactive duplicate integration not yet certified; no production activation",
+  "status": "Inactive duplicate preview installed; source and backend integration verified; owner browser review and paid-order redemption transition pending; no production activation",
   "baseline_commit": "0231f306916793f21093cdb316fd732804bc6c9e",
   "local_branch": "draft/christmas-prize-hunt-20261216",
   "frontend_tests": {
@@ -18,8 +18,8 @@
     },
     {
       "path": "website/christmas-hunt/README.md",
-      "bytes": 9924,
-      "sha256": "bfef471aaec4f698417f458864546862909d9ec00cd894bf1c4cda6b705ee0b7"
+      "bytes": 11441,
+      "sha256": "3f1d3e14fb4a5ba1fe4acb3b381d23a6ebed160bba504b44739df4967caa71de"
     },
     {
       "path": "website/christmas-hunt/christmas-prize-hunt-v0.1.0-draft.js",
@@ -38,8 +38,8 @@
     },
     {
       "path": "website/christmas-hunt/server/README.md",
-      "bytes": 12304,
-      "sha256": "5968c4c0910495607d44759c55b51ffea88734506fe4668d3c9b73f103ff32f9"
+      "bytes": 13138,
+      "sha256": "8395b96d21bebb5e5705f87b7311b1f7bf81f807d0fc15d961c6acf217a94f96"
     },
     {
       "path": "website/christmas-hunt/server/fixtures/preview-config.example.json",
@@ -48,8 +48,8 @@
     },
     {
       "path": "website/christmas-hunt/server/hunt-api.ts",
-      "bytes": 26833,
-      "sha256": "a17ffbbc5510b4597895cc5944c9de869f47654bc516315c5d7eb3927a48d7bc"
+      "bytes": 30426,
+      "sha256": "4259c274ffd0ce86ca7e6872b532d4edf696e2485fa01f3bf6a73279702a1cc7"
     },
     {
       "path": "website/christmas-hunt/server/package.json",
@@ -58,8 +58,8 @@
     },
     {
       "path": "website/christmas-hunt/server/tests/hunt-api.test.mjs",
-      "bytes": 23157,
-      "sha256": "55003cb3072a15ab8d567219794e5ecacc39dfaf9861e2dea6660e27e230e24c"
+      "bytes": 27365,
+      "sha256": "9511f759b26bfdcf47694c10d80ebbed82bd02ac62941476f91d1dfbfe6375e1"
     },
     {
       "path": "website/christmas-hunt/validation/frontend-results.json",
@@ -92,5 +92,15 @@
     "Private native backups and preview access",
     "Real coupon values and private configuration",
     "This manifest itself"
-  ]
+  ],
+  "server_tests": {
+    "passed": 26,
+    "failed": 0
+  },
+  "preview_integration": {
+    "configured_prizes": 16,
+    "state_and_reveal_passed": 16,
+    "actual_test_amount_aud": 0.01,
+    "paid_order_submitted": false
+  }
 }

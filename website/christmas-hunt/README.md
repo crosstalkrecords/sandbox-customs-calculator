@@ -89,3 +89,15 @@ Before treating the duplicate as ready, verify these concrete gates:
 5. If publication is later authorized, record a separate live-mode configuration, production coupon audit, immutable asset/SRI verification, exact source and native rollback. Re-run ordinary canonical delivery checks required by the parent audit. This candidate does not authorize or prove that publication.
 
 Rollback in the duplicate is removal of the appended loader and restoration of the exact saved native JavaScript, or setting the hunt OFF for runtime teardown. Do not rewrite unrelated theme content.
+
+## Duplicate preview verification — 16 December 2026
+
+The module is installed only in an inactive full duplicate of the existing theme. The original theme JavaScript prefix and the full CSS were preserved; Common Ground reformatted only the appended loader. The public module remains pinned to immutable commit `609ec1d5420ca2efb5e43830d54730ed8ca31de3` with its reviewed SRI.
+
+- Frontend: 21 passing tests at the original reviewed module hash.
+- Server: 26 passing tests, including the documented nullable `isInRange` field and sanitized operational logging.
+- Deployed preview: all 16 actual disposable coupons passed authenticated state and reveal checks, with the intended display amounts and actual AUD 0.01 deductions.
+- Browser: all 12 participating routes and all 16 placements checked at desktop size and the Common Ground 375 × 667 preview. Native filters, Grid/List, voucher artwork flipping and FAQ controls remain usable.
+- Checkout: a disposable one-cent code changed a native AUD 65.00 collection total to AUD 64.99. It remained unspent before payment, was removed, and the total returned to AUD 65.00. No order or payment was submitted.
+
+Authenticated browser reveal/copy/footer interactions await the tester’s secure preview-key entry. A completed paid-order redemption and subsequent Claimed transition have not been represented as tested. The hunt remains unpublished. Private access instructions, exact launch-code map and detailed native evidence are stored outside this public repository.
