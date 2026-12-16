@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "local_date": "2026-12-16",
+  "timezone": "Australia/Sydney",
+  "status": "Local source reviewed and tested; inactive duplicate integration not yet certified; no production activation",
+  "baseline_commit": "0231f306916793f21093cdb316fd732804bc6c9e",
+  "local_branch": "draft/christmas-prize-hunt-20261216",
+  "frontend_tests": {
+    "passed": 21,
+    "failed": 0
+  },
+  "module_sri_sha384": "sha384-os+e6x2Ey7N7yKYDZUZtgBC8HQOn2OufFs3nDJHzvk45Ai8mHla566tFNeqFHUXH",
+  "files": [
+    {
+      "path": "website/christmas-hunt/.gitignore",
+      "bytes": 99,
+      "sha256": "e41066e89ce11bb3a0c06e3eabd5a59d572abf5c453a8e66d142e18aa66173dc"
+    },
+    {
+      "path": "website/christmas-hunt/README.md",
+      "bytes": 9924,
+      "sha256": "bfef471aaec4f698417f458864546862909d9ec00cd894bf1c4cda6b705ee0b7"
+    },
+    {
+      "path": "website/christmas-hunt/christmas-prize-hunt-v0.1.0-draft.js",
+      "bytes": 43644,
+      "sha256": "7163289956aeeefaae13fbf4ce52ca8ee2b6845776a3b622ece9e2e304e71937"
+    },
+    {
+      "path": "website/christmas-hunt/duplicate-theme-loader.template.js",
+      "bytes": 1204,
+      "sha256": "cbff4c2478d5c30aeea39fea2d348ad96fb6b7bd1ed77e68ed0924ffb8b3be4f"
+    },
+    {
+      "path": "website/christmas-hunt/preview-mounts.json",
+      "bytes": 1522,
+      "sha256": "c410187770d1087be071292a50087cae64d3daf85d594061a1f23365c069aec5"
+    },
+    {
+      "path": "website/christmas-hunt/server/README.md",
+      "bytes": 12304,
+      "sha256": "5968c4c0910495607d44759c55b51ffea88734506fe4668d3c9b73f103ff32f9"
+    },
+    {
+      "path": "website/christmas-hunt/server/fixtures/preview-config.example.json",
+      "bytes": 695,
+      "sha256": "0edec90a18a6a745b1d4001f8575a149c4f5dea1c347c3a7b408f002cf698bfd"
+    },
+    {
+      "path": "website/christmas-hunt/server/hunt-api.ts",
+      "bytes": 26833,
+      "sha256": "a17ffbbc5510b4597895cc5944c9de869f47654bc516315c5d7eb3927a48d7bc"
+    },
+    {
+      "path": "website/christmas-hunt/server/package.json",
+      "bytes": 209,
+      "sha256": "17ce11bbf82cb3337786b882158a358b92dbdcd9464be14c8e48e12ad4386b6b"
+    },
+    {
+      "path": "website/christmas-hunt/server/tests/hunt-api.test.mjs",
+      "bytes": 23157,
+      "sha256": "55003cb3072a15ab8d567219794e5ecacc39dfaf9861e2dea6660e27e230e24c"
+    },
+    {
+      "path": "website/christmas-hunt/validation/frontend-results.json",
+      "bytes": 3335,
+      "sha256": "61855653c84b7a5cdcf8fca5c1075179939e4dc584cc450e9a5b99aa06ea0d33"
+    },
+    {
+      "path": "website/christmas-hunt/validation/hunt-lifecycle.test.cjs",
+      "bytes": 20959,
+      "sha256": "5db5bf51397ada9bfd1d04bde201c9fe8e90a9f7b937c741e8189a579bdec25a"
+    },
+    {
+      "path": "website/christmas-hunt/validation/local-demo.html",
+      "bytes": 6598,
+      "sha256": "ee7dfd0eac571ede0dae92319baf60111888528ccddcddc08bb44aefd5cd60bb"
+    },
+    {
+      "path": "website/christmas-hunt/validation/package-lock.json",
+      "bytes": 18641,
+      "sha256": "8eecb19365875cd8ab2d8148b0d46fd2c6b6cfeead6ae96dd24a6fc0ede7dd12"
+    },
+    {
+      "path": "website/christmas-hunt/validation/package.json",
+      "bytes": 283,
+      "sha256": "3fc21d4eb371c511d712279f026204b8c341bffde6bb12cfe6c957cbb2c6eafb"
+    }
+  ],
+  "excluded": [
+    "Ignored node_modules",
+    "Private native backups and preview access",
+    "Real coupon values and private configuration",
+    "This manifest itself"
+  ]
+}

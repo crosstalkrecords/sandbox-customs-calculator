@@ -1,0 +1,55 @@
+{
+  "local_date": "2026-12-16",
+  "timezone": "Australia/Sydney",
+  "surface": "Local Node test runner with jsdom 26.1.0; no live storefront or native coupon redemption",
+  "command": "npm test",
+  "working_directory": "website/christmas-hunt/validation",
+  "module": "../christmas-prize-hunt-v0.1.0-draft.js",
+  "module_sha256": "7163289956aeeefaae13fbf4ce52ca8ee2b6845776a3b622ece9e2e304e71937",
+  "tests": 21,
+  "passed": 21,
+  "failed": 0,
+  "skipped": 0,
+  "independent_source_review": {
+    "status": "passed; no remaining source-review blocker",
+    "module_sha256_before_and_after": "7163289956aeeefaae13fbf4ce52ca8ee2b6845776a3b622ece9e2e304e71937",
+    "checks": [
+      "All sixteen proposed mount selectors and distinct positions reviewed against the observed public DOM",
+      "Three targeted request-ordering and clipboard tests independently rerun",
+      "Synthetic older-available/newer-disabled reproduction returns no code or Copy",
+      "Synthetic older-unknown/newer-available reproduction retains retry and does not manufacture a code"
+    ],
+    "limitation": "Source and local DOM simulation only; duplicate browser geometry and native redemption gates remain open"
+  },
+  "coverage": [
+    "Sixteen unique prizes totaling A$123; no static code or clue-word map",
+    "Default-OFF has no DOM, observers, timers or requests; enable/OFF/re-enable cleanup",
+    "Repeat install/scans do not duplicate handlers or reveals",
+    "Exact route mounting including all ten gifts; excluded checkout/cart/product/shop-all",
+    "URL-only SPA transition and asynchronous target replacement",
+    "Late reveal after close, navigation, OFF or destroy cannot repaint",
+    "Late state response from a previous visit is ignored",
+    "Ambiguous/missing/interactive targets fail quiet; adjacent mounts preserve targets",
+    "Reveal/copy do not claim; verified CG spending updates icon and removes open code",
+    "Wrong provenance, mode, ID, amount, clue or code shape fails closed",
+    "Newer disabled/expired/unknown beats older available reveal; newer availability can reactivate",
+    "A state-only available reply cannot manufacture a code from an older unknown/disabled/expired reveal",
+    "An actual verified single-use redemption wins regardless of request ordering",
+    "Clipboard failure after redemption does not refer to a removed code",
+    "Redeemed main prize retains returned clue and exact configured terms",
+    "Footer requires B flip and runout challenge; one reveal per activation",
+    "Adapter failure permits retry without changing native route/body styles",
+    "Closing during object animation cancels its pending reveal",
+    "Escape focus return; ordinary clicks and global styles unaffected",
+    "Preview key memory-only, visible TEST labels and actual test denomination",
+    "HTTP credential/referrer/redirect/cache policy, size bound, abort and timeout"
+  ],
+  "remaining_gates": [
+    "Immutable remote module byte/SRI verification",
+    "Fresh inactive duplicate append-only loader readback",
+    "Every placement rendered in real duplicate at desktop/mobile viewports",
+    "Parent AGENTS.md header and same-tab catalogue regression checks",
+    "Disposable native preview coupon redemption and spending-derived claimed state",
+    "User review before any production publication"
+  ]
+}

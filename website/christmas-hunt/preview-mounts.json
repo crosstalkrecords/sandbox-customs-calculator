@@ -1,0 +1,18 @@
+{
+  "main-used": {"selector": ".xt-category__intro > p", "position": "after"},
+  "main-home": {"selector": "#article.homepage section.xt-essentials", "position": "after"},
+  "main-about": {"selector": "#article.about div:has(> img[alt=\"Crosstalk Records listening room\"])", "position": "after"},
+  "main-turntables": {"selector": "#xt-turntables > aside.xt-tt-contact", "position": "after"},
+  "main-customs": {"selector": "#article.crosstalk-customs div:has(> h2):has(> p)", "position": "after"},
+  "footer-runout": {"selector": "nav.footer > .content > nav.group:last-child", "position": "append"},
+  "gift-home": {"selector": "#article.homepage .xt-essentials-head", "position": "after"},
+  "gift-new": {"selector": ".xt-category__intro > p", "position": "after"},
+  "gift-used": {"selector": ".xt-category__intro", "position": "after"},
+  "gift-japanese": {"selector": ".xt-shell > .xt-deck", "position": "after"},
+  "gift-christmas": {"selector": ".xt-category__intro > p", "position": "after"},
+  "gift-customs": {"selector": "#article.crosstalk-customs .xt-acc:has(#xt-q8)", "position": "after"},
+  "gift-vouchers": {"selector": "#xt-gifts .preview", "position": "append"},
+  "gift-merch": {"selector": "#xt-merch > section.body > .copy > .small", "position": "after"},
+  "gift-shipping": {"selector": "#shippingPolicies > .content > div > p:last-of-type", "position": "after"},
+  "gift-contact": {"selector": ".xt-contact-list .xt-contact-item:has(a[href^=\"https://maps.google.com/\"])", "position": "after"}
+}

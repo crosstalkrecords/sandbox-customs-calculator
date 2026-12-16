@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Crosstalk hunt — isolated local fixture</title>
+  <style>
+    body{margin:0;background:#eeeae0;color:#26332c;font:15px/1.5 system-ui,sans-serif}header,main,footer{max-width:1050px;margin:auto;padding:24px}header{border-bottom:1px solid #c8c9b7}h1{font-size:30px;line-height:1.1;letter-spacing:-.04em}h2{font-size:23px}.note{background:#fae7b1;padding:10px 15px;border-radius:8px}nav{display:flex;flex-wrap:wrap;gap:7px}nav button,.tools button,select{font:inherit;padding:8px 10px;border:1px solid #b6bdad;background:#faf7ed;color:#28483d;border-radius:7px;cursor:pointer}nav button[aria-current=true]{background:#255d4d;color:white}.tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0}.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.slot{padding:22px;border:1px solid #cacdbd;border-radius:14px;background:#faf7ed;min-height:160px}.slot p{color:#5c665b;font-size:12px}.slot code{font-size:11px}.ordinary{display:block;margin:18px 0;color:#225c4b}footer{border-top:1px solid #c8c9b7}.mock-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:20px 0}.mock-grid div{height:100px;border:1px solid #c8c9b7;border-radius:8px;background:linear-gradient(35deg,#bec6b6,#dbd5be)}
+  </style>
+</head>
+<body>
+  <header>
+    <p class="note"><strong>LOCAL DEMO FIXTURE.</strong> Synthetic page content and fake codes. This does not certify the Common Ground duplicate, real coupon redemption or the live storefront.</p>
+    <h1>Crosstalk Christmas hunt</h1>
+    <nav aria-label="Fixture route"></nav>
+    <div class="tools">
+      <button id="toggle" type="button">Turn hunt OFF</button>
+      <button id="replace" type="button">Replace route DOM</button>
+      <button id="outage" type="button">Simulate outage</button>
+      <label>Fixture status <select id="state"><option value="available">Available</option><option value="redeemed">Redeemed</option><option value="unknown">Unknown</option><option value="expired">Expired</option></select></label>
+    </div>
+  </header>
+  <main id="fixture-content"></main>
+  <footer><p>Fixture footer — ordinary links and content remain usable.</p><span data-xt-hunt-slot="footer-runout"></span></footer>
+  <script>
+    (()=>{
+      const moduleURL=new URL('../christmas-prize-hunt-v0.1.0-draft.js',location.href).href;
+      const plan=[
+        ['main-used','/used-vinyl',5,1],['main-home','/',10,2],['main-about','/about',10,3],['main-turntables','/audio-technica-turntables',25,4],['main-customs','/crosstalk-customs',3],['footer-runout',null,50],
+        ...[['home','/'],['new','/newsealed-vinyl'],['used','/used-vinyl'],['japanese','/collection/22/japanese-pressings'],['christmas','/essential-vinyl'],['customs','/crosstalk-customs'],['vouchers','/gift-cards'],['merch','/merch'],['shipping','/shipping'],['contact','/contact-us']].map(([id,path])=>['gift-'+id,path,2])
+      ];
+      let current='available',offline=false,enabled=true;
+      const row=id=>({id,state:current,redemptionVerified:current!=='unknown',redemptionSource:'demo'});
+      function page(path){
+        const main=document.getElementById('fixture-content');main.replaceChildren();
+        const title=document.createElement('h2');title.textContent=path;main.append(title);
+        const note=document.createElement('p');note.textContent='Only hunt objects belonging to this exact route should appear. Main objects open before their second interaction; small presents open immediately.';main.append(note);
+        const slots=document.createElement('div');slots.className='slots';
+        for(const [id,route,amount] of plan){if(route!==path)continue;const block=document.createElement('section');block.className='slot';const label=document.createElement('code');label.textContent=id+' · A$'+amount;const description=document.createElement('p');description.textContent='Synthetic placement; the real duplicate uses verified site anchors.';const slot=document.createElement('div');slot.dataset.xtHuntSlot=id;block.append(label,description,slot);slots.append(block);}
+        main.append(slots);const link=document.createElement('a');link.href='#ordinary-content';link.className='ordinary';link.textContent='An ordinary page link';main.append(link);const grid=document.createElement('section');grid.className='mock-grid';grid.id='ordinary-content';for(let i=0;i<6;i++)grid.append(document.createElement('div'));main.append(grid);
+        history.replaceState({},'',path);window.dispatchEvent(new PopStateEvent('popstate'));document.querySelectorAll('nav button').forEach(button=>button.setAttribute('aria-current',String(button.dataset.path===path)));
+      }
+      window.CrosstalkChristmasHuntConfig={enabled:true,mode:'demo',adapter:{
+        async getState(){if(offline)throw Error('Fixture outage');return {schema:1,mode:'demo',checkedAt:new Date().toISOString(),prizes:plan.map(p=>row(p[0]))};},
+        async reveal({prizeId,signal}){await new Promise(resolve=>setTimeout(resolve,250));if(signal.aborted)throw Error('Cancelled');if(offline)throw Error('Fixture outage');const p=plan.find(p=>p[0]===prizeId);return {schema:1,mode:'demo',...row(prizeId),prizeId,amount:p[2],currency:'AUD',code:current==='available'?'DEMO_ONLY_'+prizeId.replaceAll('-','_').toUpperCase():undefined,clue:p[3]?{index:p[3],word:'EXAMPLE'}:undefined,terms:'Local demo only. This code has no checkout value.'};}
+      }};
+      const nav=document.querySelector('nav');for(const path of [...new Set(plan.map(p=>p[1]).filter(Boolean)),'/checkout']){const button=document.createElement('button');button.type='button';button.dataset.path=path;button.textContent=path==='/'?'Home':path.slice(1);button.addEventListener('click',()=>page(path));nav.append(button);}
+      document.getElementById('toggle').onclick=event=>{enabled=!enabled;window.__xtChristmasHunt.setEnabled(enabled);event.target.textContent=enabled?'Turn hunt OFF':'Turn hunt ON';};
+      document.getElementById('replace').onclick=()=>page(location.pathname);
+      document.getElementById('outage').onclick=event=>{offline=!offline;event.target.textContent=offline?'Restore adapter':'Simulate outage';window.__xtChristmasHunt.refresh();};
+      document.getElementById('state').onchange=event=>{current=event.target.value;window.__xtChristmasHunt.refresh();};
+      page('/');
+      const script=document.createElement('script');script.src=moduleURL;document.body.append(script);
+    })();
+  </script>
+</body>
+</html>

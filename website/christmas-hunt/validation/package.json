@@ -1,0 +1,8 @@
+{
+  "name": "crosstalk-christmas-hunt-validation",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local lifecycle and contract checks for the isolated duplicate-theme hunt.",
+  "scripts": { "test": "node --test *.test.cjs" },
+  "devDependencies": { "jsdom": "26.1.0" }
+}

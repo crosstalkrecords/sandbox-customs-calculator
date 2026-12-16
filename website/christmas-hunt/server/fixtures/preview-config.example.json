@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "mode": "preview",
+  "campaign": "synthetic-preview-fixture",
+  "prizes": [
+    {
+      "id": "fixture-peel",
+      "code": "XTTESTPEEL01",
+      "expectedAmount": 0.01,
+      "displayAmount": 5,
+      "interaction": "peel-sticker",
+      "clue": { "index": 1, "word": "SAMPLE" }
+    },
+    {
+      "id": "fixture-record",
+      "code": "XTTESTRECD01",
+      "expectedAmount": 0.01,
+      "displayAmount": 50,
+      "interaction": "read-b-side-runout",
+      "challenge": { "side": "B", "runout": true }
+    },
+    {
+      "id": "fixture-gift",
+      "code": "XTTESTGIFT01",
+      "expectedAmount": 0.01,
+      "displayAmount": 2,
+      "interaction": "open-gift"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "crosstalk-hunt-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "start": "bun run hunt-api.ts"
+  },
+  "engines": { "node": ">=24" }
+}

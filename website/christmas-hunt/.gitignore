@@ -1,0 +1,6 @@
+validation/node_modules/
+validation/test-results/
+validation/artifacts/
+.env
+.env.*
+*.private.json
