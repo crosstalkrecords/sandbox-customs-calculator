@@ -15,19 +15,19 @@
   const OWNER = 'data-xt-hunt-owned';
   const STATES = new Set(['available', 'redeemed', 'unknown', 'disabled', 'expired']);
   const MAIN = [
-    {id:'main-used', route:'/used-vinyl', kind:'sticker', amount:5, clueIndex:1, label:'A corner of a peeling sticker', action:'Peel the sticker', interaction:'peel-sticker'},
-    {id:'main-home', route:'/', kind:'sleeve', amount:10, clueIndex:2, label:'A record peeking out of its sleeve', action:'Pull out the record', interaction:'pull-record'},
-    {id:'main-about', route:'/about', kind:'heart', amount:10, clueIndex:3, label:'A little paper heart', action:'Open the heart', interaction:'open-heart'},
-    {id:'main-turntables', route:'/audio-technica-turntables', kind:'adaptor', amount:25, clueIndex:4, label:'A loose 45 adapter', action:'Give it a turn', interaction:'turn-adapter'},
-    {id:'main-customs', route:'/crosstalk-customs', kind:'stamp', amount:3, label:'A small test pressing stamp', action:'Inspect the test pressing', interaction:'inspect-test-pressing'}
+    {id:'main-used', route:'/used-vinyl', kind:'sticker', amount:5, clueIndex:1, label:'Peeling sticker', action:'Peel it', interaction:'peel-sticker'},
+    {id:'main-home', route:'/', kind:'sleeve', amount:10, clueIndex:2, label:'Record sleeve', action:'Pull it out', interaction:'pull-record'},
+    {id:'main-about', route:'/about', kind:'heart', amount:10, clueIndex:3, label:'Paper heart', action:'Open it', interaction:'open-heart'},
+    {id:'main-turntables', route:'/audio-technica-turntables', kind:'adaptor', amount:25, clueIndex:4, label:'45 adapter', action:'Spin it', interaction:'turn-adapter'},
+    {id:'main-customs', route:'/crosstalk-customs', kind:'stamp', amount:3, label:'Test pressing stamp', action:'Check the stamp', interaction:'inspect-test-pressing'}
   ];
   const GIFTS = [
     ['home','/'], ['new','/newsealed-vinyl'], ['used','/used-vinyl'],
     ['japanese','/collection/22/japanese-pressings'], ['christmas','/essential-vinyl'],
     ['customs','/crosstalk-customs'], ['vouchers','/gift-cards'], ['merch','/merch'],
     ['shipping','/shipping'], ['contact','/contact-us']
-  ].map(([name, route]) => ({id:'gift-'+name, route, kind:'gift', amount:2, label:'A small wrapped present', interaction:'open-gift'}));
-  const FOOTER = {id:'footer-runout', route:null, kind:'record', amount:50, label:'A little record in the footer', interaction:'read-b-side-runout'};
+  ].map(([name, route]) => ({id:'gift-'+name, route, kind:'gift', amount:2, label:'Christmas present', interaction:'open-gift'}));
+  const FOOTER = {id:'footer-runout', route:null, kind:'record', amount:50, label:'Record in footer', interaction:'read-b-side-runout'};
   const PRIZES = Object.freeze([...MAIN, FOOTER, ...GIFTS].map(value => Object.freeze(value)));
   const BY_ID = new Map(PRIZES.map(prize => [prize.id, prize]));
   const WIDGET_CSS = `
@@ -252,7 +252,7 @@
     function heading(current, title, detail) { const body = bodyOf(current); const h = node('h2', title); h.id = 'xt-hunt-title'; body.append(h); if (detail) body.append(node('p', detail)); return body; }
     function authentication(current) {
       current.result=null;current.keyInput=null;current.live.textContent='';
-      const body=heading(current,'Open the test hunt.','Enter the preview key to test these presents.');
+      const body=heading(current,'Christmas Hunt — Test','Enter the preview key.');
       const label=node('label','Preview key','key-label');label.htmlFor='xt-hunt-preview-key';
       const input=node('input',undefined,'preview-key');input.type='password';input.id='xt-hunt-preview-key';input.maxLength=256;input.autocomplete='off';input.spellcheck=false;input.setAttribute('autocapitalize','none');
       body.append(label,input,button('Start testing','unlock'));current.keyInput=input;
@@ -262,13 +262,13 @@
       const value=current.keyInput.value.trim();
       if(!value||/[\r\n]/.test(value)){current.live.textContent='Enter the preview key to continue.';return;}
       previewToken=value;current.keyInput.value='';current.keyInput=null;current.live.textContent='';
-      if(current.prize.kind==='gift'){heading(current,'You found a little present.');reveal(current);}else intro(current);
+      if(current.prize.kind==='gift'){heading(current,'Present found.');reveal(current);}else intro(current);
       refresh(true);
     }
     function intro(current) {
       const prize = current.prize;
       if (prize.kind === 'record') {
-        heading(current, 'Every record has another side.', 'Something has been left in the grooves.');
+        heading(current, 'Side A', 'Flip the record. Check the runout.');
         const disc = node('div', undefined, 'disc'); disc.dataset.side = 'A';
         const runout = button('', 'runout', 'runout'); runout.disabled = true; runout.setAttribute('aria-label', 'Read the runout groove'); runout.append(node('span', 'CROSSTALK · 2026'));
         const label = node('div', undefined, 'disc-label'); label.append(node('span','A'));
@@ -276,8 +276,8 @@
         const actions = node('div', undefined, 'puzzle-actions'); actions.append(button('Flip to side B','flip')); current.body.append(actions);
         current.disc = disc; current.runout = runout; current.side = 'A'; return;
       }
-      const titles = {sticker:'There’s something under this sticker.', sleeve:'This sleeve feels a little full.', heart:'Someone left you a little love.', adaptor:'This one has another turn in it.',stamp:'A test pressing, just for you.'};
-      heading(current, titles[prize.kind] || 'A little present, tucked away.');
+      const titles = {sticker:'Used sticker', sleeve:'Record sleeve', heart:'Paper heart', adaptor:'45 adapter',stamp:'Test pressing'};
+      heading(current, titles[prize.kind] || 'Found one.');
       const illustration = node('div', undefined, 'illustration');
       const art = node('div', prize.kind === 'sticker' ? 'USED' : prize.kind === 'sleeve' ? 'CROSSTALK' : prize.kind === 'heart' ? '♥' : prize.kind === 'stamp' ? 'TEST PRESSING' : '', 'intro-art '+prize.kind+'-art');
       art.setAttribute('aria-hidden','true'); illustration.append(art); current.body.append(illustration, button(prize.action,'solve'));
@@ -292,7 +292,7 @@
     function flip(current) {
       if (modal !== current || current.side !== 'A') return;
       current.side = 'B'; current.disc.dataset.side = 'B'; current.disc.querySelector('.disc-label span').textContent = 'B'; current.runout.disabled = false;
-      current.body.querySelector('[data-action=flip]').remove(); current.body.append(node('p', 'A closer look can be rewarding.', 'footer-hint'));
+      current.body.querySelector('[data-action=flip]').remove(); current.body.append(node('p', 'Read the runout.', 'footer-hint'));
       current.runout.focus({preventScroll:true});
     }
     function open(id, opener) {
@@ -301,13 +301,13 @@
       if (pathOf(win.location.pathname) !== route) scan();
       close(false); ensureModalHost();
       const dialog = node('dialog'); dialog.setAttribute('aria-modal','true'); dialog.setAttribute('aria-labelledby','xt-hunt-title');
-      const sheet = node('section',undefined,'sheet'); const exit = button('×','close','close'); exit.setAttribute('aria-label','Close this present');
-      const eyebrow = node('p',undefined,'eyebrow'); if (mode !== 'live') eyebrow.append(node('span',mode==='preview'?'TEST HUNT · TEST COUPONS':'TEST HUNT · DEMO ONLY','preview'), node('br')); eyebrow.append(doc.createTextNode('Crosstalk Christmas hunt'));
+      const sheet = node('section',undefined,'sheet'); const exit = button('×','close','close'); exit.setAttribute('aria-label','Close');
+      const eyebrow = node('p',undefined,'eyebrow'); if (mode !== 'live') eyebrow.append(node('span',mode==='preview'?'TEST HUNT · TEST COUPONS':'TEST HUNT · DEMO ONLY','preview'), node('br')); eyebrow.append(doc.createTextNode('CROSSTALK CHRISTMAS HUNT'));
       const body = node('div'); const live = node('p','','live'); live.setAttribute('role','status'); live.setAttribute('aria-live','polite');
       sheet.append(exit,eyebrow,body,live); dialog.append(sheet); modalRoot.append(dialog);
       const current = {prize:BY_ID.get(id), dialog, body, live, opener, visit:epoch, request:null, busy:false, result:null, side:'A'}; modal = current;
       dialog.addEventListener('cancel', event => {event.preventDefault();close();});
-      if(authRequired&&!previewToken)authentication(current);else if (current.prize.kind === 'gift') heading(current,'You found a little present.'); else intro(current);
+      if(authRequired&&!previewToken)authentication(current);else if (current.prize.kind === 'gift') heading(current,'Present found.'); else intro(current);
       try { if (typeof dialog.showModal === 'function') dialog.showModal(); else {dialog.setAttribute('open','');dialog.dataset.fallback='true';} } catch (_) {dialog.setAttribute('open','');dialog.dataset.fallback='true';}
       exit.focus({preventScroll:true});
       if (current.prize.kind === 'gift' && (!authRequired || previewToken)) reveal(current);
@@ -315,16 +315,16 @@
     function stillCurrent(current) { return modal === current && validVisit(current.visit) && current.dialog.isConnected; }
     function renderResult(current, result) {
       current.result = result;
-      const title = result.state === 'available' ? 'A little Christmas bonus.' : result.state === 'redeemed' ? (mode !== 'live' ? 'This test prize has been claimed.' : 'This one has been claimed.') : result.state === 'expired' ? 'This present has finished.' : result.state === 'disabled' ? 'This present is taking a break.' : 'We couldn’t check this present.';
+      const title = result.state === 'available' ? 'Code found.' : result.state === 'redeemed' ? (mode !== 'live' ? 'Test code used.' : 'Already used.') : result.state === 'expired' ? 'Code expired.' : result.state === 'disabled' ? 'Code unavailable.' : 'Can't check this code.';
       const body = heading(current,title);
       if (result.state === 'available') {
         body.append(node('span','A$'+result.amount,'money'));
         if(mode==='preview')body.append(node('p',`Test code deducts A$${result.testVoucherAmount.toFixed(2)}; launch prize A$${result.amount}.`,'terms'));
-        body.append(node('p',mode !== 'live' ? 'A test code for this preview only.' : 'Your discount code is ready to copy.'));
+        body.append(node('p',mode !== 'live' ? 'Test code only.' : 'Use this code at checkout.'));
         const box = node('div',undefined,'codebox'); const code = node('code',result.code,'coupon'); box.append(code,button('Copy','copy','copy')); body.append(box);
-        if (mode !== 'demo') body.append(node('p','Revealing a code does not reserve it. The first eligible checkout to use it takes the prize.','muted'));
-      } else if (result.state === 'redeemed') body.append(node('p', mode === 'demo' ? 'This is a simulated redemption for testing.' : 'It has already been redeemed at checkout. There may be another present waiting elsewhere.'));
-      else if (result.state === 'unknown') body.append(node('p','Please try again in a moment.'),button('Check again','retry','action secondary'));
+        if (mode !== 'demo') body.append(node('p','First successful checkout gets it. Copying doesn't reserve it.','muted'));
+      } else if (result.state === 'redeemed') body.append(node('p', mode === 'demo' ? 'This is a simulated redemption for testing.' : 'This code has been used.'));
+      else if (result.state === 'unknown') body.append(node('p','Try again.'),button('Check again','retry','action secondary'));
       if (result.terms) body.append(node('p',result.terms,'terms'));
       if (result.clue) { const clue = node('div',undefined,'clue'); clue.append(node('small','Clue '+result.clue.index+' of 4'),node('strong',result.clue.word,'word')); body.append(clue); }
     }
@@ -333,7 +333,7 @@
       current.busy = true; current.result = null; current.request = new win.AbortController();
       const request = current.request, sequence=++requestSerial;
       for (const control of current.body.querySelectorAll('button')) control.disabled = true;
-      current.live.replaceChildren(node('span','','pending'),doc.createTextNode('Checking your present…'));
+      current.live.replaceChildren(node('span','','pending'),doc.createTextNode('Checking code…'));
       try {
         if (!adapter || typeof adapter.reveal !== 'function') throw new Error('Hunt is not configured');
         const raw = await adapter.reveal({prizeId:current.prize.id, interaction:current.prize.interaction, challenge:current.prize.kind === 'record' ? {side:'B',runout:true} : null, signal:request.signal});
@@ -354,7 +354,7 @@
         current.live.textContent=''; renderResult(current,result);
       } catch (error) {
         if (!stillCurrent(current) || request.signal.aborted) return;
-        heading(current,'We couldn’t open this present just now.','Please try again in a moment.');
+        heading(current,'Couldn't check this code.','Try again.');
         current.body.append(button('Try again','retry','action secondary')); current.live.textContent='';
         if(authRequired)current.body.append(button('Change preview key','change-key','action secondary'));
       } finally { if (modal === current) {current.busy=false;current.request=null;} }
